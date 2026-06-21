@@ -73,8 +73,14 @@ export default function ClientBody({
   };
 
   return (
-    <div className="antialiased relative min-h-screen">
+    <div className="antialiased relative min-h-screen bg-[#f6f7f5] text-[#2c363b]">
       <AppLoader />
+
+      {/* Ambient glassmorphism gradient mesh background */}
+      <div className="fixed inset-0 overflow-hidden pointer-events-none z-0 bg-[#f6f7f5]">
+        <div className="absolute top-[15%] left-[-15%] w-[50vw] h-[50vw] rounded-full bg-[#bb904d]/10 blur-[130px]" />
+        <div className="absolute bottom-[20%] right-[-15%] w-[55vw] h-[55vw] rounded-full bg-[#00008b]/5 blur-[130px]" />
+      </div>
 
       {/* INSTALL PROMPT */}
       {!isInstalled && showPrompt && (isInstallable || isIOS) && (
@@ -115,7 +121,9 @@ export default function ClientBody({
         </div>
       )}
 
-      {children}
+      <div className="relative z-10 flex flex-col min-h-screen">
+        {children}
+      </div>
     </div>
   );
 }

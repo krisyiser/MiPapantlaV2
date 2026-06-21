@@ -1,7 +1,7 @@
 'use client'
 
 import Image from 'next/image'
-import { Globe } from 'lucide-react'
+import { Globe } from '@phosphor-icons/react'
 import { useLanguage } from '@/context/LanguageContext'
 
 export default function Header() {
@@ -12,52 +12,43 @@ export default function Header() {
   }
 
   return (
-    <header className="bg-gradient-to-b from-black to-[#00008b] text-white shadow-md w-full">
-      <div className="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-4">
+    <header className="sticky top-0 z-50 bg-gradient-to-r from-[#02021e] via-[#000050] to-[#02021e] backdrop-blur-md text-white shadow-md w-full border-b border-[#bb904d]/20 shadow-[inset_0_1px_0_0_rgba(255,255,255,0.05)]">
+      <div className="max-w-7xl mx-auto px-4 py-3.5 flex items-center justify-between gap-4">
 
-        {/* Contenedor central: logos + título */}
-        <div className="flex items-center justify-center flex-grow gap-2 md:gap-4 min-w-0">
+        {/* Logo Canaco Izquierda */}
+        <div className="flex items-center">
           <Image
             src="/pictures/canaco.png"
-            alt="Logo Canaco Izquierda"
-            width={40}
-            height={40}
-            className="object-contain flex-shrink-0"
+            alt="Logo Canaco"
+            width={38}
+            height={38}
+            className="object-contain flex-shrink-0 opacity-90"
           />
-          <div className="text-center flex-shrink overflow-hidden">
-            <h1
-              className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-extrabold text-[#d4af37] uppercase tracking-wide drop-shadow-sm whitespace-nowrap"
-              style={{ fontFamily: `'Georgia', serif` }}
-            >
-              {t('app.title')}
-            </h1>
-            <p className="text-xs sm:text-sm mt-1 opacity-80 italic whitespace-nowrap">
-              {t('app.subtitle')}
-            </p>
-          </div>
-          <Image
-            src="/pictures/canaco.png"
-            alt="Logo Canaco Derecha"
-            width={40}
-            height={40}
-            className="object-contain flex-shrink-0"
+        </div>
+
+        {/* Contenedor central: mipapantla svg */}
+        <div className="flex-1 flex justify-center max-w-xs md:max-w-md mx-auto">
+          <img
+            src="/icons/mipapantla.svg"
+            alt="MiPapantla"
+            className="h-8 sm:h-10 w-auto object-contain brightness-0 invert"
           />
         </div>
 
         {/* Botón de idioma */}
-        <div className="flex justify-end w-full md:w-auto">
+        <div className="flex items-center">
           <button
-            className="flex items-center gap-2 bg-[#814739] hover:bg-[#a05646] px-3 py-1 rounded text-sm font-medium transition-colors shadow"
+            className="flex items-center gap-1.5 bg-[#814739] hover:bg-[#bb904d] px-3 py-1.5 rounded-xl text-xs font-semibold transition-all shadow-[inset_0_1px_0_0_rgba(255,255,255,0.15)] border border-[#814739]/50"
             onClick={toggleLanguage}
           >
-            <Globe size={16} />
+            <Globe size={14} weight="regular" />
             {t('btn.language')}
           </button>
         </div>
       </div>
 
       {/* Línea decorativa dorada */}
-      <div className="h-1 bg-gradient-to-r from-yellow-400 via-[#d4af37] to-yellow-400" />
+      <div className="h-[2px] bg-gradient-to-r from-transparent via-[#bb904d] to-transparent opacity-80" />
     </header>
   )
 }

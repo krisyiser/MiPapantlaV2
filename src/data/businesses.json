@@ -1,0 +1,3938 @@
+[
+  {
+    "id": 1,
+    "nombre": "Sakura",
+    "giros": [
+      "snacks"
+    ],
+    "descripcion": "",
+    "descripcionLarga": "",
+    "direccion": "Mercado miguel hidalgo",
+    "referencia": "La berna",
+    "telefono": "7841354560",
+    "phoneDigits": "7841354560",
+    "email": "Guero.302002@gmail.com",
+    "redes": "No",
+    "horario": "8 am 6 pm",
+    "precios": "$50 - $250",
+    "pagos": [
+      "Efectivo",
+      "Transferencia",
+      "Tarjetas de crédito/débito",
+      "Cobro con QR o apps móviles",
+      "Tumin"
+    ],
+    "servicios": "Juguetes y dulces",
+    "especial": "El precio",
+    "idiomas": "Totonaco, Inglés",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "",
+    "accesible": false,
+    "extras": [
+      "Wi-Fi",
+      "Estacionamiento",
+      "Área de espera",
+      "Baños públicos",
+      "Área infantil"
+    ],
+    "certificaciones": "No",
+    "photo": "",
+    "photos": [],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": [],
+    "activo": false
+  },
+  {
+    "id": 2,
+    "nombre": "Restaurante La Parroquia de Papantla",
+    "giros": [
+      "restaurante"
+    ],
+    "descripcion": "Sabor regional, alberca, áreas verdes y confort climatizado en un solo lugar.",
+    "descripcionLarga": "El restaurante Restaurante La Parroquia de Papantla es uno de los establecimientos gastronómicos que forman parte del ambiente culinario tradicional del centro de Papantla, Veracruz. Se ubica en el callejón 16 de Septiembre, en el Barrio del Naranjo, muy cerca de la zona céntrica de la ciudad, lo que lo vuelve accesible tanto para habitantes locales como para visitantes que recorren el corazón histórico del municipio. Es un restaurante clasificado dentro del giro de cafés, comida mexicana y opciones de alimentación tradicional, incluyendo propuestas que pueden ir desde platillos regionales hasta comida típica nacional.",
+    "direccion": "Calle 16 de Septiembre #114",
+    "referencia": "Frente al chuper negro",
+    "telefono": "7848885904",
+    "phoneDigits": "7848885904",
+    "email": "parroquiatajin@gmail.com",
+    "redes": "La Parroquia De Papantla",
+    "horario": "De 7:00 am. A 10:00 pm.",
+    "precios": "De $150 a $500",
+    "pagos": [
+      "Efectivo",
+      "Transferencia",
+      "Tarjetas de crédito/débito"
+    ],
+    "servicios": "Comida típica, café, frappe, entre otros.",
+    "especial": "Si atención y su sazón",
+    "idiomas": "No",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "https://www.google.com/maps/place/Restaurante+La+Parroquia/@20.4456825,-97.3258561,17z/data=!4m10!1m2!2m1!1sla+parroquia!3m6!1s0x85da443a2f937045:0xc197b08dbeccda01!8m2!3d20.4456825!4d-97.32135!15sCgxsYSBwYXJyb3F1aWFaDiIMbGEgcGFycm9xdWlhkgESbWV4aWNhbl9yZXN0YXVyYW50qgFGEAEqECIMbGEgcGFycm9xdWlhKA4yHhABIhr3tX-qwfIrVospj9Fgjik1zcST3ENYWU9mFjIQEAIiDGxhIHBhcnJvcXVpYeABAA!16s%2Fg%2F11cn7cb9k5?entry=ttu&g_ep=EgoyMDI1MDkwOS4wIKXMDSoASAFQAw%3D%3D",
+    "accesible": true,
+    "extras": [
+      "Wi-Fi",
+      "Área de espera",
+      "Baños públicos",
+      "Área infantil",
+      "Alberca"
+    ],
+    "certificaciones": "Certificación de PUNTO LIMPIO a nivel estatal.",
+    "photo": "/uploads/businesses/2/portada.jpeg",
+    "photos": [
+      "/uploads/businesses/2/portada.jpeg",
+      "/uploads/businesses/2/WhatsApp Image 2026-04-16 at 1.35.28 PM.jpeg",
+      "/uploads/businesses/2/WhatsApp Image 2026-04-16 at 1.35.29 PM (1).jpeg",
+      "/uploads/businesses/2/WhatsApp Image 2026-04-16 at 1.35.29 PM.jpeg"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": "/uploads/menus/2/Menú La Parroquia De Papantla.pdf",
+    "menuDigital": [
+      {
+        "id": "parr-1",
+        "nombre": "Desayuno Parroquia",
+        "precio": 155.0,
+        "categoria": "Desayunos",
+        "descripcion": "Bocoles (tres piezas de masa blanca, roja o negra) rellenos de huevo, queso asado, pollo guisado o pierna adobada. Acompañados de frijoles en agchuchu y plátanos fritos. Incluye café y jugo."
+      },
+      {
+        "id": "parr-2",
+        "nombre": "Desayuno Papanteco (Con Pollo)",
+        "precio": 155.0,
+        "categoria": "Desayunos",
+        "descripcion": "Cinco enmoladas con pollo deshebrado, lechuga, queso fresco y ajonjolí tostado. Acompañados de frijoles en agchuchu y plátanos fritos. Incluye café y jugo."
+      },
+      {
+        "id": "parr-3",
+        "nombre": "Desayuno Tradicional con Cecina",
+        "precio": 179.0,
+        "categoria": "Desayunos",
+        "descripcion": "Cinco enchiladas en salsa a elegir (roja, chile seco, verde, pipián o untadas) acompañadas de cecina, frijoles refritos y queso fresco. Incluye café y jugo."
+      },
+      {
+        "id": "parr-4",
+        "nombre": "Desayuno Jarocho con Cecina",
+        "precio": 179.0,
+        "categoria": "Desayunos",
+        "descripcion": "Nuestra famosa Picada Veracruzana con salsa a elegir (roja, verde chile piquín, morita o pipián), servida con cecina regional, frijoles refritos, cebolla y queso fresco. Incluye café y jugo."
+      },
+      {
+        "id": "parr-5",
+        "nombre": "Desayuno Tajín",
+        "precio": 155.0,
+        "categoria": "Desayunos",
+        "descripcion": "Tacos dorados crujientes rellenos de pollo guisado, servidos con lechuga, tomate, cebolla, queso y crema, acompañados de plátanos fritos, tocino y frijoles refritos. Incluye café y jugo."
+      },
+      {
+        "id": "parr-6",
+        "nombre": "Desayuno Ranchero con Cecina (Chilaquiles)",
+        "precio": 179.0,
+        "categoria": "Desayunos",
+        "descripcion": "Chilaquiles La Parroquia en salsa a elegir (roja, verde o de mole), con crema, cebolla, queso fresco, frijoles refritos y cecina regional. Incluye café y jugo."
+      },
+      {
+        "id": "parr-7",
+        "nombre": "Desayuno Huasteco con Cecina (Estrujada)",
+        "precio": 180.0,
+        "categoria": "Desayunos",
+        "descripcion": "Estrujada Papanteca tradicional preparada con manteca y sal, bañada en salsa a elegir (roja, verde, chile seco, morita, pipián o mole), servida con cecina, queso fresco y frijoles. Incluye café y jugo."
+      },
+      {
+        "id": "parr-8",
+        "nombre": "Desayuno Castilla",
+        "precio": 155.0,
+        "categoria": "Desayunos",
+        "descripcion": "Molotes de plátano macho rellenos de queso fresco, servidos sobre una cama de frijoles refritos con queso, crema y tocino. Incluye café y jugo."
+      },
+      {
+        "id": "parr-9",
+        "nombre": "Desayuno Cazuela",
+        "precio": 140.0,
+        "categoria": "Desayunos",
+        "descripcion": "Huevos estrellados sobre chorizo a la mexicana y queso de hebra, servidos en cazuela caliente con frijoles refritos y tortillas hechas a mano. Incluye café y jugo."
+      },
+      {
+        "id": "parr-10",
+        "nombre": "Entremés Papanteco",
+        "precio": 159.0,
+        "categoria": "Entradas",
+        "descripcion": "Combinación típica de enchiladas de mole, espolvoreadas de pipián, enchiladas rojas, verdes y bocoles (3 piezas de cada uno)."
+      },
+      {
+        "id": "parr-11",
+        "nombre": "Entremés Parroquia",
+        "precio": 159.0,
+        "categoria": "Entradas",
+        "descripcion": "Frijoles refritos con chorizo acompañados con 2 molotes, 2 empanadas, 2 bocoles y 2 tacos dorados."
+      },
+      {
+        "id": "parr-12",
+        "nombre": "Queso Fundido con Chorizo o Chistorra",
+        "precio": 140.0,
+        "categoria": "Entradas",
+        "descripcion": "Queso fundido en cazuela caliente con chorizo o chistorra española de primera calidad."
+      },
+      {
+        "id": "parr-13",
+        "nombre": "Tripa al Chiltepín",
+        "precio": 180.0,
+        "categoria": "Entradas",
+        "descripcion": "Tripa de res frita súper crujiente y sazonada en nuestra salsa original de chile seco y chiltepín."
+      },
+      {
+        "id": "parr-14",
+        "nombre": "Caldo Tlalpeño",
+        "precio": 159.0,
+        "categoria": "Sopas & Pastas",
+        "descripcion": "Caldo rojo de pollo deshebrado con verduras estilo juliana, epazote, garbanzo, chipotle, aguacate, queso de hebra y hojuelas de tortilla tostada."
+      },
+      {
+        "id": "parr-15",
+        "nombre": "Sopa Azteca",
+        "precio": 90.0,
+        "categoria": "Sopas & Pastas",
+        "descripcion": "Sopa de tortilla dorada en salsa de chile guajillo, acompañada con queso de hebra, cebolla, aguacate y crema."
+      },
+      {
+        "id": "parr-16",
+        "nombre": "Spaguetti a la Parroquia (con Camarones)",
+        "precio": 179.0,
+        "categoria": "Sopas & Pastas",
+        "descripcion": "Spaguetti salteado en aceite de oliva, perejil, ajo, cebolla, chile de árbol y camarones frescos."
+      },
+      {
+        "id": "parr-17",
+        "nombre": "Mole Parroquia",
+        "precio": 170.0,
+        "categoria": "Carnes & Especialidades",
+        "descripcion": "Auténtico mole papanteco con pollo, acompañado de consomé ranchero chico, arroz rojo con platanitos fritos y tortillas recién hechas."
+      },
+      {
+        "id": "parr-18",
+        "nombre": "Cecina La Parroquia",
+        "precio": 229.0,
+        "categoria": "Carnes & Especialidades",
+        "descripcion": "Cecina de primera calidad acompañada de enchiladas rojas, frijoles refritos y puré de papa."
+      },
+      {
+        "id": "parr-19",
+        "nombre": "Tampiqueña Especial",
+        "precio": 310.0,
+        "categoria": "Carnes & Especialidades",
+        "descripcion": "Corte jugoso de carne acompañado de quesadillas, frijoles refritos, queso asado, papas fritas, gorditas y plátanos fritos."
+      },
+      {
+        "id": "parr-20",
+        "nombre": "Arrachera Gratinada",
+        "precio": 299.0,
+        "categoria": "Carnes & Especialidades",
+        "descripcion": "Carne de arrachera jugosa a la parrilla acompañada de puré de papa, verduras a la parrilla gratinadas, frijoles charros y tortillas."
+      },
+      {
+        "id": "parr-21",
+        "nombre": "T-Bone o Rib Eye (Brasas)",
+        "precio": 365.0,
+        "categoria": "Carnes & Especialidades",
+        "descripcion": "Corte selecto de 350g a las brasas, servido con puré de papa, verduras gratinadas, frijoles charros y tortillas recién hechas."
+      },
+      {
+        "id": "parr-22",
+        "nombre": "Enchiladas Suizas",
+        "precio": 130.0,
+        "categoria": "Carnes & Especialidades",
+        "descripcion": "Cinco piezas rellenas de pollo deshebrado, bañadas en salsa verde o roja cremosa con queso manchego derretido al horno y cebolla."
+      },
+      {
+        "id": "parr-23",
+        "nombre": "Comalito de Fajitas de Arrachera",
+        "precio": 270.0,
+        "categoria": "Carnes & Especialidades",
+        "descripcion": "Deliciosas fajitas de arrachera bañadas en salsa de chile seco con piña, servidas en comal caliente con verdura, puré de papa, frijoles charros y tortillas."
+      },
+      {
+        "id": "parr-24",
+        "nombre": "Molcajete de Fajitas al Tequila (para 2 personas)",
+        "precio": 490.0,
+        "categoria": "Carnes & Especialidades",
+        "descripcion": "Fajitas de arrachera al tequila con chorizo, nopales, cebollitas cambray y queso gratinado. Servido con chile toreado, frijoles charros y tortillas."
+      },
+      {
+        "id": "parr-25",
+        "nombre": "Mar y Tierra",
+        "precio": 275.0,
+        "categoria": "Carnes & Especialidades",
+        "descripcion": "Fajitas de arrachera combinadas con camarones, queso asado y cebollitas cambray a la parrilla, bañados en salsa de chile guajillo, arroz, frijoles y tortillas."
+      },
+      {
+        "id": "parr-26",
+        "nombre": "Camarones al Gusto",
+        "precio": 255.0,
+        "categoria": "Del Mar",
+        "descripcion": "Camarones frescos preparados al gusto: empanizados, al chiltepín, a la diabla, a la mantequilla, a la plancha, al mojo de ajo o al ajillo. Servidos con arroz, ensalada y tortillas."
+      },
+      {
+        "id": "parr-27",
+        "nombre": "Filete de Pescado al Gusto",
+        "precio": 235.0,
+        "categoria": "Del Mar",
+        "descripcion": "Filete de pescado fresco preparado al gusto: empanizados, al chiltepín, a la diabla, a la mantequilla, a la plancha, al mojo de ajo o al ajillo. Servido con arroz, ensalada y tortillas."
+      },
+      {
+        "id": "parr-28",
+        "nombre": "Club Sándwich Parroquia",
+        "precio": 125.0,
+        "categoria": "Sándwiches & Hamburguesas",
+        "descripcion": "Club sándwich en pan blanco con mayonesa, jamón, queso de hebra, queso amarillo, lechuga, tocino, tomate, cebolla y papas a la francesa."
+      },
+      {
+        "id": "parr-29",
+        "nombre": "Hamburguesa La Parroquia",
+        "precio": 139.0,
+        "categoria": "Sándwiches & Hamburguesas",
+        "descripcion": "Hamburguesa con carne de arrachera jugosa, jamón asado, queso amarillo, lechuga fresca, tomate, cebolla y papas a la francesa."
+      },
+      {
+        "id": "parr-30",
+        "nombre": "Torta Tradicional (Milanesa/Pollo/Pierna)",
+        "precio": 90.0,
+        "categoria": "Sándwiches & Hamburguesas",
+        "descripcion": "Torta rellena de milanesa, pollo deshebrado o pierna adobada, servida calientita."
+      },
+      {
+        "id": "parr-31",
+        "nombre": "Tacos Dorados de Pollo (5 piezas)",
+        "precio": 89.0,
+        "categoria": "Antojitos Mexicanos",
+        "descripcion": "Cinco tacos dorados crujientes rellenos de pollo, servidos con lechuga, crema, queso fresco, cebolla y tomate. Acompañados de frijoles refritos."
+      },
+      {
+        "id": "parr-32",
+        "nombre": "Empanadas Preparadas (5 piezas)",
+        "precio": 95.0,
+        "categoria": "Antojitos Mexicanos",
+        "descripcion": "Cinco empanadas rellenas a elegir (pollo, queso, chorizo o pierna), servidas con lechuga, crema, queso, cebolla, tomate y frijoles."
+      },
+      {
+        "id": "parr-33",
+        "nombre": "Enmoladas estilo Parroquia (5 piezas)",
+        "precio": 99.0,
+        "categoria": "Antojitos Mexicanos",
+        "descripcion": "Cinco tortillas dobladas y bañadas en nuestro tradicional mole Parroquia, servidas con pollo, queso fresco, cebolla y frijoles."
+      },
+      {
+        "id": "parr-34",
+        "nombre": "Café Lechero",
+        "precio": 65.0,
+        "categoria": "Bebidas & Postres",
+        "descripcion": "Café de grano servido con leche caliente al estilo tradicional de la Parroquia."
+      },
+      {
+        "id": "parr-35",
+        "nombre": "Capuccino de Sabor",
+        "precio": 65.0,
+        "categoria": "Bebidas & Postres",
+        "descripcion": "Delicioso capuccino saborizado a elegir: Vainilla, Rompope, Amaretto, Baileys o Cajeta."
+      },
+      {
+        "id": "parr-36",
+        "nombre": "Plátano Frito Preparado",
+        "precio": 55.0,
+        "categoria": "Bebidas & Postres",
+        "descripcion": "Plátanos machos fritos preparados con crema y queso fresco regional."
+      },
+      {
+        "id": "parr-37",
+        "nombre": "Pan de Elote Casero",
+        "precio": 60.0,
+        "categoria": "Bebidas & Postres",
+        "descripcion": "Rebanada de pan de elote casero preparado diariamente con ingredientes locales."
+      },
+      {
+        "id": "parr-38",
+        "nombre": "Cheesecake (Fresa/Zarzamora/Oreo)",
+        "precio": 65.0,
+        "categoria": "Bebidas & Postres",
+        "descripcion": "Rebanada de cheesecake cremoso con topping a elección."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "nombre": "Naku restaurante",
+    "giros": [
+      "restaurante"
+    ],
+    "descripcion": "Pabellón rústico con arte folclórico, danza y gastronomía regional clásica.",
+    "descripcionLarga": "En el Restaurante Nakú descubrirás mucho más que un lugar para comer: es un pabellón rústico y tranquilo rodeado de naturaleza donde la gastronomía regional se convierte en una experiencia cultural completa, pues cada platillo está inspirado en las recetas ancestrales del Totonacapan y acompañado de ingredientes frescos de la región, mientras que el espacio se viste con arte folclórico, murales y piezas artesanales creadas por comunidades locales que transmiten identidad y tradición; además, Nakú ofrece presentaciones de danza que acercan al visitante al simbolismo de la cultura totonaca, generando un ambiente único donde conviven sabor, música y memoria viva, ideal tanto para quienes buscan disfrutar de una comida típica como para quienes desean vivir la esencia de Papantla en un solo lugar.",
+    "direccion": "H colegio militar en col libertad papantla veracruz",
+    "referencia": "Deportivo piipos",
+    "telefono": "7841071154",
+    "phoneDigits": "7841071154",
+    "email": "nakurestaurante@gmail.com",
+    "redes": "https://www.facebook.com/NakuCorazon",
+    "horario": "8:00 am a 8:00 pm",
+    "precios": "$150",
+    "pagos": [
+      "Efectivo",
+      "Transferencia",
+      "Tarjetas de crédito/débito",
+      "Cobro con QR o apps móviles",
+      "Tumin"
+    ],
+    "servicios": "Experiencias turísticas",
+    "especial": "",
+    "idiomas": "Totonaco, Inglés",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "https://www.google.com/maps/place/Nak%C3%BA+Restaurante/@20.4579954,-97.3108819,17z/data=!3m1!4b1!4m6!3m5!1s0x85da442b7755b201:0xd4e2f969f0bdbc4a!8m2!3d20.4579954!4d-97.3108819!16s%2Fg%2F1hm1zrjbl?entry=ttu&g_ep=EgoyMDI1MDkwOS4wIKXMDSoASAFQAw%3D%3D",
+    "accesible": true,
+    "extras": [
+      "Wi-Fi",
+      "Estacionamiento",
+      "Área de espera",
+      "Baños públicos",
+      "Pet-friendly",
+      "Área infantil",
+      "Senderos",
+      "albercas",
+      "vainillal"
+    ],
+    "certificaciones": "Todos",
+    "photo": "/uploads/businesses/3/portada.jpeg",
+    "photos": [
+      "/uploads/businesses/3/portada.jpeg",
+      "/uploads/businesses/3/naku 2.webp",
+      "/uploads/businesses/3/naku 3.webp",
+      "/uploads/businesses/3/naku 4.webp",
+      "/uploads/businesses/3/naku 5.webp",
+      "/uploads/businesses/3/nakuuuu.webp"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 4,
+    "nombre": "centro Ecoturístico los nichos",
+    "giros": [
+      "hotel",
+      "restaurante",
+      "vainilla",
+      "abarrotes"
+    ],
+    "descripcion": "Restaurante con gran tradición y un buen ambiente familiar.",
+    "descripcionLarga": "Centro Ecoturístico Los Nichos es un espacio ideal para quienes desean combinar tradición, naturaleza y comodidad desde el momento en que cruzan sus puertas, pues aquí no solo disfrutarás de su ambiente familiar y hospitalario acompañado de una gran variedad de platillos regionales e internacionales preparados con sazón casera, sino que además puedes hospedarte en cabañas cómodas o suites, acampar bajo la sombra de frondosos bambús o entre naranjales, relajarte en un temazcal o participar en limpias tradicionales; dispone de restaurante con amplio menú, espacios para eventos como auditorio, servicio de estacionamiento y accesibilidad, cerca de la Zona Arqueológica El Tajín y con un entorno natural que invita a explorar, reconectar y compartir en familia o con amigos.",
+    "direccion": "boulevard Papantla Tajin sin no. loc. san Lorenzo Tajin Papantla ver",
+    "referencia": "a pocos metros de dónde se celebra cumbre Tajin y a un kilómetro zona arqueológica el tajin",
+    "telefono": "7841366031",
+    "phoneDigits": "7841366031",
+    "email": "ecoturistico_nichos@hotmail.com",
+    "redes": "https://www.facebook.com/share/19xcGCuNhE/?mibextid=wwXIfr",
+    "horario": "7 am a 6 pm",
+    "precios": "",
+    "pagos": [
+      "Efectivo",
+      "Tarjetas de crédito/débito"
+    ],
+    "servicios": "restaurante cabañas temazcal...",
+    "especial": "Experiencias turísticas, temazcal, comida tradicional",
+    "idiomas": "Totonaco",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "https://www.google.com/maps/place/Centro+Ecoturistico+Los+Nichos/@20.4318919,-97.43554,13z/data=!4m10!1m2!2m1!1slos+nichos!3m6!1s0x85da439187c58655:0x1a267c681ff6e83c!8m2!3d20.4318919!4d-97.3634422!15sCgpsb3MgbmljaG9zWgwiCmxvcyBuaWNob3OSAQpyZXN0YXVyYW50qgFCCg0vZy8xMWI3N3c2ZHk1EAEyHxABIhveoA9rfKYztpz84hKAyPkIOMTg7avbmq_WTQIyDhACIgpsb3MgbmljaG9z4AEA!16s%2Fg%2F11b77w6dy5?entry=ttu&g_ep=EgoyMDI1MDkwOS4wIKXMDSoASAFQAw%3D%3D",
+    "accesible": true,
+    "extras": [
+      "Wi-Fi",
+      "Estacionamiento",
+      "Baños públicos"
+    ],
+    "certificaciones": "si",
+    "photo": "/uploads/businesses/4/portada.png",
+    "photos": [
+      "/uploads/businesses/4/portada.png",
+      "/uploads/businesses/4/los nichos 2.webp",
+      "/uploads/businesses/4/los nichos 3.webp",
+      "/uploads/businesses/4/los nichos 4.jpg",
+      "/uploads/businesses/4/los nichos 5.jpg",
+      "/uploads/businesses/4/WhatsApp Image 2026-02-28 at 10.26.20 AM (1).jpeg",
+      "/uploads/businesses/4/WhatsApp Image 2026-02-28 at 10.26.20 AM (2).jpeg",
+      "/uploads/businesses/4/WhatsApp Image 2026-02-28 at 10.26.20 AM (3).jpeg",
+      "/uploads/businesses/4/WhatsApp Image 2026-02-28 at 10.26.20 AM (4).jpeg",
+      "/uploads/businesses/4/WhatsApp Image 2026-02-28 at 10.26.20 AM (5).jpeg",
+      "/uploads/businesses/4/WhatsApp Image 2026-02-28 at 10.26.20 AM (6).jpeg",
+      "/uploads/businesses/4/WhatsApp Image 2026-02-28 at 10.26.20 AM.jpeg",
+      "/uploads/businesses/4/WhatsApp Image 2026-02-28 at 10.26.21 AM (1).jpeg",
+      "/uploads/businesses/4/WhatsApp Image 2026-02-28 at 10.26.21 AM (2).jpeg",
+      "/uploads/businesses/4/WhatsApp Image 2026-02-28 at 10.26.21 AM (3).jpeg",
+      "/uploads/businesses/4/WhatsApp Image 2026-02-28 at 10.26.21 AM.jpeg"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 6,
+    "nombre": "Restaurante Papantla Kachikin",
+    "giros": [
+      "restaurante"
+    ],
+    "descripcion": "Disfruta sabores veracruzanos: postres, helados, pastas y chilaquiles.",
+    "descripcionLarga": "Este restaurante se caracteriza por formar parte del ambiente culinario tradicional de Papantla, una ciudad conocida por su cultura totonaca, su historia ligada a la vainilla y su gastronomía regional. Lugares como Kachikin suelen representar el estilo de restaurantes familiares veracruzanos, donde el enfoque principal es ofrecer comida con sazón casera, porciones abundantes y un ambiente sencillo pero agradable. Es el tipo de lugar pensado para comidas cotidianas, reuniones familiares o convivencias entre amigos.",
+    "direccion": "prol 16 de septiembre col sentimientos papantecos,papantla ver",
+    "referencia": "frente al poder judicial",
+    "telefono": "7841335190",
+    "phoneDigits": "7841335190",
+    "email": "RESTAURANTEPAPANTLA@GMAIL.COM",
+    "redes": "https://www.facebook.com/RestaurantPapantla",
+    "horario": "8:00 am-7:00pm",
+    "precios": "$100-$200",
+    "pagos": [
+      "Efectivo",
+      "Transferencia",
+      "Tarjetas de crédito/débito"
+    ],
+    "servicios": "",
+    "especial": "cuenta con area de terraza al aire libre, un ambiente agradable mientras disfruta de una rica comida",
+    "idiomas": "no",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "http://google.com/maps/place/restaurante+papantla+kachikin/data=!4m2!3m1!1s0x85da452d2bad5617:0x16a71c5fd6296511?sa=X&ved=1t:242&ictx=111",
+    "accesible": true,
+    "extras": [
+      "Wi-Fi",
+      "Estacionamiento",
+      "Baños públicos"
+    ],
+    "certificaciones": "no",
+    "photo": "/uploads/businesses/6/portada.jpeg",
+    "photos": [
+      "/uploads/businesses/6/portada.jpeg",
+      "/uploads/businesses/6/WhatsApp Image 2026-04-16 at 1.35.28 PM.jpeg",
+      "/uploads/businesses/6/WhatsApp Image 2026-04-16 at 1.35.29 PM (1).jpeg",
+      "/uploads/businesses/6/WhatsApp Image 2026-04-16 at 1.35.29 PM.jpeg"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 7,
+    "nombre": "La Choza de Lucy",
+    "giros": [
+      "restaurante"
+    ],
+    "descripcion": "Ambiente acogedor para disfrutar en familia el sabor del mar.",
+    "descripcionLarga": "En La Choza de Lucy te recibe un ambiente acogedor y familiar donde el mar se convierte en protagonista desde el primer bocado, pues su menú rebosa platillos frescos como camarones al mojo de ajo, cóctel de camarón, pescadito a la diabla o huachinango, todos preparados con sabores veracruzanos auténticos, acompañados de ensaladas, sopas de mariscos y botanas para compartir; cada visita es una combinación de calidad, servicio rápido y porciones generosas, ideal para disfrutar con la familia o amigos, en un espacio cálido con servicio atento, ambiente casual tranquilo, música y esas charlas largas al ritmo de olas culinarias que te recuerdan por qué Papantla presume no solo su vainilla sino también el gusto por el buen mar.",
+    "direccion": "Calle 16 de Septiembre 829, Centro,93400, Papantla, Ver.",
+    "referencia": "A unos metros de General de Muebles.",
+    "telefono": "7841236483",
+    "phoneDigits": "7841236483",
+    "email": "",
+    "redes": "https://www.facebook.com/share/1BxuCTRdU6/?mibextid=wwXIfr",
+    "horario": "09:30 a.m. a 06:30 p.m.",
+    "precios": "",
+    "pagos": [
+      "Efectivo",
+      "Transferencia",
+      "Tarjetas de crédito/débito"
+    ],
+    "servicios": "Pescados y mariscos",
+    "especial": "El sabor",
+    "idiomas": "Inglés",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "http://google.com/maps/place/la+choza+de+lucy/data=!4m2!3m1!1s0x85da441439111b47:0x98f53551a84b35f6?sa=X&ved=1t:242&ictx=111",
+    "accesible": true,
+    "extras": [
+      "Wi-Fi"
+    ],
+    "certificaciones": "Si",
+    "photo": "/uploads/businesses/7/portada.png",
+    "photos": [
+      "/uploads/businesses/7/portada.png",
+      "/uploads/businesses/7/choza2.JPG",
+      "/uploads/businesses/7/choza3.JPG",
+      "/uploads/businesses/7/choza4.JPG",
+      "/uploads/businesses/7/choza5.JPG",
+      "/uploads/businesses/7/chozalogo.png"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 8,
+    "nombre": "Pizzas Uli 16 de Septiembre",
+    "giros": [
+      "restaurante"
+    ],
+    "descripcion": "un lugar con una buena variedad de pizzas y volovanes agrables.",
+    "descripcionLarga": "En Pizzas y Volovanes El Uli sentirás desde la primera mordida que estás en un lugar pensado para compartir: un espacio accesible donde la familia y los amigos se reúnen alrededor de pizzas hechas al momento con variedad de ingredientes, volovanes crujientes ideales para botanas o para compartir, un servicio ágil que procura que tu orden llegue con prontitud, además de opciones de comer en el sitio o llevar; su ubicación céntrica en Papantla lo hace conveniente, el ambiente relajado invita a quedarte platicando mientras saboreas combinaciones clásicas o creativas, todo con atención cálida, precios modestos y la certeza de que aquí comer bien no requiere complicaciones ni grandes costos.",
+    "direccion": "Calle 16 ee Septiembre 800, Centro, 93400, Papantla, Ver.r.",
+    "referencia": "Frente a Cinebox",
+    "telefono": "7841389888",
+    "phoneDigits": "7841389888",
+    "email": "pizzeria.el.uli@gmail.com",
+    "redes": "https://www.facebook.com/pizzasyvolovaneseluli?mibextid=wwXIfr&mibextid=wwXIfr",
+    "horario": "01:00 p.m. a 10:30 p.m.",
+    "precios": "",
+    "pagos": [
+      "Efectivo",
+      "Tarjetas de crédito/débito"
+    ],
+    "servicios": "Pizzas y Volovanes",
+    "especial": "pizzas, volovanes y entrega inmediata",
+    "idiomas": "",
+    "dias": "Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "https://www.google.com/maps/place/Pizzas+y+Volovanes+El+Uli+Sucursal+Centro/@20.4460647,-97.329979,16z/data=!4m10!1m2!2m1!1sel+uli!3m6!1s0x85da443a39535449:0xd49a0b981cf60670!8m2!3d20.4460647!4d-97.3209668!15sCgZlbCB1bGlaCCIGZWwgdWxpkgEQcGl6emFfcmVzdGF1cmFudKoBLhABMh4QASIaBcLRwOgMSTpBqf0IYrT8JSZKhHXdE9XX7KMyChACIgZlbCB1bGngAQA!16s%2Fg%2F11ckz9bf_g?entry=ttu&g_ep=EgoyMDI1MDkwOS4wIKXMDSoASAFQAw%3D%3D",
+    "accesible": true,
+    "extras": [
+      "Wi-Fi"
+    ],
+    "certificaciones": "Si",
+    "photo": "/uploads/businesses/8/portada.jpeg",
+    "photos": [
+      "/uploads/businesses/8/portada.jpeg",
+      "/uploads/businesses/8/WhatsApp Image 2026-04-15 at 11.03.55 PM.jpeg",
+      "/uploads/businesses/8/WhatsApp Image 2026-04-15 at 11.03.56 PM.jpeg",
+      "/uploads/businesses/8/WhatsApp Image 2026-04-15 at 11.03.57 PM.jpeg",
+      "/uploads/businesses/8/WhatsApp Image 2026-04-15 at 11.04.12 PM (1).jpeg",
+      "/uploads/businesses/8/WhatsApp Image 2026-04-15 at 11.04.12 PM.jpeg",
+      "/uploads/businesses/8/WhatsApp Image 2026-04-15 at 11.04.14 PM.jpeg",
+      "/uploads/businesses/8/WhatsApp Image 2026-04-15 at 11.04.20 PM.jpeg",
+      "/uploads/businesses/8/WhatsApp Image 2026-04-15 at 11.04.23 PM.jpeg",
+      "/uploads/businesses/8/WhatsApp Image 2026-04-15 at 11.04.28 PM.jpeg",
+      "/uploads/businesses/8/WhatsApp Image 2026-04-15 at 11.04.29 PM (1).jpeg",
+      "/uploads/businesses/8/WhatsApp Image 2026-04-15 at 11.04.29 PM.jpeg",
+      "/uploads/businesses/8/WhatsApp Image 2026-04-15 at 11.04.38 PM.jpeg",
+      "/uploads/businesses/8/WhatsApp Image 2026-04-15 at 11.04.40 PM.jpeg",
+      "/uploads/businesses/8/WhatsApp Image 2026-04-15 at 11.04.41 PM.jpeg"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 9,
+    "nombre": "Al Son de Chapala",
+    "giros": [
+      "restaurante"
+    ],
+    "descripcion": "Perfecto para ver deportes con amigos y disfrutar del ambiente al aire libre.",
+    "descripcionLarga": "En Al Son de Chapala encontrarás el punto perfecto donde la pasión por el mar se mezcla con la alegría de compartir: imagina ver el partido más esperado o escuchar mariachi en vivo mientras saboreas ceviches, camarones al mojo de ajo, cocteles frescos y otros mariscos preparados con autenticidad veracruzana; todo en un ambiente abierto, informal y familiar, ideal para disfrutar con amigos o con niños, con música que anima, servicio ágil que atiende cada detalle, sabores contundentes y porciones generosas; con un espacio accesible, buena ubicación en Papantla, horarios amplios para que no pierdas la cena ni el partido, y esa vibra donde cada visita no solo es comer, sino compartir risas, historias y mariscos con gusto.",
+    "direccion": "Calle Reforma 100, Centro, 93400, Papantla,Ver.",
+    "referencia": "Frente al Parque Central Israel C. Tellez",
+    "telefono": "7848888500",
+    "phoneDigits": "7848888500",
+    "email": "alsondechapala@gmail.com",
+    "redes": "https://www.facebook.com/share/1CoJSu5Jyc/?mibextid=wwXIfr",
+    "horario": "09:00 a.m. a 10:00 p.m.",
+    "precios": "",
+    "pagos": [
+      "Efectivo",
+      "Transferencia",
+      "Tarjetas de crédito/débito"
+    ],
+    "servicios": "Carnes, mariscos y Comida Regional",
+    "especial": "Los mariscos",
+    "idiomas": "Inglés",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "https://www.google.com/maps/place/al+son+de+chapala/data=!4m2!3m1!1s0x85da443aefef6a43:0x62a9c8959c6be6a0?sa=X&ved=1t:242&ictx=111",
+    "accesible": false,
+    "extras": [
+      "Wi-Fi"
+    ],
+    "certificaciones": "Si",
+    "photo": "/uploads/businesses/9/portada.jpg",
+    "photos": [
+      "/uploads/businesses/9/portada.jpg",
+      "/uploads/businesses/9/chapala 2.jpg",
+      "/uploads/businesses/9/chapala 3.jpg",
+      "/uploads/businesses/9/chapala 5.jpg",
+      "/uploads/businesses/9/chapala4.jpg"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 10,
+    "nombre": "Restaurante Don Pope",
+    "giros": [
+      "restaurante"
+    ],
+    "descripcion": "Asientos al aire libre · Buenos cócteles.",
+    "descripcionLarga": "En Don Pope te espera un espacio al aire libre donde puedes relajarte con amigos o en familia, disfrutando no solo de buenos cócteles cuidadosamente preparados y de una atención cálida, sino también de un menú variado que va desde carnes asadas, hamburguesas gourmet, pizzas de corte contemporáneo hasta especialidades mexicanas acompañadas de tortillas hechas a mano, salsas caseras, guarniciones abundantes y la frescura con que todo se prepara al momento; además cuentan con cerveza artesanal local —una de sus grandes distinciones— y opciones para llevar (“kilos”) ideales si vas en grupo o tienes un plan especial; ambiente informal pero muy presente, ideal para cenas relajadas, sobremesas largas o simplemente para saborear algo distinto con buen sabor y buen servicio.",
+    "direccion": "Calle Francisco I. Madero 206, Centro, 93400, Papantla,Ver.",
+    "referencia": "Frente al Mercado de Artesanias.",
+    "telefono": "7841170666",
+    "phoneDigits": "7841170666",
+    "email": "lhg2102@hotmail.com",
+    "redes": "https://www.facebook.com/share/17Gq5yZX1s/?mibextid=wwXIfr",
+    "horario": "08:30 a.m. a 10:30 p.m.",
+    "precios": "",
+    "pagos": [
+      "Efectivo",
+      "Transferencia",
+      "Tarjetas de crédito/débito"
+    ],
+    "servicios": "Carnes, pizzas, comiida regional, vinos, cerveza artesanal, productos con vainilla natural",
+    "especial": "Productos con vainilla y cerveza artesanal",
+    "idiomas": "Inglés",
+    "dias": "Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "http://google.com/maps/place/don+pope/data=!4m2!3m1!1s0x85da4543e4f383cd:0x4e65246ccec24a34?sa=X&ved=1t:242&ictx=111",
+    "accesible": false,
+    "extras": [
+      "Wi-Fi"
+    ],
+    "certificaciones": "Si",
+    "photo": "/uploads/businesses/10/portada.JPG",
+    "photos": [
+      "/uploads/businesses/10/portada.JPG",
+      "/uploads/businesses/10/pope 1.jpg",
+      "/uploads/businesses/10/pope 3.webp",
+      "/uploads/businesses/10/pope2.webp",
+      "/uploads/businesses/10/pope4.webp"
+    ],
+    "menuPhotos": [
+      "/uploads/menus/10/WhatsApp Image 2025-09-23 at 6.19.55 PM (1).jpeg",
+      "/uploads/menus/10/WhatsApp Image 2025-09-23 at 6.19.55 PM.jpeg",
+      "/uploads/menus/10/WhatsApp Image 2025-09-23 at 6.19.56 PM.jpeg",
+      "/uploads/menus/10/WhatsApp Image 2025-09-23 at 6.19.57 PM.jpeg"
+    ],
+    "menuPdfUrl": null,
+    "menuDigital": [
+      {
+        "id": "pope-1",
+        "nombre": "Hamburguesa Hawaiana",
+        "precio": 110.0,
+        "categoria": "Hamburguesas & Pepitos",
+        "descripcion": "Nuestra receta casera con carne de res, queso amarillo, queso de hebra, queso mozzarella, jamón, piña asada y vegetales. Incluye papas a la francesa."
+      },
+      {
+        "id": "pope-2",
+        "nombre": "Hamburguesa Luchessi Angus",
+        "precio": 145.0,
+        "categoria": "Hamburguesas & Pepitos",
+        "descripcion": "Jugosa carne molida de Sirloin, con fundido de quesos, queso de hebra, queso mozzarella y vegetales. Incluye papas a la francesa."
+      },
+      {
+        "id": "pope-3",
+        "nombre": "Hamburguesa Smash Burger",
+        "precio": 165.0,
+        "categoria": "Hamburguesas & Pepitos",
+        "descripcion": "Doble carne Smash Burger con cebolla caramelizada, bastante queso fundido, tocino crujiente y vegetales. Incluye papas a la francesa."
+      },
+      {
+        "id": "pope-4",
+        "nombre": "Hamburguesa Patrona",
+        "precio": 140.0,
+        "categoria": "Hamburguesas & Pepitos",
+        "descripcion": "150 gramos de corte de arrachera seleccionada, con queso amarillo, hebra, mozzarella, guacamole de la casa, julianas de tortilla frita y vegetales. Incluye papas a la francesa."
+      },
+      {
+        "id": "pope-5",
+        "nombre": "Hamburguesa Ñam Ñam",
+        "precio": 120.0,
+        "categoria": "Hamburguesas & Pepitos",
+        "descripcion": "Receta casera de hamburguesa con queso amarillo, hebra, mozzarella, tocino crujiente, relleno de queso fundido y aguacate fresco. Incluye papas a la francesa."
+      },
+      {
+        "id": "pope-6",
+        "nombre": "Hamburguesa Pope Fried Chicken",
+        "precio": 120.0,
+        "categoria": "Hamburguesas & Pepitos",
+        "descripcion": "Pollo natural marinado y frito crujiente, con queso amarillo, hebra, mozzarella, tocino y relleno de queso fundido. Incluye papas a la francesa."
+      },
+      {
+        "id": "pope-7",
+        "nombre": "Pepito de Arrachera",
+        "precio": 135.0,
+        "categoria": "Hamburguesas & Pepitos",
+        "descripcion": "Sándwich baguette con 150g de arrachera tierna a las brasas, queso mozzarella fundido y vegetales frescos. Incluye papas a la francesa."
+      },
+      {
+        "id": "pope-8",
+        "nombre": "Pepito Picaña",
+        "precio": 170.0,
+        "categoria": "Hamburguesas & Pepitos",
+        "descripcion": "Sándwich baguette con 150g de picaña premium a las brasas, queso mozzarella fundido y vegetales frescos. Incluye papas a la francesa."
+      },
+      {
+        "id": "pope-9",
+        "nombre": "Choripán Argentino",
+        "precio": 135.0,
+        "categoria": "Hamburguesas & Pepitos",
+        "descripcion": "150g de auténtico chorizo argentino asado en pan baguette con queso mozzarella fundido, vegetales y aderezo chimichurri. Incluye papas a la francesa."
+      },
+      {
+        "id": "pope-10",
+        "nombre": "Pizza Don Poperoni",
+        "precio": 150.0,
+        "categoria": "Pizzas Artesanales",
+        "descripcion": "Pizza artesanal de 35 cm con abundante salsa de tomate especial, queso mozzarella y pepperoni."
+      },
+      {
+        "id": "pope-11",
+        "nombre": "Pizza Che Boluda",
+        "precio": 170.0,
+        "categoria": "Pizzas Artesanales",
+        "descripcion": "Pizza artesanal de 35 cm preparada con chorizo argentino, pepperoni y mezcla de quesos."
+      },
+      {
+        "id": "pope-12",
+        "nombre": "Pizza de Pastor",
+        "precio": 165.0,
+        "categoria": "Pizzas Artesanales",
+        "descripcion": "Pizza artesanal de 35 cm con carne de cerdo al pastor marinada y trozos de piña asada."
+      },
+      {
+        "id": "pope-13",
+        "nombre": "Pizza de Esquite",
+        "precio": 165.0,
+        "categoria": "Pizzas Artesanales",
+        "descripcion": "Nuestra especial pizza de 35 cm con base de crema de quesos, elote preparado y chile en polvo."
+      },
+      {
+        "id": "pope-14",
+        "nombre": "Pizza Strecci",
+        "precio": 220.0,
+        "categoria": "Pizzas Artesanales",
+        "descripcion": "Pizza artesanal premium de 35 cm con finas rebanadas de jamón serrano y selección de vegetales."
+      },
+      {
+        "id": "pope-15",
+        "nombre": "Lasaña Rústica",
+        "precio": 180.0,
+        "categoria": "Pastas & Ensaladas",
+        "descripcion": "Lasaña clásica boloñesa con el toque de la casa, acompañada con guarnición de ensalada fresca."
+      },
+      {
+        "id": "pope-16",
+        "nombre": "Pasta Corleone con Camarones",
+        "precio": 215.0,
+        "categoria": "Pastas & Ensaladas",
+        "descripcion": "Espagueti en salsa cremosa de champiñones con camarones salteados."
+      },
+      {
+        "id": "pope-17",
+        "nombre": "Pasta de la Casa",
+        "precio": 195.0,
+        "categoria": "Pastas & Ensaladas",
+        "descripcion": "Pasta con verduras salteadas a la mantequilla y especies, acompañada con proteína a elegir: arrachera, pollo, lomo de atún o camarones."
+      },
+      {
+        "id": "pope-18",
+        "nombre": "Ensalada Clemenza",
+        "precio": 165.0,
+        "categoria": "Pastas & Ensaladas",
+        "descripcion": "Mix de lechugas, pipián, jitomate cherry, queso provolone, queso Philadelphia, trozos de durazno en almíbar, nuez y jamón serrano."
+      },
+      {
+        "id": "pope-19",
+        "nombre": "Chamorro Adobado o Empipianado",
+        "precio": 210.0,
+        "categoria": "Cortes & Entradas",
+        "descripcion": "800g de chamorro de cerdo horneado con receta especial de Doña Chuy (adobado o empipianado), servido con chiles toreados y tortillas de maíz."
+      },
+      {
+        "id": "pope-20",
+        "nombre": "Tripa al Chileseco",
+        "precio": 175.0,
+        "categoria": "Cortes & Entradas",
+        "descripcion": "300g de tripa de res frita súper doradita, servida con cebolla asada, chiles toreados y tortillas."
+      },
+      {
+        "id": "pope-21",
+        "nombre": "Tabla Botanera",
+        "precio": 220.0,
+        "categoria": "Cortes & Entradas",
+        "descripcion": "Orden de chistorra, queso asadero fundido y chorizo ahumado, acompañada con cebolla asada, chiles y tortillas."
+      },
+      {
+        "id": "pope-22",
+        "nombre": "Corte Arrachera (300g)",
+        "precio": 230.0,
+        "categoria": "Cortes & Entradas",
+        "descripcion": "300 gramos de jugosa arrachera a la parrilla, acompañada con verduras salteadas, chiles toreados y tortillas."
+      },
+      {
+        "id": "pope-23",
+        "nombre": "Corte Rib Eye (350g)",
+        "precio": 295.0,
+        "categoria": "Cortes & Entradas",
+        "descripcion": "350 gramos de Rib Eye marinado a la parrilla con mantequilla y ajo, cebollas asadas, verduras salteadas, chiles y tortillas."
+      },
+      {
+        "id": "pope-24",
+        "nombre": "Corte Picaña al Ajillo (350g)",
+        "precio": 330.0,
+        "categoria": "Cortes & Entradas",
+        "descripcion": "350 gramos de picaña premium al ajillo con mantequilla, cebollas asadas, chiles toreados, tortillas y verduras salteadas."
+      },
+      {
+        "id": "pope-25",
+        "nombre": "Lomo de Salmón o Atún al Grill",
+        "precio": 275.0,
+        "categoria": "Cortes & Entradas",
+        "descripcion": "200g de lomo de salmón o atún al grill cocinado con mantequilla y ajo, verduras salteadas y tortillas."
+      },
+      {
+        "id": "pope-26",
+        "nombre": "Parrillada Don Pope (para 2 personas)",
+        "precio": 395.0,
+        "categoria": "Cortes & Entradas",
+        "descripcion": "Arrachera, picaña, pollo, queso asadero, chorizo ahumado, verduras salteadas, chiles toreados, tortillas y 2 porciones de ensalada."
+      },
+      {
+        "id": "pope-27",
+        "nombre": "Tacos de Pastor (4 piezas)",
+        "precio": 85.0,
+        "categoria": "Tacos & Antojitos",
+        "descripcion": "Cuatro tacos en tortilla de maíz con nuestra receta de carne al pastor con piña y cebolla asada."
+      },
+      {
+        "id": "pope-28",
+        "nombre": "Tacos de Arrachera al Gratín (4 piezas)",
+        "precio": 120.0,
+        "categoria": "Tacos & Antojitos",
+        "descripcion": "Cuatro tacos en tortilla de maíz con arrachera jugosa a la parrilla y queso mozzarella gratinado."
+      },
+      {
+        "id": "pope-29",
+        "nombre": "Empanadas Argentinas (Espinaca o Carne)",
+        "precio": 35.0,
+        "categoria": "Tacos & Antojitos",
+        "descripcion": "Empanada artesanal estilo argentino rellena de crema de espinacas o carne molida sazonada."
+      },
+      {
+        "id": "pope-30",
+        "nombre": "Esquites con Arrachera o Camarones (400ml)",
+        "precio": 175.0,
+        "categoria": "Tacos & Antojitos",
+        "descripcion": "Vaso de esquite preparado de 400ml coronado con arrachera asada o camarones salteados."
+      },
+      {
+        "id": "pope-31",
+        "nombre": "Copa de Clericot",
+        "precio": 90.0,
+        "categoria": "Bebidas & Postres",
+        "descripcion": "Copa de clericot tradicional preparado con vino tinto o blanco y fruta picada."
+      },
+      {
+        "id": "pope-32",
+        "nombre": "Carajillo Tradicional Licor 43",
+        "precio": 110.0,
+        "categoria": "Bebidas & Postres",
+        "descripcion": "Bebida digestiva de espresso con Licor 43 servido con hielo."
+      },
+      {
+        "id": "pope-33",
+        "nombre": "Agua de Jamaica o Horchata (Vaso)",
+        "precio": 40.0,
+        "categoria": "Bebidas & Postres",
+        "descripcion": "Vaso de agua fresca natural de jamaica o de horchata casera."
+      },
+      {
+        "id": "pope-34",
+        "nombre": "Plátanos Flameados Don Pope",
+        "precio": 150.0,
+        "categoria": "Bebidas & Postres",
+        "descripcion": "Especialidad dulce de plátanos flameados al licor servidos calientes."
+      },
+      {
+        "id": "pope-35",
+        "nombre": "Pay de Queso con Frutos Rojos",
+        "precio": 80.0,
+        "categoria": "Bebidas & Postres",
+        "descripcion": "Rebanada de pay de queso horneado cubierto con jalea de frutos rojos."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "nombre": "Restaurante Humo",
+    "giros": [
+      "restaurante"
+    ],
+    "descripcion": "Con esencia totonaca y ambiente tranquilo para disfrutar cada platillo.",
+    "descripcionLarga": "En Restaurante Humo experimentarás desde el primer instante una fusión entre innovación y tradición: ubicado en el centro de Papantla, su cocina galardonada transforma la esencia totonaca en platillos únicos que se sienten, se huelen y se saborean, gracias al uso de ingredientes locales, técnicas creativas como adobos ahumados y acompañamientos inesperados, todo servido en un ambiente tranquilo ideal para charlas pausadas, celebraciones íntimas o una comida especial; con servicio amable que cuida cada detalle, variedades de menú que incluyen desayunos gourmet, comidas y cenas, opciones para banquetes adaptados a tu presupuesto, y horarios amplios para que siempre haya oportunidad de disfrutarlo, ya sea para saborear costillas en adobo, tortillas artesanales, platillos que incorporan vainilla de Papantla o combinaciones que sorprenden, conviertiéndolo en destino imperdible para quienes buscan algo más que comida: una experiencia cultural que trasciende el paladar.",
+    "direccion": "Callejon 16 de Septiembre 104, Centro, 93400, Papantla, Ver.",
+    "referencia": "Frente a Caja Popular Mexicana.",
+    "telefono": "7841268450",
+    "phoneDigits": "7841268450",
+    "email": "cinthia152@gmai.com",
+    "redes": "https://www.facebook.com/share/1BdPeKiEXD/?mibextid=wwXIfr",
+    "horario": "12:30 p.m. a 10:00 p.m.",
+    "precios": "",
+    "pagos": [
+      "Efectivo",
+      "Tarjetas de crédito/débito"
+    ],
+    "servicios": "Carne, marisco, comida regional, barra de bebidas.",
+    "especial": "Su chef",
+    "idiomas": "Inglés",
+    "dias": "Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "https://www.google.com/maps/place/Restaurante+Humo/@20.4450616,-97.3206326,17z/data=!3m1!4b1!4m6!3m5!1s0x85da4439ee734e99:0x79d996667373cf82!8m2!3d20.4450616!4d-97.3206326!16s%2Fg%2F11c3k9vbws?entry=ttu&g_ep=EgoyMDI1MDkwOS4wIKXMDSoASAFQAw%3D%3D",
+    "accesible": true,
+    "extras": [
+      "Wi-Fi"
+    ],
+    "certificaciones": "Si",
+    "photo": "/uploads/businesses/11/portada.jpg",
+    "photos": [
+      "/uploads/businesses/11/portada.jpg",
+      "/uploads/businesses/11/humo 2.jpg",
+      "/uploads/businesses/11/humo 3.webp",
+      "/uploads/businesses/11/humo 4.webp",
+      "/uploads/businesses/11/humo 5.webp",
+      "/uploads/businesses/11/WhatsApp Image 2025-09-23 at 5.22.52 PM.jpeg",
+      "/uploads/businesses/11/WhatsApp Image 2025-09-23 at 5.22.58 PM.jpeg",
+      "/uploads/businesses/11/WhatsApp Image 2025-09-23 at 5.23.04 PM.jpeg",
+      "/uploads/businesses/11/WhatsApp Image 2025-09-23 at 5.23.09 PM.jpeg"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": "/uploads/menus/11/MENU-HUMO.pdf",
+    "menuDigital": [
+      {
+        "id": "humo-1",
+        "nombre": "Frijoles Charros",
+        "precio": 50.0,
+        "categoria": "Caldos & Entradas",
+        "descripcion": "Frijoles charros preparados con embutidos y tocino al estilo tradicional."
+      },
+      {
+        "id": "humo-2",
+        "nombre": "Sopa Azteca",
+        "precio": 70.0,
+        "categoria": "Caldos & Entradas",
+        "descripcion": "Clásica sopa de tortilla con tiras crujientes, queso y aguacate."
+      },
+      {
+        "id": "humo-3",
+        "nombre": "Caldo Tlalpeño",
+        "precio": 90.0,
+        "categoria": "Caldos & Entradas",
+        "descripcion": "Caldo rojo de pollo deshebrado con garbanzos, queso, vegetales y aguacate, aromatizado con epazote."
+      },
+      {
+        "id": "humo-4",
+        "nombre": "Caldo Especial de Camarón",
+        "precio": 185.0,
+        "categoria": "Caldos & Entradas",
+        "descripcion": "Caldo rojo especial de camarón con orejitas de masa con pipián, aromatizado con epazote."
+      },
+      {
+        "id": "humo-5",
+        "nombre": "Guacamole",
+        "precio": 80.0,
+        "categoria": "Caldos & Entradas",
+        "descripcion": "Aguacate machacado preparado con cebolla, jitomate y cilantro fresco."
+      },
+      {
+        "id": "humo-6",
+        "nombre": "Molotes de Plátano rellenos de Camarón",
+        "precio": 100.0,
+        "categoria": "Caldos & Entradas",
+        "descripcion": "Molotes de plátano macho rellenos de camarón, acompañados con aguacate y cebolla."
+      },
+      {
+        "id": "humo-7",
+        "nombre": "Queso Asado al Acuyo",
+        "precio": 110.0,
+        "categoria": "Caldos & Entradas",
+        "descripcion": "Queso asado envuelto en hoja de acuyo (hoja santa), en salsa de tres chiles y un toque de vainilla."
+      },
+      {
+        "id": "humo-8",
+        "nombre": "Queso Asado con Chistorra",
+        "precio": 115.0,
+        "categoria": "Caldos & Entradas",
+        "descripcion": "Queso asado acompañado de chistorra asada y guacamole fresco."
+      },
+      {
+        "id": "humo-9",
+        "nombre": "Marqueta de Frijol",
+        "precio": 60.0,
+        "categoria": "Caldos & Entradas",
+        "descripcion": "Marqueta de frijol servida con tres quesadillas de comal aromatizadas con epazote."
+      },
+      {
+        "id": "humo-10",
+        "nombre": "Queso Fundido (Natural)",
+        "precio": 75.0,
+        "categoria": "Caldos & Entradas",
+        "descripcion": "Queso fundido al horno de sabor natural, incluye tortillas de harina calentitas."
+      },
+      {
+        "id": "humo-11",
+        "nombre": "Queso Fundido (Chorizo)",
+        "precio": 90.0,
+        "categoria": "Caldos & Entradas",
+        "descripcion": "Queso fundido al horno con chorizo, incluye tortillas de harina calentitas."
+      },
+      {
+        "id": "humo-12",
+        "nombre": "Queso Fundido (Chistorra)",
+        "precio": 95.0,
+        "categoria": "Caldos & Entradas",
+        "descripcion": "Queso fundido al horno con chistorra, incluye tortillas de harina calentitas."
+      },
+      {
+        "id": "humo-13",
+        "nombre": "Bocolitos Rellenos (5 piezas)",
+        "precio": 80.0,
+        "categoria": "Antojitos Regionales",
+        "descripcion": "Cinco piezas de bocolitos tradicionales rellenos de queso, chorizo o combinados."
+      },
+      {
+        "id": "humo-14",
+        "nombre": "Trío de Picadas",
+        "precio": 50.0,
+        "categoria": "Antojitos Regionales",
+        "descripcion": "Trío de picadas tradicionales preparadas con salsa roja, chile de mole y frijoles."
+      },
+      {
+        "id": "humo-15",
+        "nombre": "Enchiladas (5 piezas)",
+        "precio": 45.0,
+        "categoria": "Antojitos Regionales",
+        "descripcion": "Cinco enchiladas tradicionales a elegir: salsa roja, chile de mole o verdes."
+      },
+      {
+        "id": "humo-16",
+        "nombre": "Espolvoreadas de Pipián (5 piezas)",
+        "precio": 55.0,
+        "categoria": "Antojitos Regionales",
+        "descripcion": "Cinco enchiladas espolvoreadas con salsa de pipián tradicional."
+      },
+      {
+        "id": "humo-17",
+        "nombre": "Enfrijoladas (4 piezas)",
+        "precio": 45.0,
+        "categoria": "Antojitos Regionales",
+        "descripcion": "Cuatro tortillas bañadas en cremosa salsa de frijol, con queso y crema."
+      },
+      {
+        "id": "humo-18",
+        "nombre": "Chilaquiles con Pollo",
+        "precio": 85.0,
+        "categoria": "Antojitos Regionales",
+        "descripcion": "Chilaquiles rojos con pollo deshebrado, queso fresco, crema y cebolla."
+      },
+      {
+        "id": "humo-19",
+        "nombre": "Ensalada Humo",
+        "precio": 95.0,
+        "categoria": "Ensaladas",
+        "descripcion": "Cama de lechuga fresca con piña, betabel, queso panela y nuestra reducción clásica de jamaica."
+      },
+      {
+        "id": "humo-20",
+        "nombre": "Ensalada Rústica",
+        "precio": 95.0,
+        "categoria": "Ensaladas",
+        "descripcion": "Lechuga, manzana crujiente, arándanos, almendras tostadas y aderezo de mostaza y miel."
+      },
+      {
+        "id": "humo-21",
+        "nombre": "Ensalada César con Pollo",
+        "precio": 105.0,
+        "categoria": "Ensaladas",
+        "descripcion": "Cama de lechuga, crotones crujientes, pechuga de pollo a la plancha, queso parmesano y aderezo césar casero."
+      },
+      {
+        "id": "humo-22",
+        "nombre": "Ensalada de Pera",
+        "precio": 100.0,
+        "categoria": "Ensaladas",
+        "descripcion": "Mezcla de lechuga con pera fresca, queso crema, nuez de castilla y reducción de vinagre balsámico."
+      },
+      {
+        "id": "humo-23",
+        "nombre": "Pasta Carbonara",
+        "precio": 110.0,
+        "categoria": "Pastas & Mariscos",
+        "descripcion": "Espagueti con tocino dorado bañado en salsa cremosa de queso mozzarella."
+      },
+      {
+        "id": "humo-24",
+        "nombre": "Pasta Boloñesa",
+        "precio": 125.0,
+        "categoria": "Pastas & Mariscos",
+        "descripcion": "Pasta con salsa de tomate casera, carne molida de res seleccionada y queso parmesano rallado."
+      },
+      {
+        "id": "humo-25",
+        "nombre": "Pasta Alfredo con Camarones",
+        "precio": 160.0,
+        "categoria": "Pastas & Mariscos",
+        "descripcion": "Pasta con camarones salteados a la mantequilla en salsa cremosa de cúrcuma y queso mozzarella."
+      },
+      {
+        "id": "humo-26",
+        "nombre": "Pasta en Crema de Vainilla con Camarones",
+        "precio": 180.0,
+        "categoria": "Pastas & Mariscos",
+        "descripcion": "Exclusiva receta de pasta con camarones bañados en crema saborizada con auténtica vainilla papanteca."
+      },
+      {
+        "id": "humo-27",
+        "nombre": "Tochón",
+        "precio": 60.0,
+        "categoria": "Pastas & Mariscos",
+        "descripcion": "Cremoso de aguacate con camarones salteados y chorizo regional."
+      },
+      {
+        "id": "humo-28",
+        "nombre": "Camarones Xanath",
+        "precio": 210.0,
+        "categoria": "Pastas & Mariscos",
+        "descripcion": "Camarones preparados en una cremosa y aromática salsa de vainilla de Papantla."
+      },
+      {
+        "id": "humo-29",
+        "nombre": "Camarones al Gusto",
+        "precio": 200.0,
+        "categoria": "Pastas & Mariscos",
+        "descripcion": "Preparados a elección: salsa Humo especial, al mojo de ajo, a la diabla, a la chilpaya, enchipotlados con vainilla, empanizados o al chiltepín."
+      },
+      {
+        "id": "humo-30",
+        "nombre": "Burrito de Arrachera",
+        "precio": 100.0,
+        "categoria": "Carnes & Cortes",
+        "descripcion": "Burrito gigante de arrachera con queso mozzarella, lechuga, chiles toreados, acompañado de frijoles charros."
+      },
+      {
+        "id": "humo-31",
+        "nombre": "Tacos de Arrachera (4 piezas)",
+        "precio": 115.0,
+        "categoria": "Carnes & Cortes",
+        "descripcion": "Cuatro tacos de arrachera acompañados con cebollitas asadas."
+      },
+      {
+        "id": "humo-32",
+        "nombre": "Cecina Regional",
+        "precio": 195.0,
+        "categoria": "Carnes & Cortes",
+        "descripcion": "Cecina típica acompañada de enmoladas, plátanos machos fritos, queso asado y frijoles."
+      },
+      {
+        "id": "humo-33",
+        "nombre": "Costillas al Chiltepín",
+        "precio": 155.0,
+        "categoria": "Carnes & Cortes",
+        "descripcion": "Costillas preparadas al estilo picosito con chile chiltepín, servidas con enchiladas rojas y frijoles."
+      },
+      {
+        "id": "humo-34",
+        "nombre": "Costillas en Adobo",
+        "precio": 160.0,
+        "categoria": "Carnes & Cortes",
+        "descripcion": "Costillas en adobo tradicional, acompañadas con espolvoreadas y frijoles."
+      },
+      {
+        "id": "humo-35",
+        "nombre": "Parrillada Especial (p/2 personas)",
+        "precio": 320.0,
+        "categoria": "Carnes & Cortes",
+        "descripcion": "Costilla, bistec, salchichón, queso asado, pollo, cebollitas, nopales, chiles toreados y frijoles charros."
+      },
+      {
+        "id": "humo-36",
+        "nombre": "Parrillada Especial (p/4 personas)",
+        "precio": 580.0,
+        "categoria": "Carnes & Cortes",
+        "descripcion": "Parrillada abundante de costilla, bistec, salchichón, queso asado, pollo, nopales, cebollitas, chiles y frijoles charros."
+      },
+      {
+        "id": "humo-37",
+        "nombre": "Parrillada Humo (p/2 personas)",
+        "precio": 370.0,
+        "categoria": "Carnes & Cortes",
+        "descripcion": "Cortes selectos de sirloin, bistec de cerdo, chistorra, pollo, queso asado, nopales, chiles toreados y frijoles."
+      },
+      {
+        "id": "humo-38",
+        "nombre": "Tripa de Leche con Chiltepín",
+        "precio": 120.0,
+        "categoria": "Carnes & Cortes",
+        "descripcion": "Tripa de leche frita sazonada con chile chiltepín, cilantro, cebolla picada y tortillas de comal."
+      },
+      {
+        "id": "humo-39",
+        "nombre": "Pechuga de Pollo a la Plancha",
+        "precio": 150.0,
+        "categoria": "Carnes & Cortes",
+        "descripcion": "Jugosa pechuga de pollo a la plancha con guarnición de ensalada o papas."
+      },
+      {
+        "id": "humo-40",
+        "nombre": "Arrachera (200g)",
+        "precio": 195.0,
+        "categoria": "Carnes & Cortes",
+        "descripcion": "Corte de arrachera seleccionada de 200 gramos a las brasas."
+      },
+      {
+        "id": "humo-41",
+        "nombre": "Arrachera Gratinada (200g)",
+        "precio": 215.0,
+        "categoria": "Carnes & Cortes",
+        "descripcion": "Corte de arrachera a las brasas de 200 gramos con queso mozzarella fundido."
+      },
+      {
+        "id": "humo-42",
+        "nombre": "T-Bone (350g)",
+        "precio": 250.0,
+        "categoria": "Carnes & Cortes",
+        "descripcion": "Corte premium T-Bone de 350 gramos a las brasas, con papas gajo y chiles toreados."
+      },
+      {
+        "id": "humo-43",
+        "nombre": "Rib-Eye (350g)",
+        "precio": 270.0,
+        "categoria": "Carnes & Cortes",
+        "descripcion": "Corte selecto Rib-Eye de 350 gramos a las brasas, con papas gajo y chiles toreados."
+      },
+      {
+        "id": "humo-44",
+        "nombre": "Mole Papanteco con Pollo",
+        "precio": 150.0,
+        "categoria": "Carnes & Cortes",
+        "descripcion": "Mole tradicional hecho en Papantla servido con pollo y arroz rojo regional."
+      },
+      {
+        "id": "humo-45",
+        "nombre": "Pizza Hawaiana",
+        "precio": 75.0,
+        "categoria": "Pizzas",
+        "descripcion": "Jamón, piña y queso fundido sobre salsa de tomate (24 cm aprox)."
+      },
+      {
+        "id": "humo-46",
+        "nombre": "Pizza Pepperoni",
+        "precio": 75.0,
+        "categoria": "Pizzas",
+        "descripcion": "Abundante pepperoni y queso fundido sobre salsa de tomate (24 cm aprox)."
+      },
+      {
+        "id": "humo-47",
+        "nombre": "Pizza Margarita",
+        "precio": 75.0,
+        "categoria": "Pizzas",
+        "descripcion": "Queso mozzarella, jitomate fresco y hojas de albahaca (24 cm aprox)."
+      },
+      {
+        "id": "humo-48",
+        "nombre": "Pizza Humo Especial",
+        "precio": 90.0,
+        "categoria": "Pizzas",
+        "descripcion": "Especialidad de la casa con pepperoni, piña, jamón, chorizo y abundante queso (24 cm aprox)."
+      },
+      {
+        "id": "humo-49",
+        "nombre": "Pizza Carnes Frías / Chorizo Hot",
+        "precio": 80.0,
+        "categoria": "Pizzas",
+        "descripcion": "Combinación de carnes frías o chorizo hot con jalapeños (24 cm aprox)."
+      },
+      {
+        "id": "humo-50",
+        "nombre": "Pizza de Arrachera",
+        "precio": 95.0,
+        "categoria": "Pizzas",
+        "descripcion": "Corte de arrachera, cebolla morada caramelizada y mezcla de quesos (24 cm aprox)."
+      },
+      {
+        "id": "humo-51",
+        "nombre": "Pizza de Camarones",
+        "precio": 185.0,
+        "categoria": "Pizzas",
+        "descripcion": "Camarones preparados, chorizo español, cebolla morada y queso parmesano (24 cm aprox)."
+      },
+      {
+        "id": "humo-52",
+        "nombre": "Hamburguesa Crispy Chicken",
+        "precio": 100.0,
+        "categoria": "Hamburguesas & Botanas",
+        "descripcion": "Pollo crujiente empanizado de boneless bañado en deliciosa salsa BBQ."
+      },
+      {
+        "id": "humo-53",
+        "nombre": "Hamburguesa Humo",
+        "precio": 95.0,
+        "categoria": "Hamburguesas & Botanas",
+        "descripcion": "Doble carne rellena con queso mozzarella fundido, incluye papas gajo o a la francesa."
+      },
+      {
+        "id": "humo-54",
+        "nombre": "Hamburguesa Big Humo",
+        "precio": 110.0,
+        "categoria": "Hamburguesas & Botanas",
+        "descripcion": "Doble carne rellena de mozzarella con tocino, piña asada, salsa BBQ, incluye papas gajo o a la francesa."
+      },
+      {
+        "id": "humo-55",
+        "nombre": "Hamburguesa Especial",
+        "precio": 95.0,
+        "categoria": "Hamburguesas & Botanas",
+        "descripcion": "Hamburguesa de jamón, salchicha, queso mozzarella fundido y papas a la francesa."
+      },
+      {
+        "id": "humo-56",
+        "nombre": "Boneless de Pollo",
+        "precio": 95.0,
+        "categoria": "Hamburguesas & Botanas",
+        "descripcion": "Boneless crujientes con salsa a elegir: BBQ, BBQ Hot, Crema de habanero o Parmesano, acompañados de bastones de zanahoria y aderezo ranch."
+      },
+      {
+        "id": "humo-57",
+        "nombre": "Platón Humo",
+        "precio": 210.0,
+        "categoria": "Hamburguesas & Botanas",
+        "descripcion": "Botana completa con salchichas al chiltepín, jamón, quesos selectos, papas a la francesa, aceitunas y boneless de pollo."
+      },
+      {
+        "id": "humo-58",
+        "nombre": "Aguas de Sabor (Copa)",
+        "precio": 50.0,
+        "categoria": "Bebidas",
+        "descripcion": "Copa de limonada, naranjada, jamaica o tamarindo natural."
+      },
+      {
+        "id": "humo-59",
+        "nombre": "Aguas de Sabor (Jarra)",
+        "precio": 100.0,
+        "categoria": "Bebidas",
+        "descripcion": "Jarra de limonada, naranjada, jamaica o tamarindo natural de 1.5 litros."
+      },
+      {
+        "id": "humo-60",
+        "nombre": "Horchata / Minerales (Copa)",
+        "precio": 55.0,
+        "categoria": "Bebidas",
+        "descripcion": "Copa de agua de horchata artesanal o limonada/naranjada mineral."
+      },
+      {
+        "id": "humo-61",
+        "nombre": "Horchata / Minerales (Jarra)",
+        "precio": 120.0,
+        "categoria": "Bebidas",
+        "descripcion": "Jarra de agua de horchata artesanal o preparados minerales."
+      },
+      {
+        "id": "humo-62",
+        "nombre": "Atole Morado",
+        "precio": 40.0,
+        "categoria": "Bebidas",
+        "descripcion": "Bebida caliente tradicional elaborada a base de maíz morado."
+      },
+      {
+        "id": "humo-63",
+        "nombre": "Campechano",
+        "precio": 55.0,
+        "categoria": "Bebidas",
+        "descripcion": "Fusión tradicional de atole morado con agua de horchata fría."
+      },
+      {
+        "id": "humo-64",
+        "nombre": "Beso Papanteco",
+        "precio": 120.0,
+        "categoria": "Bebidas",
+        "descripcion": "Coctel de la casa preparado con licor de vainilla de Papantla."
+      },
+      {
+        "id": "humo-65",
+        "nombre": "Brownie con Helado de Vainilla",
+        "precio": 70.0,
+        "categoria": "Postres",
+        "descripcion": "Brownie de chocolate caliente acompañado con helado artesanal de vainilla."
+      },
+      {
+        "id": "humo-66",
+        "nombre": "Flan de Camote",
+        "precio": 65.0,
+        "categoria": "Postres",
+        "descripcion": "Flan artesanal de camote servido con helado de vainilla y crocante de chocolate y pipián."
+      },
+      {
+        "id": "humo-67",
+        "nombre": "Helado de Vainilla de Papantla",
+        "precio": 65.0,
+        "categoria": "Postres",
+        "descripcion": "Helado cremoso elaborado con vainilla natural originaria de Papantla."
+      },
+      {
+        "id": "humo-68",
+        "nombre": "Helado de Cacao Artesanal",
+        "precio": 65.0,
+        "categoria": "Postres",
+        "descripcion": "Helado elaborado artesanalmente con granos de cacao seleccionados."
+      },
+      {
+        "id": "humo-69",
+        "nombre": "Pan de Elote con Helado de Vainilla",
+        "precio": 70.0,
+        "categoria": "Postres",
+        "descripcion": "Pastel de elote casero servido con helado artesanal de vainilla."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "nombre": "La Boca Restaurante",
+    "giros": [
+      "restaurante"
+    ],
+    "descripcion": "Asadero al aire libre con música en vivo y ambiente agradable para disfrutar.",
+    "descripcionLarga": "En La Boca vivirás una experiencia al aire libre que combina sazón, ambiente y música desde el primer momento: este asadero-restaurante ubicado en Aquiles Serdán #700, Barrio del Zapote en Papantla te invita a disfrutar un menú variado que incluye empanadas argentinas, chiles jarochos, pizzas, cortes al asador, platillos mexicanos tradicionales y hasta mariscos, todo servido con calidad, ambiente relajado y con música en vivo que le da vida al espacio mientras conversas con amigos o compartes con familia; cuentan con servicio amable, buena disponibilidad desde desayunos hasta cenas, opciones para llevar, terraza al aire libre, servicio accesible y precios razonables que hacen que cada visita valga la pena, ideal para quienes buscan algo delicioso sin complicaciones pero con todo el sabor.",
+    "direccion": "Calle Aquiles Ssedan 700, Centro, 93400, Papantla, Ver.",
+    "referencia": "Frente a Pizeria Jarochos",
+    "telefono": "7821030379",
+    "phoneDigits": "7821030379",
+    "email": "lagor_86@hotmail.com",
+    "redes": "https://www.facebook.com/share/1Gc4NuQw5r/?mibextid=wwXIfr",
+    "horario": "08:00 a.m. a 10:00 p.m.",
+    "precios": "",
+    "pagos": [
+      "Efectivo",
+      "Transferencia",
+      "Tarjetas de crédito/débito",
+      "Cobro con QR o apps móviles"
+    ],
+    "servicios": "Cortes, carnes, comida regional,",
+    "especial": "Climatizado y un ambiente agradable.",
+    "idiomas": "Inglés",
+    "dias": "Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "https://www.google.com/maps/place/La+Boca/@20.4464908,-97.3258797,17z/data=!3m1!4b1!4m6!3m5!1s0x85da443c1a23a70b:0x6ba3d5234a44e495!8m2!3d20.4464908!4d-97.3258797!16s%2Fg%2F11cjk2n9m7?entry=ttu&g_ep=EgoyMDI1MDkwOS4wIKXMDSoASAFQAw%3D%3D",
+    "accesible": true,
+    "extras": [
+      "Wi-Fi"
+    ],
+    "certificaciones": "Si",
+    "photo": "/uploads/businesses/12/portada.jpg",
+    "photos": [
+      "/uploads/businesses/12/portada.jpg",
+      "/uploads/businesses/12/boca 4.webp",
+      "/uploads/businesses/12/boca2.jpg",
+      "/uploads/businesses/12/boca3.webp",
+      "/uploads/businesses/12/boca5.webp"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 13,
+    "nombre": "Plaza Pardo Restaurante",
+    "giros": [
+      "restaurante"
+    ],
+    "descripcion": "exelente espacio con una buena vista y amplia variedad de comida en el menu.",
+    "descripcionLarga": "En Plaza Pardo disfrutarás una experiencia céntrica que despierta los sentidos desde el primer instante: ubicado frente al zócalo de Papantla, su terraza con balcón te regala vistas al parque central mientras degustas platos elaborados al momento, desde mariscos frescos y pescados, carnes bien sazonadas, antojitos locales, opciones vegetarianas hasta desayunos tradicionales; todo acompañado de servicio amable, ambiente relajado perfecto para familias o reuniones con amigos, música suave, menú de cócteles, café, cerveza y especialidades de la región como camarones en salsa de vainilla; abre temprano y se mantiene hasta la noche, ideal si buscas un lugar para desayunar, comer o cenar con variedad, buen sazón y esa vibra papanteca que hace que cada comida sea una celebración al sabor.",
+    "direccion": "Calle Juan Enriquez 105, Centro, 93400, Papantla, Ver.",
+    "referencia": "Feente al Parque Central Israel C. Tellez",
+    "telefono": "7841459404",
+    "phoneDigits": "7841459404",
+    "email": "",
+    "redes": "https://www.facebook.com/share/1J1BCM2tiq/?mibextid=wwXIfr",
+    "horario": "07:30 a.m. a 11 30 p.m.",
+    "precios": "",
+    "pagos": [
+      "Efectivo",
+      "Transferencia",
+      "Tarjetas de crédito/débito"
+    ],
+    "servicios": "Comida Regional, Comida Corrida, Postres, Carnes y Mariscos.",
+    "especial": "La inmejorable vista de su terraza",
+    "idiomas": "Inglés",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "https://www.google.com/maps/place/Plaza+Pardo/@20.4469875,-97.3218272,17z/data=!3m1!4b1!4m6!3m5!1s0x85da4434f4940dfd:0x3b98343b7f030bee!8m2!3d20.4469875!4d-97.3218272!16s%2Fg%2F113j9fgyz?entry=ttu&g_ep=EgoyMDI1MDkwOS4wIKXMDSoASAFQAw%3D%3D",
+    "accesible": false,
+    "extras": [
+      "Wi-Fi"
+    ],
+    "certificaciones": "Si",
+    "photo": "/uploads/businesses/13/portada.jpg",
+    "photos": [
+      "/uploads/businesses/13/portada.jpg",
+      "/uploads/businesses/13/pardo 2.webp",
+      "/uploads/businesses/13/pardo 3.webp",
+      "/uploads/businesses/13/pardo 4.webp",
+      "/uploads/businesses/13/pardo5.webp"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 14,
+    "nombre": "Restaurante El Mirador",
+    "giros": [
+      "restaurante"
+    ],
+    "descripcion": "Terraza ideal para convivir con familia y amigos con vista y aire libre.",
+    "descripcionLarga": "Restaurant Bar El Mirador te recibe desde lo alto una atmósfera relajada con terraza al aire libre y una vista espectacular al río, perfecta para compartir con amigos o pasar tiempo con la familia; su especialidad son los mariscos y las acamayas frescas, con platillos como caldos, cocteles y opciones diversas que se preparan con ingredientes locales, acompañados de buen servicio y atención cálida, ideal para quienes buscan un espacio diferente al aire libre donde comer, beber y convivir sin prisas, disfrutar del sonido del agua, del paisaje y del sabor auténtico de Papantla.",
+    "direccion": "Carretera Estatal Poza Rica - San Andres km 38, Loc. Remolimo, Papantla, Ver.",
+    "referencia": "A unos metros del Puente El Remolino",
+    "telefono": "4498905472",
+    "phoneDigits": "4498905472",
+    "email": "cadenaromo@outlook.com",
+    "redes": "https://www.facebook.com/share/1CMzL5BJKb/?mibextid=wwXIfr",
+    "horario": "09:00 a.m. a 06:00 p.m.",
+    "precios": "",
+    "pagos": [
+      "Efectivo",
+      "Tarjetas de crédito/débito"
+    ],
+    "servicios": "Pescados y Mariscos",
+    "especial": "La receta familiar de gran tradición",
+    "idiomas": "",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "https://www.google.com/maps/place/Restaurant+El+Mirador/@20.3994344,-101.8450915,7z/data=!4m10!1m2!2m1!1srestaurante+el+mirador!3m6!1s0x85da4fb71a995675:0xf04a08345fb2f536!8m2!3d20.3994344!4d-97.2308337!15sChZyZXN0YXVyYW50ZSBlbCBtaXJhZG9yWhgiFnJlc3RhdXJhbnRlIGVsIG1pcmFkb3KSARJzZWFmb29kX3Jlc3RhdXJhbnSaASRDaGREU1VoTk1HOW5TMFZKUTBGblNVTlVjSFZsTjE5M1JSQUKqAVoQASoaIhZyZXN0YXVyYW50ZSBlbCBtaXJhZG9yKA4yHhABIhrjMJZrNPRNijL5fWMvS44EbD3qwZ5ra_eKRTIaEAIiFnJlc3RhdXJhbnRlIGVsIG1pcmFkb3LgAQD6AQQIABBA!16s%2Fg%2F119tx8v6_?entry=ttu&g_ep=EgoyMDI1MDkwOS4wIKXMDSoASAFQAw%3D%3D",
+    "accesible": true,
+    "extras": [
+      "Wi-Fi",
+      "Estacionamiento",
+      "Área de espera"
+    ],
+    "certificaciones": "Si",
+    "photo": "/uploads/businesses/14/portada.jpg",
+    "photos": [
+      "/uploads/businesses/14/portada.jpg",
+      "/uploads/businesses/14/mirador 2.webp",
+      "/uploads/businesses/14/mirador 3.webp",
+      "/uploads/businesses/14/mirador 4.webp",
+      "/uploads/businesses/14/mirador 5.webp"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 15,
+    "nombre": "Saberes Ancestrales de la Vainilla",
+    "giros": [
+      "restaurante",
+      "experiencias",
+      "vainilla"
+    ],
+    "descripcion": "Terraza ideal para convivir con amigos y familia con vista y música en vivo.",
+    "descripcionLarga": "El ambiente del restaurante suele estar pensado para reforzar la experiencia cultural. Espacios como este normalmente integran elementos decorativos artesanales, referencias a la cultura totonaca, colores cálidos y un entorno que transmite identidad regional. No es únicamente un espacio para comer, sino también para aprender y conectar con la historia local, lo cual lo convierte en un punto atractivo para el turismo cultural que visita Papantla.",
+    "direccion": "Calle Revolución 116, Barrio del Zapote, 93400, Papantla, Ver.",
+    "referencia": "Subiendo por la Escuela Primaria Ramon Espinoza Villanueva",
+    "telefono": "7821396122",
+    "phoneDigits": "7821396122",
+    "email": "saberesdelavainilla@gmail.com",
+    "redes": "https://www.facebook.com/share/19RKafwv19/?mibextid=wwXIfr",
+    "horario": "08:00 a.m. a 07:00 p.m.",
+    "precios": "",
+    "pagos": [
+      "Efectivo",
+      "Tarjetas de crédito/débito"
+    ],
+    "servicios": "Comida Regional Totonaca, Museo de la Vainilla, Sembradio de Vainilla.",
+    "especial": "La experiencia de ver, conocer y degustar la vainilla natural",
+    "idiomas": "Totonaco",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "https://www.google.com/maps/place/Saberes+Ancestrales+de+la+Vainilla/@20.4480437,-97.3359097,15.11z/data=!4m36!1m25!1m14!4m13!1m4!2m2!1d-97.319888!2d20.446164!4e1!1m6!1m2!1s0x85da453a2d53af81:0xcc90bfafe01700a8!2sC.+Obispo+de+Las+Casas+102,+Barrio+del+Naranjo,+93400+Papantla+de+Olarte,+Ver.!2m2!1d-97.320333!2d20.446058!3e2!2m9!1sHoteles!3m1!5e2!5m4!5m3!1s2025-09-12!4m1!1i2!6e3!3m9!1s0x85da45006a0de435:0x6c4c66d26e2d90f7!5m3!1s2025-09-12!4m1!1i2!8m2!3d20.4467953!4d-97.3216256!16s%2Fg%2F11w9fd0dvx?entry=ttu&g_ep=EgoyMDI1MDkwOS4wIKXMDSoASAFQAw%3D%3D",
+    "accesible": true,
+    "extras": [
+      "Wi-Fi",
+      "Estacionamiento"
+    ],
+    "certificaciones": "Si",
+    "photo": "/uploads/businesses/15/portada.png",
+    "photos": [
+      "/uploads/businesses/15/portada.png",
+      "/uploads/businesses/15/ChatGPT Image 27 mar 2026, 10_08_32 p.m..png",
+      "/uploads/businesses/15/dron 3.png"
+    ],
+    "menuPhotos": [
+      "/uploads/menus/15/WhatsApp Image 2025-09-23 at 6.16.10 PM.jpeg",
+      "/uploads/menus/15/WhatsApp Image 2025-09-23 at 6.16.11 PM.jpeg",
+      "/uploads/menus/15/WhatsApp Image 2025-09-23 at 6.16.12 PM.jpeg",
+      "/uploads/menus/15/WhatsApp Image 2025-09-23 at 6.16.13 PM.jpeg",
+      "/uploads/menus/15/WhatsApp Image 2025-09-23 at 6.16.14 PM.jpeg",
+      "/uploads/menus/15/WhatsApp Image 2025-09-23 at 6.16.15 PM.jpeg",
+      "/uploads/menus/15/WhatsApp Image 2025-09-23 at 6.16.16 PM.jpeg",
+      "/uploads/menus/15/WhatsApp Image 2025-09-23 at 6.16.17 PM.jpeg",
+      "/uploads/menus/15/WhatsApp Image 2025-09-23 at 6.16.18 PM.jpeg",
+      "/uploads/menus/15/WhatsApp Image 2025-09-23 at 6.16.19 PM.jpeg"
+    ],
+    "menuPdfUrl": null,
+    "menuDigital": [
+      {
+        "id": "sabe-1",
+        "nombre": "Huevos Revueltos o Estrellados",
+        "precio": 100.0,
+        "categoria": "Desayunos",
+        "descripcion": "Preparados a elección: naturales, estrellados, a la mexicana, con tocino, jamón, chorizo o al chiltepín."
+      },
+      {
+        "id": "sabe-2",
+        "nombre": "Huevos Divorciados",
+        "precio": 110.0,
+        "categoria": "Desayunos",
+        "descripcion": "Dos huevos estrellados sobre tortilla, uno bañado en salsa roja y otro en salsa verde."
+      },
+      {
+        "id": "sabe-3",
+        "nombre": "Enchilaas Suizas, Rojas o Verdes con Pollo",
+        "precio": 160.0,
+        "categoria": "Desayunos",
+        "descripcion": "Cuatro ricas enchiladas rellenas de pollo deshebrado, bañadas en salsa a elegir."
+      },
+      {
+        "id": "sabe-4",
+        "nombre": "Estrujada con Cecina",
+        "precio": 190.0,
+        "categoria": "Desayunos",
+        "descripcion": "Estrujada típica papanteca bañada en salsa verde o roja con frijoles y cecina de primera calidad."
+      },
+      {
+        "id": "sabe-5",
+        "nombre": "Chilaquiles con Arrachera",
+        "precio": 200.0,
+        "categoria": "Desayunos",
+        "descripcion": "Chilaquiles verdes o rojos con crema, queso y cebolla morada, acompañados de arrachera a las brasas."
+      },
+      {
+        "id": "sabe-6",
+        "nombre": "Orden de Bocoles (4 piezas)",
+        "precio": 100.0,
+        "categoria": "Desayunos",
+        "descripcion": "Cuatro bocoles tradicionales de masa natural, frijol o chicharrón, rellenos de huevo, queso, chorizo, pierna o pollo."
+      },
+      {
+        "id": "sabe-7",
+        "nombre": "Club Sándwich con Papas",
+        "precio": 110.0,
+        "categoria": "Desayunos",
+        "descripcion": "Club sándwich clásico de tres pisos servido con papas a la francesa."
+      },
+      {
+        "id": "sabe-8",
+        "nombre": "Caldo Ranchero con Pollo",
+        "precio": 90.0,
+        "categoria": "Entradas",
+        "descripcion": "Caldo caliente con pollo deshebrado, arroz, hierbabuena fresca y cebollita."
+      },
+      {
+        "id": "sabe-9",
+        "nombre": "Choriqueso",
+        "precio": 120.0,
+        "categoria": "Entradas",
+        "descripcion": "Queso asadero fundido con chorizo regional servido en cazuela caliente."
+      },
+      {
+        "id": "sabe-10",
+        "nombre": "Fajitas de Arrachera Gratinadas",
+        "precio": 185.0,
+        "categoria": "Entradas",
+        "descripcion": "Fajitas de arrachera a la plancha con pimientos y queso asadero gratinado."
+      },
+      {
+        "id": "sabe-11",
+        "nombre": "Camarones Enchipotlados con Vainilla",
+        "precio": 225.0,
+        "categoria": "Especialidades de la Casa",
+        "descripcion": "Camarones frescos preparados en salsa cremosa de chipotle con un toque de auténtica vainilla papanteca, acompañados de arroz, ensalada y papas."
+      },
+      {
+        "id": "sabe-12",
+        "nombre": "Espagueti a la Crema con Vainilla y Camarones",
+        "precio": 220.0,
+        "categoria": "Especialidades de la Casa",
+        "descripcion": "Pasta espagueti en crema aromatizada con vainilla natural de Papantla y camarones salteados."
+      },
+      {
+        "id": "sabe-13",
+        "nombre": "Pollo en Chile Ahumado con Vainilla",
+        "precio": 160.0,
+        "categoria": "Especialidades de la Casa",
+        "descripcion": "Pieza de pollo bañada en salsa tradicional de chile ahumado con un sutil aroma de vainilla."
+      },
+      {
+        "id": "sabe-14",
+        "nombre": "Pulpo en Adobo con Licor de Vainilla",
+        "precio": 275.0,
+        "categoria": "Especialidades de la Casa",
+        "descripcion": "Pulpo tierno cocinado en adobo de la casa con un toque especial de licor de vainilla de la región."
+      },
+      {
+        "id": "sabe-15",
+        "nombre": "Mole de Guajolote",
+        "precio": 250.0,
+        "categoria": "Especialidades de la Casa",
+        "descripcion": "Mole regional totonaco servido con carne de guajolote y guarnición de arroz."
+      },
+      {
+        "id": "sabe-16",
+        "nombre": "Tamal de Chipotle con Vainilla",
+        "precio": 45.0,
+        "categoria": "Especialidades de la Casa",
+        "descripcion": "Tamal de masa artesanal relleno de chipotle con un toque dulce de vainilla."
+      },
+      {
+        "id": "sabe-17",
+        "nombre": "Molcajete Mar y Tierra",
+        "precio": 240.0,
+        "categoria": "Del Mar",
+        "descripcion": "Fajitas de pollo, arrachera y camarones con pimientos de colores, guisados en salsa especial de la casa en molcajete caliente."
+      },
+      {
+        "id": "sabe-18",
+        "nombre": "Pulpo Enchipotlado o al Chiltepín",
+        "precio": 250.0,
+        "categoria": "Del Mar",
+        "descripcion": "Pulpo preparado al gusto en salsa enchipotlada o al chiltepín con ajo."
+      },
+      {
+        "id": "sabe-19",
+        "nombre": "Huatape de Camarón",
+        "precio": 200.0,
+        "categoria": "Del Mar",
+        "descripcion": "Guisado caldoso tradicional de camarón espesado con masa y sazonado con epazote."
+      },
+      {
+        "id": "sabe-20",
+        "nombre": "Cazuela de Mariscos",
+        "precio": 210.0,
+        "categoria": "Del Mar",
+        "descripcion": "Sopa concentrada de mariscos variados servida en cazuela de barro caliente."
+      },
+      {
+        "id": "sabe-21",
+        "nombre": "Tampiqueña con Cecina o Arrachera",
+        "precio": 240.0,
+        "categoria": "Carnes & Cortes",
+        "descripcion": "Carne acompañada de plátanos machos fritos, queso asadero, papas a la francesa, arroz, frijoles y una orden de enchiladas de mole."
+      },
+      {
+        "id": "sabe-22",
+        "nombre": "Costillas a las Brasas",
+        "precio": 220.0,
+        "categoria": "Carnes & Cortes",
+        "descripcion": "Costillas de cerdo asadas a las brasas acompañadas con frijoles charros, guacamole y cebollitas."
+      },
+      {
+        "id": "sabe-23",
+        "nombre": "Parrillada Saberes (para 2 personas)",
+        "precio": 450.0,
+        "categoria": "Carnes & Cortes",
+        "descripcion": "Arrachera, cecina, chorizo, frijoles charros, chiles toreados, cebollitas asadas, nopales y 2 quesadillas."
+      },
+      {
+        "id": "sabe-24",
+        "nombre": "Café de Olla con Vainilla",
+        "precio": 55.0,
+        "categoria": "Bebidas & Postres",
+        "descripcion": "Café endulzado de olla preparado con un toque de extracto natural de vainilla papanteca."
+      },
+      {
+        "id": "sabe-25",
+        "nombre": "Agua de Horchata con Vainilla (Vaso)",
+        "precio": 60.0,
+        "categoria": "Bebidas & Postres",
+        "descripcion": "Vaso de agua de horchata natural preparada con vainilla natural."
+      },
+      {
+        "id": "sabe-26",
+        "nombre": "Cerveza Totonaca con Vainilla",
+        "precio": 85.0,
+        "categoria": "Bebidas & Postres",
+        "descripcion": "Cerveza artesanal de la región infusionada con vainilla natural."
+      },
+      {
+        "id": "sabe-27",
+        "nombre": "Plátanos Fritos con Crema de Vainilla",
+        "precio": 70.0,
+        "categoria": "Bebidas & Postres",
+        "descripcion": "Plátanos machos fritos bañados en crema dulce aromatizada con vainilla de Papantla."
+      },
+      {
+        "id": "sabe-28",
+        "nombre": "Flan de Vainilla",
+        "precio": 70.0,
+        "categoria": "Bebidas & Postres",
+        "descripcion": "Flan casero horneado con vainas de vainilla natural de la región."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "nombre": "MORENA MIA VAINILLA DE PAPANTLA",
+    "giros": [
+      "vainilla"
+    ],
+    "descripcion": "Somos una empresa dedicada a la produccion de vainilla, productos elaborados a base de vainilla, bombones de cafe de vainilla, toritos de vainilla, cafes, velas aromaticas, licores de vainilla, extractos de vainilla natural, etc.",
+    "descripcionLarga": "Enfocados en el cultivo, procesamiento y comercialización de vainilla natural originaria del Totonacapan, una de las regiones históricamente más importantes del mundo en la producción de esta especia. La marca representa el esfuerzo por mantener viva la tradición vainillera de Papantla, combinando procesos artesanales heredados de generaciones con mejoras tecnológicas que permiten competir en mercados modernos.",
+    "direccion": "",
+    "referencia": "Ubicados dentro del estacionamiento del restaurante Naku",
+    "telefono": "7841199696",
+    "phoneDigits": "7841199696",
+    "email": "vainillamorenamia@gmail.com",
+    "redes": "Morena Mia",
+    "horario": "10 a.m. a 7 p.m.",
+    "precios": "$65-$500",
+    "pagos": [
+      "Efectivo",
+      "Transferencia",
+      "Tarjetas de crédito/débito"
+    ],
+    "servicios": "productos a base de vainilla, bombon de cafe con vainilla, toritos, extractos de vainilla, cafes, velas aromaticas. mieles citricas, refrescos de vainilla, y demas productos",
+    "especial": "somos una empresa donde sus productos se elaboran artesanalmente, y de manera natural, manteniendo la calidad y sabor del producto.",
+    "idiomas": "",
+    "dias": "Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "https://maps.app.goo.gl/V2Rtgsba5HXRokDY6",
+    "accesible": true,
+    "extras": [
+      "Estacionamiento",
+      "Área de espera",
+      "Baños públicos",
+      "Pet-friendly",
+      "Área infantil"
+    ],
+    "certificaciones": "Tenemos la certificacion de orgullo veracruzano",
+    "photo": "/uploads/businesses/17/portada.jpeg",
+    "photos": [
+      "/uploads/businesses/17/portada.jpeg",
+      "/uploads/businesses/17/WhatsApp Image 2025-10-03 at 2.26.58 PM (1).jpeg",
+      "/uploads/businesses/17/WhatsApp Image 2025-10-03 at 2.26.58 PM.jpeg",
+      "/uploads/businesses/17/WhatsApp Image 2025-10-03 at 2.26.59 PM (1).jpeg",
+      "/uploads/businesses/17/WhatsApp Image 2025-10-03 at 2.26.59 PM (2).jpeg",
+      "/uploads/businesses/17/WhatsApp Image 2025-10-03 at 2.26.59 PM (3).jpeg",
+      "/uploads/businesses/17/WhatsApp Image 2025-10-03 at 2.26.59 PM.jpeg",
+      "/uploads/businesses/17/WhatsApp Image 2025-10-03 at 2.27.00 PM (1).jpeg",
+      "/uploads/businesses/17/WhatsApp Image 2025-10-03 at 2.27.00 PM (2).jpeg",
+      "/uploads/businesses/17/WhatsApp Image 2025-10-03 at 2.27.00 PM.jpeg",
+      "/uploads/businesses/17/WhatsApp Image 2025-10-03 at 2.27.01 PM (1).jpeg",
+      "/uploads/businesses/17/WhatsApp Image 2025-10-03 at 2.27.01 PM (2).jpeg",
+      "/uploads/businesses/17/WhatsApp Image 2025-10-03 at 2.27.01 PM (3).jpeg",
+      "/uploads/businesses/17/WhatsApp Image 2025-10-03 at 2.27.01 PM (4).jpeg",
+      "/uploads/businesses/17/WhatsApp Image 2025-10-03 at 2.27.01 PM.jpeg"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": "/uploads/menus/17/PRECIOS MORENA MIA.pdf.pdf",
+    "menuDigital": []
+  },
+  {
+    "id": 18,
+    "nombre": "Tsumat artesanía",
+    "giros": [
+      "artesanal"
+    ],
+    "descripcion": "Compartir nuestra cultura totonaca a través de las artesanías elaboradas con técnicas ancestrales cumpliendo la calidad de nuestro pueblo originario.",
+    "descripcionLarga": "dedicado a la promoción, venta y difusión de artesanías tradicionales, estrechamente vinculado con la identidad cultural del Totonacapan y particularmente con la riqueza artesanal de Papantla, Veracruz. Se trata de un espacio que busca preservar técnicas, materiales y simbolismos heredados de las culturas originarias de la región, ofreciendo productos que representan la historia, la cosmovisión y el talento de los artesanos locales.",
+    "direccion": "Aquiles Serdán 101 zona centro Papantla de Olarte Veracruz México, C. P. 93400",
+    "referencia": "La Bola de Oro joyería desde 1800",
+    "telefono": "7841059240",
+    "phoneDigits": "7841059240",
+    "email": "gloriella.jimenez@gmail.com",
+    "redes": "@tsumatartwsania",
+    "horario": "10:00 am a 7:00 pm",
+    "precios": "Desde 50 hasta 3500",
+    "pagos": [
+      "Efectivo",
+      "Transferencia",
+      "Cobro con QR o apps móviles",
+      "Tumin"
+    ],
+    "servicios": "Artesanía totonaca y repostería",
+    "especial": "La calidad del pueblo originario",
+    "idiomas": "",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "",
+    "accesible": false,
+    "extras": [],
+    "certificaciones": "No",
+    "photo": "",
+    "photos": [],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 19,
+    "nombre": "Mercado Hidalgo",
+    "giros": [
+      "locales (mercados)"
+    ],
+    "descripcion": "Mercado municipal de Papantla donde encontrarás frutas, verduras, carnes, artesanías y una gran variedad de productos locales en un ambiente tradicional y lleno de vida.",
+    "descripcionLarga": "El Mercado Municipal Miguel Hidalgo es un espacio vibrante donde cada pasillo cuenta la historia y la tradición de la región: aquí podrás recorrer puestos con frutas frescas, verduras recién cosechadas, carnes de confianza y especias que llenan el aire de aromas auténticos, además de descubrir artesanías elaboradas por manos totonacas, textiles coloridos, utensilios de uso diario y antojitos típicos que reflejan el sabor local; su ambiente es familiar, dinámico y accesible, ideal para quienes buscan hacer sus compras, convivir con la gente de la ciudad y llevarse un pedacito de la cultura papanteca en cada producto, convirtiéndolo en una visita obligada tanto para habitantes como para visitantes.",
+    "direccion": "José Azueta s/n, Centro, 93449 Papantla, Ver.",
+    "referencia": "",
+    "telefono": "",
+    "phoneDigits": "",
+    "email": "",
+    "redes": "",
+    "horario": "08:00am - 06:00 pm",
+    "precios": "",
+    "pagos": [
+      "Efectivo",
+      "Tumin"
+    ],
+    "servicios": "",
+    "especial": "",
+    "idiomas": "",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "https://www.google.com/maps/place/Mercado+Municipal+Miguel+Hidalgo/@20.4474755,-97.3252596,17z/data=!3m1!4b1!4m6!3m5!1s0x85da443baf86c9f1:0x603215f2db29f222!8m2!3d20.4474755!4d-97.3226847!16s%2Fg%2F1261fc67r?entry=ttu&g_ep=EgoyMDI1MTAwMS4wIKXMDSoASAFQAw%3D%3D",
+    "accesible": false,
+    "extras": [
+      "Baños públicos"
+    ],
+    "certificaciones": "",
+    "photo": "/uploads/businesses/19/WhatsApp Image 2026-03-02 at 10.35.41 AM (1).jpeg",
+    "photos": [
+      "/uploads/businesses/19/WhatsApp Image 2026-03-02 at 10.35.41 AM (1).jpeg",
+      "/uploads/businesses/19/WhatsApp Image 2026-03-02 at 10.35.41 AM.jpeg",
+      "/uploads/businesses/19/WhatsApp Image 2026-03-02 at 10.35.42 AM (1).jpeg",
+      "/uploads/businesses/19/WhatsApp Image 2026-03-02 at 10.35.42 AM (2).jpeg",
+      "/uploads/businesses/19/WhatsApp Image 2026-03-02 at 10.35.42 AM (3).jpeg",
+      "/uploads/businesses/19/WhatsApp Image 2026-03-02 at 10.35.42 AM.jpeg",
+      "/uploads/businesses/19/WhatsApp Image 2026-03-02 at 10.36.04 AM.jpeg",
+      "/uploads/businesses/19/WhatsApp Image 2026-03-02 at 10.41.01 AM.jpeg",
+      "/uploads/businesses/19/WhatsApp Image 2026-03-02 at 4.26.39 PM.jpeg"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 20,
+    "nombre": "Hotel Familiar Arenas",
+    "giros": [
+      "hotel"
+    ],
+    "descripcion": "Hotel 100 por ciento familiar",
+    "descripcionLarga": "El Hotel Arenas en Papantla es un establecimiento de hospedaje que forma parte de la oferta hotelera local del municipio de Papantla de Olarte, Veracruz. Se trata de un hotel pensado principalmente para estancias prácticas y accesibles, dirigido tanto a viajeros de paso como a visitantes que buscan alojamiento económico dentro de la ciudad.",
+    "direccion": "Calle Juan Enríquez número 307",
+    "referencia": "A dos cuadras del estacionamiento del Chedraui",
+    "telefono": "7841093134",
+    "phoneDigits": "7841093134",
+    "email": "",
+    "redes": "",
+    "horario": "24 horas",
+    "precios": "300-1200",
+    "pagos": [
+      "Efectivo",
+      "Transferencia",
+      "Tarjetas de crédito/débito"
+    ],
+    "servicios": "Hospedaje",
+    "especial": "La limpieza y el entorno familiar",
+    "idiomas": "Solo español",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "",
+    "accesible": false,
+    "extras": [
+      "Wi-Fi",
+      "Estacionamiento",
+      "Área de espera",
+      "Baños públicos",
+      "Pet-friendly"
+    ],
+    "certificaciones": "Si",
+    "photo": "/uploads/businesses/20/portada.jpeg",
+    "photos": [
+      "/uploads/businesses/20/portada.jpeg",
+      "/uploads/businesses/20/WhatsApp Image 2026-02-27 at 4.03.28 PM.jpeg",
+      "/uploads/businesses/20/WhatsApp Image 2026-02-27 at 4.10.48 PM.jpeg",
+      "/uploads/businesses/20/WhatsApp Image 2026-02-27 at 4.18.30 PM.jpeg",
+      "/uploads/businesses/20/WhatsApp Image 2026-02-27 at 4.24.49 PM.jpeg"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 24,
+    "nombre": "Mango Tequila",
+    "giros": [
+      "restaurante",
+      "vida nocturna (bar",
+      "terraza",
+      "etc)"
+    ],
+    "descripcion": "Espacio en el cual turistas y locales pueden disfrutar de una diversidad de coctelería, alimentos, música en vivo eventos deportivos",
+    "descripcionLarga": "Mango Tequila Papantla es un establecimiento enfocado principalmente al ambiente de bar y convivencia nocturna dentro de la ciudad de Papantla, Veracruz. Es un espacio que combina bebidas preparadas, música y un ambiente social dirigido principalmente a jóvenes y adultos que buscan un lugar relajado para convivir con amigos, celebrar ocasiones especiales o simplemente disfrutar la vida nocturna local.",
+    "direccion": "Calle mina #109 col centro",
+    "referencia": "Frente a general de muebles",
+    "telefono": "7821339972",
+    "phoneDigits": "7821339972",
+    "email": "fabricioperezgarcia@gmail.com",
+    "redes": "Mango tequila",
+    "horario": "1 pm a 1 am",
+    "precios": "$100 - $300",
+    "pagos": [
+      "Efectivo",
+      "Transferencia"
+    ],
+    "servicios": "Coctelería \nAlimentos \nMúsica en vivo\nTransmisión de eventos deportivos \nKaraoke",
+    "especial": "La cálidad de los productos junto con su eficiencia, con ambiente apto para pasarla cómodamente y seguro",
+    "idiomas": "",
+    "dias": "Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "",
+    "accesible": true,
+    "extras": [
+      "Wi-Fi",
+      "Estacionamiento",
+      "Baños públicos",
+      "Pet-friendly"
+    ],
+    "certificaciones": "Cofepris",
+    "photo": "/uploads/businesses/24/portada.png",
+    "photos": [
+      "/uploads/businesses/24/portada.png",
+      "/uploads/businesses/24/WhatsApp Image 2026-03-02 at 10.29.51 PM.jpeg",
+      "/uploads/businesses/24/WhatsApp Image 2026-03-02 at 10.29.52 PM.jpeg",
+      "/uploads/businesses/24/WhatsApp Image 2026-03-02 at 10.29.54 PM.jpeg",
+      "/uploads/businesses/24/WhatsApp Image 2026-03-02 at 10.30.04 PM.jpeg",
+      "/uploads/businesses/24/WhatsApp Image 2026-03-02 at 10.30.12 PM.jpeg",
+      "/uploads/businesses/24/WhatsApp Image 2026-03-02 at 10.30.15 PM.jpeg"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": "/uploads/menus/24/MENU MANGO TEQUILA 2025.pdf",
+    "menuDigital": [
+      {
+        "id": "mt-1",
+        "nombre": "Alitas (6 piezas)",
+        "precio": 120,
+        "categoria": "Alitas & Boneless",
+        "descripcion": "6 alitas con salsa a elegir: Chiltepin, Mango habanero, Tamarindo habanero, Cajun, Búfalo, Lemon pepper, Bbq hot, Bbq, Ajo parmesano, Queso azul o Ranch."
+      },
+      {
+        "id": "mt-2",
+        "nombre": "Alitas (10 piezas)",
+        "precio": 180,
+        "categoria": "Alitas & Boneless",
+        "descripcion": "10 alitas con salsa a elegir: Chiltepin, Mango habanero, Tamarindo habanero, Cajun, Búfalo, Lemon pepper, Bbq hot, Bbq, Ajo parmesano, Queso azul o Ranch."
+      },
+      {
+        "id": "mt-3",
+        "nombre": "Alitas (15 piezas)",
+        "precio": 260,
+        "categoria": "Alitas & Boneless",
+        "descripcion": "15 alitas con salsa a elegir: Chiltepin, Mango habanero, Tamarindo habanero, Cajun, Búfalo, Lemon pepper, Bbq hot, Bbq, Ajo parmesano, Queso azul o Ranch."
+      },
+      {
+        "id": "mt-4",
+        "nombre": "Boneless (6 piezas)",
+        "precio": 80,
+        "categoria": "Alitas & Boneless",
+        "descripcion": "6 piezas de jugoso boneless con salsa a elegir."
+      },
+      {
+        "id": "mt-5",
+        "nombre": "Boneless (10 piezas)",
+        "precio": 120,
+        "categoria": "Alitas & Boneless",
+        "descripcion": "10 piezas de jugoso boneless con salsa a elegir."
+      },
+      {
+        "id": "mt-6",
+        "nombre": "Promo Miércoles (Alitas & Boneless)",
+        "precio": 280,
+        "categoria": "Promociones",
+        "descripcion": "20 alitas o 10 alas y 10 boneless con 2 salsas a elegir. Válido únicamente los miércoles."
+      },
+      {
+        "id": "mt-7",
+        "nombre": "Promo Jueves de Hamburguesas",
+        "precio": 170,
+        "categoria": "Promociones",
+        "descripcion": "2 hamburguesas (válido solo por una Crujipollo y una Arrachera). Válido únicamente los jueves."
+      },
+      {
+        "id": "mt-8",
+        "nombre": "Promo Viernes (Papas al Pastor)",
+        "precio": 200,
+        "categoria": "Promociones",
+        "descripcion": "2 papas de pastor por un precio especial. Válido únicamente los viernes."
+      },
+      {
+        "id": "mt-9",
+        "nombre": "Hamburguesa de Arrachera",
+        "precio": 110,
+        "categoria": "Hamburguesas",
+        "descripcion": "150g de carne arrachera, cebolla morada caramelizada, tomate, lechuga, tocino, queso americano, queso manchego y aderezo de la casa. Incluye 90g de papas a la francesa."
+      },
+      {
+        "id": "mt-10",
+        "nombre": "Hamburguesa de Pollo Cruji",
+        "precio": 100,
+        "categoria": "Hamburguesas",
+        "descripcion": "Pollo crujiente aderezado con tu salsa preferida, cebolla morada caramelizada, tomate, lechuga, queso manchego y aderezo de la casa. Incluye 90g de papas a la francesa."
+      },
+      {
+        "id": "mt-11",
+        "nombre": "Hamburguesa Tortuguesa",
+        "precio": 100,
+        "categoria": "Hamburguesas",
+        "descripcion": "Carne de pastor, cebolla morada caramelizada, tomate, doble tocino, queso manchego y aderezo de la casa. Incluye 90g de papas a la francesa."
+      },
+      {
+        "id": "mt-12",
+        "nombre": "Hamburguesa Perro Jarioso",
+        "precio": 100,
+        "categoria": "Hamburguesas",
+        "descripcion": "Salchicha, tocino, cebolla, tomate, mayonesa, mostaza, catsup y chiles toreados (3 piezas). Incluye 90g de papas a la francesa."
+      },
+      {
+        "id": "mt-13",
+        "nombre": "Pieza de Pollo Frito (Estilo Kentucky)",
+        "precio": 26,
+        "categoria": "Hamburguesas",
+        "descripcion": "Crujiente pieza de pollo estilo Kentucky. Sujeta a disponibilidad."
+      },
+      {
+        "id": "mt-14",
+        "nombre": "Papa Boneless",
+        "precio": 130,
+        "categoria": "Papas Rellenas",
+        "descripcion": "Papa gratinada con quesos, crema, jamón y boneless bañados en salsa a tu elección, acompañada de totopos."
+      },
+      {
+        "id": "mt-15",
+        "nombre": "Papa Pastor",
+        "precio": 140,
+        "categoria": "Papas Rellenas",
+        "descripcion": "Papa gratinada con quesos, crema, jamón y carne al pastor, acompañada de salsa y totopos."
+      },
+      {
+        "id": "mt-16",
+        "nombre": "Papa Arrachera",
+        "precio": 170,
+        "categoria": "Papas Rellenas",
+        "descripcion": "Papa gratinada con quesos, crema, jamón y carne de arrachera, acompañada de salsa y totopos."
+      },
+      {
+        "id": "mt-17",
+        "nombre": "Aros de Cebolla",
+        "precio": 55,
+        "categoria": "Snacks",
+        "descripcion": "Crujientes aros de cebolla dorados."
+      },
+      {
+        "id": "mt-18",
+        "nombre": "Dedos de Queso",
+        "precio": 85,
+        "categoria": "Snacks",
+        "descripcion": "Dedos de queso mozzarella derretidos y empanizados."
+      },
+      {
+        "id": "mt-19",
+        "nombre": "Salchichas al Chiltepín",
+        "precio": 65,
+        "categoria": "Snacks",
+        "descripcion": "Salchichas preparadas al estilo picosito con chile chiltepín."
+      },
+      {
+        "id": "mt-20",
+        "nombre": "Papas Gajo (260g)",
+        "precio": 65,
+        "categoria": "Snacks",
+        "descripcion": "Papas corte gajo sazonadas."
+      },
+      {
+        "id": "mt-21",
+        "nombre": "Papas Francesa (260g)",
+        "precio": 65,
+        "categoria": "Snacks",
+        "descripcion": "Clásicas papas a la francesa crujientes."
+      },
+      {
+        "id": "mt-22",
+        "nombre": "Papas Wafle (260g)",
+        "precio": 65,
+        "categoria": "Snacks",
+        "descripcion": "Papas en corte de rejilla o wafle."
+      },
+      {
+        "id": "mt-23",
+        "nombre": "Papas Preparadas",
+        "precio": 75,
+        "categoria": "Snacks",
+        "descripcion": "Papas fritas con preparación y aderezos especiales de la casa."
+      },
+      {
+        "id": "mt-24",
+        "nombre": "Munchers",
+        "precio": 100,
+        "categoria": "Snacks",
+        "descripcion": "Deliciosas bolitas de papa rellenas con queso y un toque de jalapeño."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "nombre": "Patitas papantecas a.c",
+    "giros": [
+      "salud"
+    ],
+    "descripcion": "Asociación civil, en tema animal, rescate, ayuda a los animales en situación de calle, denuncias al respecto de maltrato animal, concientizacion en este tema en diversos sectores educativos y empresariales",
+    "descripcionLarga": "Patitas Papantecas A.C. es una organización de la sociedad civil ubicada en Papantla, Veracruz, dedicada principalmente a la protección, rescate y bienestar animal, especialmente de perros y gatos en situación de abandono o riesgo. Este tipo de asociaciones civiles surgen como respuesta a problemáticas sociales relacionadas con el maltrato, el abandono y la sobrepoblación de animales domésticos, trabajando desde el activismo social, la concientización ciudadana y el trabajo comunitario.",
+    "direccion": "Calle Donato Márquez 104, col. Barrio del naranjo",
+    "referencia": "Atrás de la escuela fco trejo",
+    "telefono": "7822548516",
+    "phoneDigits": "7822548516",
+    "email": "cice_herramientasyserv@hotmail.com",
+    "redes": "Patitas papantecas a.c",
+    "horario": "Lunes a viernes de 10:00 am a 6:00 pm\nSabado de 10:00 am a 6:00 pm\nDomingo: cerrado",
+    "precios": "Donaciones, monto opcional",
+    "pagos": [
+      "Efectivo",
+      "Transferencia",
+      "Tarjetas de crédito/débito"
+    ],
+    "servicios": "Rescates, orientaciones",
+    "especial": "Acudir a rescates en cualquier situación en tema animal, orientaciones al respecto en denuncias sobre maltrato animal, concientizacion en el tema en varios niveles educativos y empresariales",
+    "idiomas": "Inglés, Frances",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado",
+    "googleMaps": "",
+    "accesible": false,
+    "extras": [
+      "Área de espera",
+      "Pet-friendly"
+    ],
+    "certificaciones": "Ambiental",
+    "photo": "/uploads/businesses/26/portada.png",
+    "photos": [
+      "/uploads/businesses/26/portada.png",
+      "/uploads/businesses/26/WhatsApp Image 2026-02-12 at 10.40.44 AM.jpeg",
+      "/uploads/businesses/26/WhatsApp Image 2026-02-12 at 10.40.46 AM.jpeg",
+      "/uploads/businesses/26/WhatsApp Image 2026-02-12 at 10.40.47 AM (1).jpeg",
+      "/uploads/businesses/26/WhatsApp Image 2026-02-12 at 10.40.47 AM.jpeg"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 27,
+    "nombre": "cice herramienta automotriz y servicios",
+    "giros": [
+      "servicios profesionales"
+    ],
+    "descripcion": "Somos una empresa dedicada ala venta de herramienta automotriz, todo para talleres mecánicos o negocios de venta de esta tipo de herramienta, como lo son compresores, gatos mecánicos, desarmadores, dados, llaves, etc",
+    "descripcionLarga": "CICE Herramienta Automotriz y Servicios es un establecimiento enfocado en la venta de herramientas, insumos y servicios relacionados con el sector automotriz, orientado a atender tanto a profesionales del ramo mecánico como a clientes particulares que requieren equipo especializado para mantenimiento, reparación o mejora de vehículos. Este tipo de negocios forma parte fundamental de la cadena de servicio automotriz local, ya que provee los materiales necesarios para el funcionamiento de talleres mecánicos, refaccionarias y servicios técnicos.",
+    "direccion": "Calle Donato Márquez 104, col. Barrio del naranjo",
+    "referencia": "Atrás de la escuela fco trejo",
+    "telefono": "7822548516",
+    "phoneDigits": "7822548516",
+    "email": "cice_herramientasyserv@hotmail.com",
+    "redes": "https://www.facebook.com/share/1BDWW39u9j/",
+    "horario": "De lunes a viernes de 10:00 am a 6:00 pm\n\nSábado de 10:00 am a 2:00 pm\n\nDomingo: cerrado",
+    "precios": "De 100 pesos a mas",
+    "pagos": [
+      "Efectivo",
+      "Transferencia",
+      "Tarjetas de crédito/débito"
+    ],
+    "servicios": "Venta de herramienta automotriz, pintado y mecánica en general",
+    "especial": "La atención, la cordialidad, asesorías mecánicas con compañeros de talleres",
+    "idiomas": "Inglés",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado",
+    "googleMaps": "",
+    "accesible": false,
+    "extras": [
+      "Wi-Fi",
+      "Área de espera",
+      "Pet-friendly"
+    ],
+    "certificaciones": "No",
+    "photo": "/uploads/businesses/27/portada.jpeg",
+    "photos": [
+      "/uploads/businesses/27/portada.jpeg",
+      "/uploads/businesses/27/WhatsApp Image 2026-02-12 at 9.08.36 AM (1).jpeg",
+      "/uploads/businesses/27/WhatsApp Image 2026-02-12 at 9.08.37 AM.jpeg"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 28,
+    "nombre": "The Italian Coffee",
+    "giros": [
+      "restaurante"
+    ],
+    "descripcion": "Es una franquicia que permite la distribución de productos locales, acabados ajustados al pueblo mágico, con 8 años de experiencia.",
+    "descripcionLarga": "Italian Coffee Company - Papantla es uno de los espacios favoritos para quienes buscan un ambiente cómodo, moderno y perfecto para disfrutar un buen café en el corazón de la ciudad. Ubicado estratégicamente en Papantla, este café se ha convertido en punto de encuentro para estudiantes, empresarios, familias y amigos que desean pasar un momento agradable en un entorno acogedor y con el inconfundible aroma del café recién molido.",
+    "direccion": "Calle José de jesús núñez y domínguez #104",
+    "referencia": "a un costado de la cava de james",
+    "telefono": "7841251585",
+    "phoneDigits": "7841251585",
+    "email": "bardelavefactura@gmail.com",
+    "redes": "no",
+    "horario": "de 8am a 10pm",
+    "precios": "entre $100 hasta los $180",
+    "pagos": [
+      "Efectivo",
+      "Transferencia",
+      "Tarjetas de crédito/débito"
+    ],
+    "servicios": "Cafetería, fríos (frappes) calientes (té, capuchino) pastelería",
+    "especial": "la calidad porque los productos son de muy buena calidad",
+    "idiomas": "Inglés",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "https://maps.app.goo.gl/2sH2HSX8h1P6U1A78",
+    "accesible": false,
+    "extras": [
+      "Wi-Fi",
+      "Área infantil"
+    ],
+    "certificaciones": "si , punto limpio",
+    "photo": "/uploads/businesses/28/portada.png",
+    "photos": [
+      "/uploads/businesses/28/portada.png",
+      "/uploads/businesses/28/WhatsApp Image 2026-02-27 at 10.07.41 PM (1).jpeg",
+      "/uploads/businesses/28/WhatsApp Image 2026-02-27 at 10.07.41 PM (2).jpeg",
+      "/uploads/businesses/28/WhatsApp Image 2026-02-27 at 10.07.41 PM (4).jpeg",
+      "/uploads/businesses/28/WhatsApp Image 2026-02-27 at 10.07.41 PM.jpeg",
+      "/uploads/businesses/28/WhatsApp Image 2026-02-27 at 10.07.42 PM.jpeg",
+      "/uploads/businesses/28/WhatsApp Image 2026-02-28 at 3.45.08 PM (1).jpeg",
+      "/uploads/businesses/28/WhatsApp Image 2026-02-28 at 3.45.08 PM (2).jpeg",
+      "/uploads/businesses/28/WhatsApp Image 2026-02-28 at 3.45.08 PM (3).jpeg",
+      "/uploads/businesses/28/WhatsApp Image 2026-02-28 at 3.45.08 PM (4).jpeg",
+      "/uploads/businesses/28/WhatsApp Image 2026-02-28 at 3.45.08 PM (5).jpeg",
+      "/uploads/businesses/28/WhatsApp Image 2026-02-28 at 3.45.08 PM.jpeg"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 29,
+    "nombre": "Hotel Tajín",
+    "giros": [
+      "hotel"
+    ],
+    "descripcion": "Cómodas habitaciones climatizadas y decoradas para hacer que el huésped disfrute agradablemente su estancia, además le brindamos servicios de calidad para hacer de su viaje toda una experiencia con el confort, calidez y hospitalidad papanteca.",
+    "descripcionLarga": "El hotel destaca por ser un inmueble con historia, ya que funciona en un edificio que data aproximadamente de los años 1700, lo que le da un aire colonial y tradicional que conecta con la identidad cultural de la región totonaca. Esta combinación de historia y ubicación céntrica permite que los visitantes vivan una experiencia más cercana a la esencia del pueblo, rodeados de arquitectura antigua, tradición y la influencia cultural del antiguo dios Tajín, cuyo nombre inspira al hotel.",
+    "direccion": "Calle José de J. Núñez y domínguez #104",
+    "referencia": "La catedral y pizzería uli",
+    "telefono": "7821562992",
+    "phoneDigits": "7821562992",
+    "email": "hoteltajin@hotmail.com",
+    "redes": "https://www.facebook.com/share/182hMepoff/?mibextid=wwXIfr",
+    "horario": "24 horas",
+    "precios": "de $831 hasta $1512",
+    "pagos": [
+      "Efectivo",
+      "Transferencia",
+      "Tarjetas de crédito/débito"
+    ],
+    "servicios": "Servicios básicos (clima, wifi, agua caliente/fria)",
+    "especial": "Estamos ubicados en el centro de la ciudad",
+    "idiomas": "Inglés",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "https://maps.app.goo.gl/fy3V8jc9rd6agRy47",
+    "accesible": true,
+    "extras": [
+      "Wi-Fi",
+      "Estacionamiento",
+      "Área de espera",
+      "Baños públicos"
+    ],
+    "certificaciones": "moderniza y punto limpio",
+    "photo": "/uploads/businesses/29/portada.jpg",
+    "photos": [
+      "/uploads/businesses/29/portada.jpg",
+      "/uploads/businesses/29/592656098_1448124297314199_679521318587082097_n.jpg",
+      "/uploads/businesses/29/594194916_1448124337314195_1469256622493107004_n.jpg",
+      "/uploads/businesses/29/594201652_1448122313981064_1932912927282991872_n.jpg",
+      "/uploads/businesses/29/ALBERCA HOTEL.jpg.jpeg",
+      "/uploads/businesses/29/NUEVA FACHA HOTEL TAJIN.jpg.jpeg"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 30,
+    "nombre": "Restaurante Totonaco",
+    "giros": [
+      "restaurante"
+    ],
+    "descripcion": "cuenta con una capacidad de hasta 100 personas, contamos con paquetes de desayunos , los domingos de bufet",
+    "descripcionLarga": "El ambiente del restaurante suele percibirse como familiar y relajado, pensado para que el cliente disfrute una comida tranquila. Espacios así normalmente buscan que el comensal se sienta cómodo, con atención cercana y un estilo de servicio directo, algo muy característico de los restaurantes tradicionales del norte de Veracruz.",
+    "direccion": "Calle José de J. núñez y domínguez #104",
+    "referencia": "a un costado de italian coffee",
+    "telefono": "7841122581",
+    "phoneDigits": "7841122581",
+    "email": "lopezoliparedes@gmail.com",
+    "redes": "https://www.facebook.com/share/17Dk75XWiV/?mibextid=wwXIfr",
+    "horario": "de 7am a 10:30pm",
+    "precios": "de $230 a $700",
+    "pagos": [
+      "Efectivo",
+      "Transferencia",
+      "Tarjetas de crédito/débito"
+    ],
+    "servicios": "paquetes de desayunos, menú ejecutivos, desayunos , bufet’s",
+    "especial": "Nuestro tradicional bufet de cada domingo, la atención y la calidad",
+    "idiomas": "Inglés",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "https://maps.app.goo.gl/AGQL6goZ2A2noopm6",
+    "accesible": true,
+    "extras": [
+      "Wi-Fi",
+      "Estacionamiento",
+      "Área de espera",
+      "Baños públicos"
+    ],
+    "certificaciones": "programa de moderniza, punto limpio, atención a comensales",
+    "photo": "/uploads/businesses/30/portada.jpg",
+    "photos": [
+      "/uploads/businesses/30/portada.jpg",
+      "/uploads/businesses/30/WhatsApp Image 2026-02-28 at 3.28.03 PM (1).jpeg",
+      "/uploads/businesses/30/WhatsApp Image 2026-02-28 at 3.28.03 PM (2).jpeg",
+      "/uploads/businesses/30/WhatsApp Image 2026-02-28 at 3.28.03 PM.jpeg",
+      "/uploads/businesses/30/WhatsApp Image 2026-02-28 at 3.28.04 PM (1).jpeg",
+      "/uploads/businesses/30/WhatsApp Image 2026-02-28 at 3.28.04 PM.jpeg"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 31,
+    "nombre": "Hotel Oyó Totonacapan",
+    "giros": [
+      "hotel"
+    ],
+    "descripcion": "un hotel de 4 pisos que cuenta con 36 habitaciones, está activo desde 1978, en remodelación de un siguiente piso",
+    "descripcionLarga": "El Hotel OYO Totonacapan es un establecimiento de hospedaje ubicado en la zona centro de Papantla, Veracruz, que forma parte de la cadena internacional OYO, una marca reconocida por ofrecer alojamientos accesibles, funcionales y pensados para estancias prácticas tanto de turistas como de viajeros de trabajo. Su presencia en Papantla representa una opción de hospedaje económico dentro de una ciudad con fuerte vocación turística y cultural.",
+    "direccion": "Calle Olivo SN, esq. 20 de noviembre",
+    "referencia": "Abajo de la terminal de autobuses y atrás de ferche gas",
+    "telefono": "7841261636",
+    "phoneDigits": "7841261636",
+    "email": "hotel.totonacapan2021@gmail.com",
+    "redes": "https://www.facebook.com/share/1Apkuqwhup/?mibextid=wwXIfr",
+    "horario": "24 horas",
+    "precios": "de $600 a $1,000",
+    "pagos": [
+      "Efectivo",
+      "Transferencia"
+    ],
+    "servicios": "Agua fría/caliente, televisión con cable, climas y pantallas",
+    "especial": "La ubicación céntrica y el trato que se le da a los huéspedes, el respeto, empaticos",
+    "idiomas": "Inglés",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "https://maps.app.goo.gl/76v5m36e6BTvKhRU8?g_st=ic",
+    "accesible": false,
+    "extras": [
+      "Wi-Fi",
+      "Área de espera",
+      "Pet-friendly"
+    ],
+    "certificaciones": "Protección civil, punto limpio",
+    "photo": "",
+    "photos": [],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 32,
+    "nombre": "Hotel Santo Domingo",
+    "giros": [
+      "hotel"
+    ],
+    "descripcion": "céntrico y familiar",
+    "descripcionLarga": "El Hotel Santo Domingo es un establecimiento de hospedaje ubicado en Papantla, Veracruz, que destaca por ofrecer una experiencia cómoda, práctica y accesible para viajeros que visitan la región por turismo, trabajo o eventos culturales. Su ubicación estratégica dentro de la ciudad permite a los huéspedes desplazarse con facilidad hacia puntos clave como el centro histórico, la zona comercial, restaurantes locales y espacios culturales relacionados con la riqueza totonaca de la región.",
+    "direccion": "Calle 5 de mayo #300",
+    "referencia": "entre telmex y elektra",
+    "telefono": "5663907590",
+    "phoneDigits": "5663907590",
+    "email": "hotel_santodomingo@hotmail.com",
+    "redes": "https://www.facebook.com/share/1hBK6ZjKKt/?mibextid=wwXIfr",
+    "horario": "24 horas",
+    "precios": "de $550 a $1,100",
+    "pagos": [
+      "Efectivo",
+      "Transferencia"
+    ],
+    "servicios": "Agua caliente/frio, mini split, ventiladores, televisión con cable",
+    "especial": "Sus pinturas, la decoración, sus pasillos",
+    "idiomas": "no",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "https://maps.app.goo.gl/JsanXn5KCtaGmSda9?g_st=ic",
+    "accesible": false,
+    "extras": [
+      "Wi-Fi",
+      "Área de espera"
+    ],
+    "certificaciones": "punto limpio",
+    "photo": "/uploads/businesses/32/portada.jpg",
+    "photos": [
+      "/uploads/businesses/32/portada.jpg",
+      "/uploads/businesses/32/_DSC4484.jpg.jpeg",
+      "/uploads/businesses/32/_DSC4486.jpg.jpeg",
+      "/uploads/businesses/32/_DSC4494.jpg.jpeg",
+      "/uploads/businesses/32/_DSC4497.jpg.jpeg",
+      "/uploads/businesses/32/_DSC4506.jpg.jpeg",
+      "/uploads/businesses/32/_DSC4508.jpg.jpeg",
+      "/uploads/businesses/32/_DSC4512.jpg.jpeg",
+      "/uploads/businesses/32/_DSC4514.jpg.jpeg",
+      "/uploads/businesses/32/_DSC4515.jpg.jpeg",
+      "/uploads/businesses/32/_DSC4521.jpg.jpeg",
+      "/uploads/businesses/32/_DSC4525.jpg.jpeg"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 33,
+    "nombre": "Colina del conejo",
+    "giros": [
+      "hotel",
+      "restaurante"
+    ],
+    "descripcion": "somos un hotel campestre que ofrece restaurante, bar, un lugar de descanso con mucha privacidad.",
+    "descripcionLarga": "La Colina del Conejo, ubicada en las afueras de Papantla, Veracruz, es un sitio que combina naturaleza, descanso y vistas panorámicas características del paisaje del Totonacapan. Se le describe como un espacio de recreación y esparcimiento rodeado de áreas verdes, ideal para quienes buscan salir del ambiente urbano y conectar con un entorno más natural, típico de las colinas y vegetación que rodean esta región del norte de Veracruz",
+    "direccion": "Calle jacarandas #102, colonia miguel hidalgo",
+    "referencia": "Colina del conejo",
+    "telefono": "7848219206",
+    "phoneDigits": "7848219206",
+    "email": "colinadelconejo@hotmail.com",
+    "redes": "https://www.facebook.com/share/1KGyUy5XhA/?mibextid=wwXIfr",
+    "horario": "de 8am a 9pm",
+    "precios": "de restaurante $80 a $250, de hotel de $900 a $1,300",
+    "pagos": [
+      "Efectivo",
+      "Tarjetas de crédito/débito"
+    ],
+    "servicios": "Restaurante, servicio de bar, servicio de alberca, servicio de hospedaje y eventos sociales",
+    "especial": "El espacio, el lugar, el concepto, las cabañas, privacidad, la seguridad",
+    "idiomas": "Inglés",
+    "dias": "Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "https://maps.app.goo.gl/j5cqTBf6in3A36iHA?g_st=ic",
+    "accesible": true,
+    "extras": [
+      "Wi-Fi",
+      "Estacionamiento",
+      "Área de espera",
+      "Baños públicos",
+      "Área infantil",
+      "sala de juntas"
+    ],
+    "certificaciones": "punto limpio",
+    "photo": "/uploads/businesses/33/portada.png",
+    "photos": [
+      "/uploads/businesses/33/portada.png",
+      "/uploads/businesses/33/Captura de pantalla 2026-02-23 212114.png",
+      "/uploads/businesses/33/Captura de pantalla 2026-02-23 212129.png",
+      "/uploads/businesses/33/Captura de pantalla 2026-02-23 212141.png",
+      "/uploads/businesses/33/Captura de pantalla 2026-02-23 212307.png"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 34,
+    "nombre": "MR. ROLLO SUSHI &DRINKS",
+    "giros": [
+      "restaurante"
+    ],
+    "descripcion": "Ambiente 100% familiar con un abanico de comida muy variada",
+    "descripcionLarga": "MR. Rollo Sushi & Drinks se caracteriza por ofrecer una experiencia juvenil y dinámica, donde el concepto gira alrededor de la convivencia, la buena comida y la presentación visual de los platillos. Su menú suele incluir rollos de sushi clásicos y especiales, adaptados al gusto regional, además de opciones que combinan ingredientes frescos con salsas y toques creativos que buscan diferenciarse de las propuestas tradicionales. También es común encontrar bebidas preparadas, refrescantes y coctelería sin alcohol o mixología ligera, lo que refuerza su identidad como un lugar para pasar un rato agradable más allá de solo comer.",
+    "direccion": "Calle José de J.nuñes altos",
+    "referencia": "Frente a milano",
+    "telefono": "7842464538",
+    "phoneDigits": "7842464538",
+    "email": "",
+    "redes": "https://www.facebook.com/share/17kTMkLcXe/?mibextid=wwXIfr",
+    "horario": "De una a 10 de la tarde",
+    "precios": "Desde 40 pesos a 200 pesos",
+    "pagos": [
+      "Efectivo",
+      "Transferencia",
+      "Tarjetas de crédito/débito",
+      "Cobro con QR o apps móviles"
+    ],
+    "servicios": "Bebidas ,mariscos ,servicio a domicilio sin costo,pastas y alitas etc",
+    "especial": "Es el único que tiene ramen y pastas a diferencias de otros restaurantes de sushi ,tienen mejor variedad de producto",
+    "idiomas": "No",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "https://maps.app.goo.gl/AtTU96xNxhCxp2WD6?g_st=ic",
+    "accesible": false,
+    "extras": [
+      "Wi-Fi",
+      "Área de espera",
+      "Baños públicos",
+      "Pet-friendly"
+    ],
+    "certificaciones": "No",
+    "photo": "/uploads/businesses/34/portada.jpg",
+    "photos": [
+      "/uploads/businesses/34/portada.jpg",
+      "/uploads/businesses/34/WhatsApp Image 2026-02-28 at 5.54.04 PM (1).jpeg",
+      "/uploads/businesses/34/WhatsApp Image 2026-02-28 at 5.54.04 PM (2).jpeg",
+      "/uploads/businesses/34/WhatsApp Image 2026-02-28 at 5.54.04 PM (3).jpeg",
+      "/uploads/businesses/34/WhatsApp Image 2026-02-28 at 5.54.04 PM.jpeg",
+      "/uploads/businesses/34/WhatsApp Image 2026-02-28 at 5.54.05 PM (1).jpeg",
+      "/uploads/businesses/34/WhatsApp Image 2026-02-28 at 5.54.05 PM.jpeg",
+      "/uploads/businesses/34/WhatsApp Image 2026-02-28 at 5.54.06 PM (1).jpeg",
+      "/uploads/businesses/34/WhatsApp Image 2026-02-28 at 5.54.06 PM.jpeg"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 35,
+    "nombre": "GavaLab",
+    "giros": [
+      "salud"
+    ],
+    "descripcion": "GavaLab es un laboratorio de análisis clínicos comprometido con la calidad, la confianza y la atención personalizada. Ofrecemos estudios confiables con tecnología moderna, rapidez en resultados y un trato humano para cuidar tu salud, estés de visita o vivas aquí.",
+    "descripcionLarga": "Gavalab se distingue por ofrecer servicios enfocados en análisis clínicos generales y especializados, los cuales suelen incluir estudios de sangre, química sanguínea, biometría hemática, pruebas de glucosa, colesterol, triglicéridos, estudios hormonales y otros análisis utilizados de manera rutinaria por médicos para el seguimiento de la salud de los pacientes. Este tipo de servicios es fundamental tanto para chequeos preventivos como para el diagnóstico y control de enfermedades.",
+    "direccion": "Suc 1. Calle 5 de mayo 212 altos, Col. Centro, Papantla. Matriz: Calle 16 de septiembre 800, Col. Centro, Papantla.",
+    "referencia": "Matriz: frente a cinebox. Suc. Frente a Telleria",
+    "telefono": "7841159572",
+    "phoneDigits": "7841159572",
+    "email": "gavalab2023@hotmail.com",
+    "redes": "https://www.facebook.com/share/14TkfW8BnUG/?mibextid=wwXIfr\n\nhttps://www.instagram.com/gava_lab?igsh=aDUyam0xMGVtNWo4",
+    "horario": "Lunes a sábado de 6:00 - 18:30 \nDomingo 8:00 - 16:00",
+    "precios": "$50 - $4,000",
+    "pagos": [
+      "Efectivo",
+      "Transferencia",
+      "Tarjetas de crédito/débito",
+      "Cobro con QR o apps móviles"
+    ],
+    "servicios": "Análisis de laboratorio clínico.",
+    "especial": "Porque combinamos resultados confiables, atención rápida y un trato humano y cercano. Cuidamos tu salud con profesionalismo y confianza, estés de visita o vivas aquí. Tenemos servicio a domicilio gratis e invitamos a la gente a nuestra campaña de medicamentos gratis, para quien necesite los medicamentos.",
+    "idiomas": "",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "https://maps.app.goo.gl/e1H6o6Upt9fBjSAr6?g_st=ic",
+    "accesible": false,
+    "extras": [
+      "Área de espera"
+    ],
+    "certificaciones": "",
+    "photo": "/uploads/businesses/35/portada.jpg",
+    "photos": [
+      "/uploads/businesses/35/portada.jpg"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 36,
+    "nombre": "GG/AS SEGUROS",
+    "giros": [
+      "servicios profesionales"
+    ],
+    "descripcion": "Agencia de seguros multiramo, autos, flotillas, gastos médicos, seguros de daños para punes y seguros de vida e inversión.",
+    "descripcionLarga": "La agencia GG/AS Seguros ofrece atención personalizada para identificar las necesidades específicas de cada cliente, ya sea en seguros de vida, gastos médicos, seguros patrimoniales o protección para bienes y actividades comerciales. Este enfoque personalizado es especialmente valioso en ciudades medianas como Papantla, donde la confianza y la cercanía en el servicio juegan un papel importante en la toma de decisiones financieras.",
+    "direccion": "Calle olivo #204 local 1 y 2",
+    "referencia": "Entre hacienda y hotel totonacapan",
+    "telefono": "7841071671",
+    "phoneDigits": "7841071671",
+    "email": "ggasseguros@gmail.com",
+    "redes": "https://www.facebook.com/share/1B6P3VdtaE/",
+    "horario": "9 am a 4pm sábados 10am a 2 pm",
+    "precios": "",
+    "pagos": [
+      "Efectivo",
+      "Transferencia",
+      "Tarjetas de crédito/débito"
+    ],
+    "servicios": "Seguros y fianzas",
+    "especial": "Las mejores aseguradoras en un solo lugar",
+    "idiomas": "Inglés,",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado",
+    "googleMaps": "",
+    "accesible": false,
+    "extras": [
+      "Estacionamiento"
+    ],
+    "certificaciones": "No",
+    "photo": "/uploads/businesses/36/portada.jpg",
+    "photos": [
+      "/uploads/businesses/36/portada.jpg"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 37,
+    "nombre": "Gestión Inmobiliaria",
+    "giros": [
+      "servicios profesionales"
+    ],
+    "descripcion": "Somos una empresa dedicada a la venta, renta y promociones de propiedades en Papantla y sus alrededores. Nos especializamos en brindar soluciones completas que integran análisis legal, asesoría técnica y estrategias de marketing para garantizar operaciones seguras y exitosas",
+    "descripcionLarga": "",
+    "direccion": "16 de septiembre no. 507 col. Centro Papantla de Olarte, Veracruz",
+    "referencia": "A unos pasos de Fedex",
+    "telefono": "7841043613",
+    "phoneDigits": "7841043613",
+    "email": "gestioninmobiliariapr@gmail.com",
+    "redes": "",
+    "horario": "10:00 a 18:00",
+    "precios": "",
+    "pagos": [
+      "Transferencia",
+      "Tarjetas de crédito/débito"
+    ],
+    "servicios": "Asesoría en compra venta de inmuebles. \nRenta de propiedades vacacionales y de vivienda\nRenta de propiedades comerciales\nGestión de financiamientos hipotecarios",
+    "especial": "La combinación de raíces locales con innovación moderna. Tenemos una identidad cultural integrada al patrimonio y tradición de Papantla.",
+    "idiomas": "",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes",
+    "googleMaps": "https://maps.app.goo.gl/zUiQJvsHwJa6JUnL6",
+    "accesible": false,
+    "extras": [
+      "Wi-Fi"
+    ],
+    "certificaciones": "Certificación en comercialización de Bienes Inmuebles",
+    "photo": "/uploads/businesses/37/portada.jpg",
+    "photos": [
+      "/uploads/businesses/37/portada.jpg"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 38,
+    "nombre": "HOTEL VISTA INN",
+    "giros": [
+      "hotel"
+    ],
+    "descripcion": "HOTEL CON OTROS SERVICIOS  INTEGRADOS",
+    "descripcionLarga": "",
+    "direccion": "CALLEJON REFORMA 102 LOC 5 COL. CENTRO C.P. 93400 PAPANTLA DE OLARTE VERACRUZ",
+    "referencia": "A COSTADO DEL MERCADO BENITO JUAREZ, FRENTE A LA IGLESIA DE LA ASUNCION, ACCESANDO AL CALLEJON POR EL CAJERO BANORTE",
+    "telefono": "7841031638",
+    "phoneDigits": "7841031638",
+    "email": "hotelvistainn.papantla@gmail.com",
+    "redes": "https://www.facebook.com/share/1CLKfsQDyN/   https://www.instagram.com/vistainnpapantla?igsh=aXd0NXduMG9rMGpt",
+    "horario": "24 HRS.",
+    "precios": "$ 731.60 - $1 4,16.00",
+    "pagos": [
+      "Efectivo",
+      "Transferencia",
+      "Tarjetas de crédito/débito"
+    ],
+    "servicios": "HOSPEDAJE",
+    "especial": "UBICACION Y VISTAS",
+    "idiomas": "",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "https://maps.app.goo.gl/6xnyRsDcfPYNSZwp6?g_st=aw",
+    "accesible": false,
+    "extras": [
+      "Wi-Fi",
+      "Estacionamiento",
+      "Área de espera",
+      "TV POR CABLE",
+      "AGUA CALIENTE"
+    ],
+    "certificaciones": "SI",
+    "photo": "/uploads/businesses/38/portada.jpg",
+    "photos": [
+      "/uploads/businesses/38/portada.jpg",
+      "/uploads/businesses/38/196924601_992808521536174_2573166993987391028_n.jpg",
+      "/uploads/businesses/38/197247077_991584964991863_8400662910959141309_n.jpg",
+      "/uploads/businesses/38/198623576_992132458270447_6084106628671785683_n.jpg"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 40,
+    "nombre": "ALEJANDRO BERNABE ARQUITECTOS",
+    "giros": [
+      "servicios profesionales"
+    ],
+    "descripcion": "Alejandro Bernabe Arquitectos está conformado por un grupo de Arquitectos con más de 12 años de experiencia en proyectos de Vivienda, Comercio, Equipamiento Urbano, Diseño urbano, Imagen urbana, Modelos de crédito (Infonavit-Fovissste) para construcción, Asesoría Técnica, Dictámenes Estructurales, Supervisión de obra.\nNuestra visión es ser reconocidos como un despacho con proyectos de alta calidad, eficiencia, innovación y sostenibilidad demostrando nuestra capacidad técnica en el diseño y construcción.",
+    "descripcionLarga": "",
+    "direccion": "ÁLVARO OBREGÓN #103 ESQ. PRIV. ÁLVARO OBREGÓN, COL. PAPANTLA CENTRO, PAPANTLA DE OLARTE, VERACRUZ.",
+    "referencia": "MERCADO DE LOS TARROS",
+    "telefono": "7822209262",
+    "phoneDigits": "7822209262",
+    "email": "gerencia@alejandro-bernabe-arquitectos.org",
+    "redes": "https://www.facebook.com/alejandro.bernabe.arquitectos https://www.instagram.com/alejandrobernabearquitectos",
+    "horario": "10:00 HRS. - 17:00 HRS.",
+    "precios": "$15,000 - $60,000 PROYECTOS",
+    "pagos": [
+      "Efectivo",
+      "Transferencia",
+      "Tarjetas de crédito/débito"
+    ],
+    "servicios": "CONSTRUCCIÓN Y AMPLIACIÓN DE VIVIENDA BAJO LOS MODELOS DE CRÉDITO INFONAVIT Y FOVISSSTE, BANCARIO, CAJA POPULAR MEXICANA; REALIZACIÓN DE PROYECTOS INTEGRALES DE CASA HABITACIÓN, MERCADOS, PLAZAS PÚBLICAS, TORRES ESCULTÓRICAS, DICTÁMENES ESTRUCTURALES, PERITO RESPONSABLE DE OBRA.",
+    "especial": "En un mercado donde muchos ofrecen diseño, nosotros ofrecemos certeza y compromiso profesional. \t•\tAtención personalizada desde el primer contacto. \t•\tInformación técnica clara y fundamentada. \t•\tDiseño funcional y estético alineado a normativas. \t•\tAcompañamiento real durante todo el proceso.  Nuestro objetivo no es solo entregar un proyecto, sino garantizar que cada cliente obtenga la mejor solución posible para su inversión.",
+    "idiomas": "",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes",
+    "googleMaps": "https://maps.app.goo.gl/ZHarU56HVHgF6tgV9",
+    "accesible": false,
+    "extras": [
+      "Estacionamiento",
+      "Área de espera",
+      "Baños públicos",
+      "Pet-friendly"
+    ],
+    "certificaciones": "MIEMBRO DEL COLEGIO DE ARQUITECTOS DE TUXPAN Y NORTE DE VERACRUZ\nPERITO RESPONSABLE DE OBRA DE PAPANTLA",
+    "photo": "",
+    "photos": [],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 41,
+    "nombre": "Hotel Katlen",
+    "giros": [
+      "hotel"
+    ],
+    "descripcion": "Hospedaje familiar, habitaciones cómodas y amplias que incluyen todos los servicios (agua caliente, internet, TV).\nPor qué servirte con pasión es nuestra costumbre",
+    "descripcionLarga": "",
+    "direccion": "Benito Juárez col. Centro no.311",
+    "referencia": "Cerca del ADO, y la cruz roja",
+    "telefono": "7821384202",
+    "phoneDigits": "7821384202",
+    "email": "Hotel_katlen@hotnail.com",
+    "redes": "https://www.facebook.com/share/1boDhA4jCW/",
+    "horario": "24hrs",
+    "precios": "$1,298. MNX",
+    "pagos": [
+      "Efectivo",
+      "Transferencia"
+    ],
+    "servicios": "Hospedaje",
+    "especial": "Precios accesibles, y habitaciones cómodas y espaciosas",
+    "idiomas": "Español y un poco de ingles",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "https://maps.app.goo.gl/yG2g99t7HQkLe4nA6?g_st=aw",
+    "accesible": false,
+    "extras": [
+      "Wi-Fi",
+      "Área de espera"
+    ],
+    "certificaciones": "Si",
+    "photo": "/uploads/businesses/41/portada.jpeg",
+    "photos": [
+      "/uploads/businesses/41/portada.jpeg",
+      "/uploads/businesses/41/WhatsApp Image 2026-02-27 at 7.04.39 PM.jpeg",
+      "/uploads/businesses/41/WhatsApp Image 2026-02-27 at 7.06.26 PM.jpeg",
+      "/uploads/businesses/41/WhatsApp Image 2026-02-27 at 7.06.54 PM.jpeg",
+      "/uploads/businesses/41/WhatsApp Image 2026-02-27 at 7.06.55 PM (1).jpeg",
+      "/uploads/businesses/41/WhatsApp Image 2026-02-27 at 7.06.57 PM.jpeg"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 42,
+    "nombre": "Café Terraza Papantlópolis",
+    "giros": [
+      "restaurante"
+    ],
+    "descripcion": "Vive  una experiencia única en Café Terraza Papantlopolis, donde fusionamos el placer del buen café con la riqueza de la auténtica cocina totonaca, todo en un agradable ambiente de terraza. Contamos con una amplia variedad de cafés: espresso, americano, capuchino, café de olla, lechero, carajillo, affogato, café frío y dalgona. Para refrescarte, ofrecemos frappés, smoothies, malteadas, licuados de varios sabores y soda italiana. En desayunos  encontrarás huevos al gusto, omelette, chilaquiles, enchiladas, bocoles, enfrijoladas, espolvoreadas, untadas papantecas, empanadas, tortas y sándwiches y en desayunos dulces, hot cakes, crepas, plátanos fritos, carlota, chocoflan, flan napolitano y pay de queso. ¡Ven y descubre el verdadero sabor de Papantla!",
+    "descripcionLarga": "Vive  una experiencia única en Café Terraza Papantlopolis, donde fusionamos el placer del buen café con la riqueza de la auténtica cocina totonaca, todo en un agradable ambiente de terraza. Contamos con una amplia variedad de cafés: espresso, americano, capuchino, café de olla, lechero, carajillo, affogato, café frío y dalgona. Para refrescarte, ofrecemos frappés, smoothies, malteadas, licuados de varios sabores y soda italiana. En desayunos  encontrarás huevos al gusto, omelette, chilaquiles, enchiladas, bocoles, enfrijoladas, espolvoreadas, untadas papantecas, empanadas, tortas y sándwiches y en desayunos dulces, hot cakes, crepas, plátanos fritos, carlota, chocoflan, flan napolitano y pay de queso. ¡Ven y descubre el verdadero sabor de Papantla! 🎶🌺",
+    "direccion": "Reforma 102 Col Centro C P 93400",
+    "referencia": "Arriba de las oficinas del INE",
+    "telefono": "7841191390",
+    "phoneDigits": "7841191390",
+    "email": "cafepapantlopolis@gmail.com",
+    "redes": "https://www.facebook.com/share/18EyBNnjyz/?mibextid=wwXIfr\n\nhttps://www.instagram.com/cafepapantlopolis?igsh=azgxb2l4NnN3d2ho&utm_source=qr",
+    "horario": "Domingo  a Viernes de 8:30 a 18:00 \nSábado de 8:30 a 21 horas",
+    "precios": "150",
+    "pagos": [
+      "Efectivo",
+      "Transferencia",
+      "Tarjetas de crédito/débito"
+    ],
+    "servicios": "Bebidas calientes, bebidas frías , desayunos, almuerzos, cocina tradicional totonaca y servicio en terraza",
+    "especial": "“Lo que distingue a Café Terraza Papantlopolis de la competencia es la combinación única de una cafetería completa con la auténtica cocina tradicional totonaca, algo difícil de encontrar en un solo lugar. Ofrecemos una experiencia gastronómica que va más allá del café, donde los visitantes pueden disfrutar de platillos típicos de la región como bocoles, untadas papantecas, espolvoreadas y enchiladas, preservando el sabor y la identidad cultural de Papantla. Todo esto en un ambiente de terraza cómodo y acogedor, ideal tanto para locales como para visitantes que desean conocer la riqueza culinaria del Totonacapan.”",
+    "idiomas": "Ninguno por el momento",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "https://maps.app.goo.gl/4stN1dJavNAz5f9n6?g_st=ic",
+    "accesible": false,
+    "extras": [
+      "Wi-Fi",
+      "Estacionamiento",
+      "Baños públicos"
+    ],
+    "certificaciones": "En proceso",
+    "photo": "/uploads/businesses/42/portada.png",
+    "photos": [
+      "/uploads/businesses/42/portada.png",
+      "/uploads/businesses/42/_DSC4696.jpg.jpeg",
+      "/uploads/businesses/42/_DSC4699.jpg.jpeg",
+      "/uploads/businesses/42/_DSC4700.jpg.jpeg",
+      "/uploads/businesses/42/_DSC4713.jpg.jpeg",
+      "/uploads/businesses/42/_DSC4714.jpg.jpeg",
+      "/uploads/businesses/42/_DSC4715.jpg.jpeg",
+      "/uploads/businesses/42/_DSC4718.jpg.jpeg",
+      "/uploads/businesses/42/_DSC4719.jpg.jpeg",
+      "/uploads/businesses/42/_DSC4723.jpg.jpeg"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": "/uploads/menus/42/Menú Cafeteria  (1).pdf",
+    "menuDigital": [
+      {
+        "id": "cpap-1",
+        "nombre": "Huevos al Gusto (Natural/Mexicana/Jamón)",
+        "precio": 65.0,
+        "categoria": "Desayunos",
+        "descripcion": "Huevos al gusto preparados revueltos, estrellados, a la mexicana o con jamón."
+      },
+      {
+        "id": "cpap-2",
+        "nombre": "Huevos con Enchiladas",
+        "precio": 75.0,
+        "categoria": "Desayunos",
+        "descripcion": "Huevos al gusto acompañados con ricas enchiladas rojas."
+      },
+      {
+        "id": "cpap-3",
+        "nombre": "Chile Huevillo con Queso",
+        "precio": 60.0,
+        "categoria": "Desayunos",
+        "descripcion": "Guisado tradicional de huevo ahogado en salsa de chile huevillo con queso."
+      },
+      {
+        "id": "cpap-4",
+        "nombre": "Omelette Especial (Champiñón o Jamón con Queso)",
+        "precio": 75.0,
+        "categoria": "Desayunos",
+        "descripcion": "Omelette de huevo relleno de champiñón con queso o jamón con queso."
+      },
+      {
+        "id": "cpap-5",
+        "nombre": "Chilaquiles Rojos con Pollo o Huevo",
+        "precio": 75.0,
+        "categoria": "Desayunos",
+        "descripcion": "Totopos bañados en salsa roja acompañados de pollo deshebrado o huevo."
+      },
+      {
+        "id": "cpap-6",
+        "nombre": "Chilaquiles Rojos con Chuleta o Milanesa",
+        "precio": 85.0,
+        "categoria": "Desayunos",
+        "descripcion": "Totopos bañados en salsa roja acompañados de chuleta ahumada o milanesa de pollo."
+      },
+      {
+        "id": "cpap-7",
+        "nombre": "Chilaquiles Rojos con Cecina",
+        "precio": 100.0,
+        "categoria": "Desayunos",
+        "descripcion": "Totopos bañados en salsa roja acompañados de fina cecina regional."
+      },
+      {
+        "id": "cpap-8",
+        "nombre": "Enchiladas Rojas con Huevo",
+        "precio": 65.0,
+        "categoria": "Desayunos",
+        "descripcion": "Orden de enchiladas rojas acompañadas de huevo al gusto."
+      },
+      {
+        "id": "cpap-9",
+        "nombre": "Enchiladas Rojas con Chuleta/Milanesa/Pechuga",
+        "precio": 85.0,
+        "categoria": "Desayunos",
+        "descripcion": "Orden de enchiladas rojas acompañadas con carne a elegir: chuleta ahumada, milanesa de pollo o pechuga de pollo a la plancha."
+      },
+      {
+        "id": "cpap-10",
+        "nombre": "Enchiladas Rojas con Cecina",
+        "precio": 100.0,
+        "categoria": "Desayunos",
+        "descripcion": "Orden de enchiladas rojas acompañadas de cecina regional."
+      },
+      {
+        "id": "cpap-11",
+        "nombre": "Estrujada con Huevo",
+        "precio": 75.0,
+        "categoria": "Desayunos",
+        "descripcion": "Estrujada típica papanteca acompañada de huevo al gusto."
+      },
+      {
+        "id": "cpap-12",
+        "nombre": "Estrujada con Carne (Chuleta/Milanesa/Pechuga)",
+        "precio": 85.0,
+        "categoria": "Desayunos",
+        "descripcion": "Estrujada típica papanteca acompañada de chuleta ahumada, milanesa de pollo o pechuga de pollo a la plancha."
+      },
+      {
+        "id": "cpap-13",
+        "nombre": "Estrujada con Cecina",
+        "precio": 100.0,
+        "categoria": "Desayunos",
+        "descripcion": "Estrujada típica papanteca acompañada de exquisita cecina regional."
+      },
+      {
+        "id": "cpap-14",
+        "nombre": "Bocoles Preparados",
+        "precio": 70.0,
+        "categoria": "Desayunos",
+        "descripcion": "Orden de bocoles calientitos con relleno a elegir: pollo, pierna, queso, huevo o chorizo."
+      },
+      {
+        "id": "cpap-15",
+        "nombre": "Enfrijoladas con Huevo o Chorizo",
+        "precio": 65.0,
+        "categoria": "Antojitos & Tortas",
+        "descripcion": "Tortillas dobladas en salsa de frijol, acompañadas de huevo o chorizo."
+      },
+      {
+        "id": "cpap-16",
+        "nombre": "Enfrijoladas con Carne (Milanesa/Chuleta/Pechuga)",
+        "precio": 85.0,
+        "categoria": "Antojitos & Tortas",
+        "descripcion": "Tortillas en salsa de frijol acompañadas de milanesa, chuleta o pechuga de pollo."
+      },
+      {
+        "id": "cpap-17",
+        "nombre": "Enfrijoladas con Cecina",
+        "precio": 100.0,
+        "categoria": "Antojitos & Tortas",
+        "descripcion": "Tortillas en salsa de frijol acompañadas de cecina regional."
+      },
+      {
+        "id": "cpap-18",
+        "nombre": "Espolvoreadas de Pipián o Chileseco con Huevo",
+        "precio": 65.0,
+        "categoria": "Antojitos & Tortas",
+        "descripcion": "Espolvoreadas tradicionales de pipián o chileseco con huevo al gusto."
+      },
+      {
+        "id": "cpap-19",
+        "nombre": "Espolvoreadas de Pipián o Chileseco con Carne",
+        "precio": 85.0,
+        "categoria": "Antojitos & Tortas",
+        "descripcion": "Espolvoreadas con salsa de pipián o chileseco, acompañadas de milanesa o chuleta."
+      },
+      {
+        "id": "cpap-20",
+        "nombre": "Espolvoreadas de Pipián o Chileseco con Cecina",
+        "precio": 100.0,
+        "categoria": "Antojitos & Tortas",
+        "descripcion": "Espolvoreadas con salsa de pipián o chileseco, acompañadas de cecina regional."
+      },
+      {
+        "id": "cpap-21",
+        "nombre": "Untadas Papantecas con Huevo",
+        "precio": 65.0,
+        "categoria": "Antojitos & Tortas",
+        "descripcion": "Gorditas untadas típicas acompañadas de huevo al gusto."
+      },
+      {
+        "id": "cpap-22",
+        "nombre": "Untadas Papantecas con Carne (Chuleta/Milanesa)",
+        "precio": 85.0,
+        "categoria": "Antojitos & Tortas",
+        "descripcion": "Gorditas untadas típicas acompañadas de chuleta o milanesa de pollo."
+      },
+      {
+        "id": "cpap-23",
+        "nombre": "Untadas Papantecas con Cecina",
+        "precio": 100.0,
+        "categoria": "Antojitos & Tortas",
+        "descripcion": "Gorditas untadas típicas acompañadas de cecina regional."
+      },
+      {
+        "id": "cpap-24",
+        "nombre": "Empanadas de Pollo o Queso",
+        "precio": 65.0,
+        "categoria": "Antojitos & Tortas",
+        "descripcion": "Orden de crujientes empanadas rellenas de pollo deshebrado o queso."
+      },
+      {
+        "id": "cpap-25",
+        "nombre": "Picada Gigante (15cm)",
+        "precio": 40.0,
+        "categoria": "Antojitos & Tortas",
+        "descripcion": "Picada individual de gran tamaño (15 cm de diámetro) preparada con salsa y topping a elegir: pollo, huevo, chorizo o pierna."
+      },
+      {
+        "id": "cpap-26",
+        "nombre": "Orden de Picadas (6 piezas)",
+        "precio": 75.0,
+        "categoria": "Antojitos & Tortas",
+        "descripcion": "Orden de seis picadas medianas con salsa y toppings a elegir: pollo, huevo, chorizo o pierna."
+      },
+      {
+        "id": "cpap-27",
+        "nombre": "Torta Clásica",
+        "precio": 50.0,
+        "categoria": "Antojitos & Tortas",
+        "descripcion": "Torta calientita rellena de pierna, pollo, jamón o choriqueso."
+      },
+      {
+        "id": "cpap-28",
+        "nombre": "Sándwich Clásico",
+        "precio": 35.0,
+        "categoria": "Sándwiches & Salados",
+        "descripcion": "Sándwich preparado de pierna, pollo o jamón."
+      },
+      {
+        "id": "cpap-29",
+        "nombre": "Club Sándwich",
+        "precio": 110.0,
+        "categoria": "Sándwiches & Salados",
+        "descripcion": "Clásico Club Sándwich de tres pisos con pollo, jamón, tocino, queso, lechuga, tomate y aderezo."
+      },
+      {
+        "id": "cpap-30",
+        "nombre": "Crepa Hawaiana",
+        "precio": 65.0,
+        "categoria": "Sándwiches & Salados",
+        "descripcion": "Crepa salada rellena de jamón, piña y queso fundido."
+      },
+      {
+        "id": "cpap-31",
+        "nombre": "Crepa Pepperoni",
+        "precio": 65.0,
+        "categoria": "Sándwiches & Salados",
+        "descripcion": "Crepa salada rellena de rodajas de pepperoni y abundante queso manchego fundido."
+      },
+      {
+        "id": "cpap-32",
+        "nombre": "Hot Cakes con Frutas",
+        "precio": 50.0,
+        "categoria": "Postres & Dulces",
+        "descripcion": "Esponjosos hot cakes servidos con lechera o Nutella y trozos de frutas frescas."
+      },
+      {
+        "id": "cpap-33",
+        "nombre": "Crepa Dulce",
+        "precio": 65.0,
+        "categoria": "Postres & Dulces",
+        "descripcion": "Crepa dulce rellena a elegir: durazno con queso crema y Nutella, plátano con Nutella o fresas con queso Philadelphia."
+      },
+      {
+        "id": "cpap-34",
+        "nombre": "Plátanos Fritos",
+        "precio": 35.0,
+        "categoria": "Postres & Dulces",
+        "descripcion": "Porción de plátanos machos fritos acompañados de queso y crema dulce."
+      },
+      {
+        "id": "cpap-35",
+        "nombre": "Pastel Matilda",
+        "precio": 60.0,
+        "categoria": "Postres & Dulces",
+        "descripcion": "Exquisita rebanada de pastel de chocolate denso y húmedo al estilo de la película Matilda."
+      },
+      {
+        "id": "cpap-36",
+        "nombre": "Carlota de Limón",
+        "precio": 50.0,
+        "categoria": "Postres & Dulces",
+        "descripcion": "Postre frío tradicional elaborado con galletas María, crema de limón y leche condensada."
+      },
+      {
+        "id": "cpap-37",
+        "nombre": "Chocoflan",
+        "precio": 50.0,
+        "categoria": "Postres & Dulces",
+        "descripcion": "Combinación perfecta de flan napolitano y pastel húmedo de chocolate."
+      },
+      {
+        "id": "cpap-38",
+        "nombre": "Flan Napolitano",
+        "precio": 40.0,
+        "categoria": "Postres & Dulces",
+        "descripcion": "Clásico flan casero horneado con caramelo líquido."
+      },
+      {
+        "id": "cpap-39",
+        "nombre": "Pay de Queso",
+        "precio": 40.0,
+        "categoria": "Postres & Dulces",
+        "descripcion": "Deliciosa rebanada de pay horneado a base de queso crema."
+      },
+      {
+        "id": "cpap-40",
+        "nombre": "Café Espresso",
+        "precio": 40.0,
+        "categoria": "Bebidas Calientes",
+        "descripcion": "Extracción concentrada de granos de café selectos."
+      },
+      {
+        "id": "cpap-41",
+        "nombre": "Café Americano",
+        "precio": 30.0,
+        "categoria": "Bebidas Calientes",
+        "descripcion": "Café de grano clásico diluido en agua caliente."
+      },
+      {
+        "id": "cpap-42",
+        "nombre": "Café de Olla",
+        "precio": 30.0,
+        "categoria": "Bebidas Calientes",
+        "descripcion": "Café endulzado tradicional preparado con piloncillo y varas de canela."
+      },
+      {
+        "id": "cpap-43",
+        "nombre": "Capuccino Clásico",
+        "precio": 45.0,
+        "categoria": "Bebidas Calientes",
+        "descripcion": "Espresso mezclado con leche vaporizada y abundante espuma de leche."
+      },
+      {
+        "id": "cpap-44",
+        "nombre": "Capuccino de Sabor",
+        "precio": 50.0,
+        "categoria": "Bebidas Calientes",
+        "descripcion": "Capuccino saborizado a elegir: Moka, Vainilla, Avellana, Crema Irlandesa o té Chai."
+      },
+      {
+        "id": "cpap-45",
+        "nombre": "Capuccino Baileys",
+        "precio": 70.0,
+        "categoria": "Bebidas Calientes",
+        "descripcion": "Capuccino especial con un toque de crema de licor Baileys."
+      },
+      {
+        "id": "cpap-46",
+        "nombre": "Café con Leche",
+        "precio": 40.0,
+        "categoria": "Bebidas Calientes",
+        "descripcion": "Clásico café lechero servido caliente."
+      },
+      {
+        "id": "cpap-47",
+        "nombre": "Té Caliente",
+        "precio": 35.0,
+        "categoria": "Bebidas Calientes",
+        "descripcion": "Infusión de té caliente a elegir de nuestro surtido."
+      },
+      {
+        "id": "cpap-48",
+        "nombre": "Licuados Naturales",
+        "precio": 50.0,
+        "categoria": "Bebidas Frías",
+        "descripcion": "Licuado de fruta natural a elegir con leche: fresa, durazno, plátano o chocomilk."
+      },
+      {
+        "id": "cpap-49",
+        "nombre": "Carajillo",
+        "precio": 65.0,
+        "categoria": "Bebidas Frías",
+        "descripcion": "Espresso con Licor 43 servido sobre hielo."
+      },
+      {
+        "id": "cpap-50",
+        "nombre": "Affogato",
+        "precio": 60.0,
+        "categoria": "Bebidas Frías",
+        "descripcion": "Espresso caliente servido sobre una bola de helado de vainilla."
+      },
+      {
+        "id": "cpap-51",
+        "nombre": "Café Frío / Dalgona",
+        "precio": 70.0,
+        "categoria": "Bebidas Frías",
+        "descripcion": "Bebida helada de café con leche o café Dalgona batido súper espumoso."
+      },
+      {
+        "id": "cpap-52",
+        "nombre": "Frappés de Sabor",
+        "precio": 65.0,
+        "categoria": "Bebidas Frías",
+        "descripcion": "Frappé helado a elegir sabor: Oreo, Moka, Ferrero, Carlos V, Kinder Delice, Caramelo, Cajeta o Mazapán."
+      },
+      {
+        "id": "cpap-53",
+        "nombre": "Soda Italiana",
+        "precio": 50.0,
+        "categoria": "Bebidas Frías",
+        "descripcion": "Bebida refrescante con jarabe a elegir: frutos rojos, mango de temporada o durazno."
+      },
+      {
+        "id": "cpap-54",
+        "nombre": "Smoothies",
+        "precio": 55.0,
+        "categoria": "Bebidas Frías",
+        "descripcion": "Smoothie frutal helado a elegir sabor: fresa, mango o durazno."
+      },
+      {
+        "id": "cpap-55",
+        "nombre": "Malteadas Clásicas",
+        "precio": 50.0,
+        "categoria": "Bebidas Frías",
+        "descripcion": "Malteada cremosa de sabor a elegir: fresa, vainilla o chocolate."
+      },
+      {
+        "id": "cpap-56",
+        "nombre": "Agua de Horchata / Horchata con Café (1/2 L)",
+        "precio": 30.0,
+        "categoria": "Bebidas Frías",
+        "descripcion": "Medio litro de horchata fresca natural o combinada con un toque de café de la casa."
+      },
+      {
+        "id": "cpap-57",
+        "nombre": "Fresas con Crema",
+        "precio": 70.0,
+        "categoria": "Bebidas Frías",
+        "descripcion": "Fresas frescas servidas con deliciosa crema dulce y chantilly."
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "nombre": "Mercado Juárez",
+    "giros": [
+      "mercado"
+    ],
+    "descripcion": "ofrecemos alimentos y servicios de calidad para todas las personas",
+    "descripcionLarga": "",
+    "direccion": "16 de septiembre SN, colonia centro , papantla de olarte",
+    "referencia": "entre coppel y la iglesia",
+    "telefono": "",
+    "phoneDigits": "",
+    "email": "",
+    "redes": "",
+    "horario": "de 7am a 8pm",
+    "precios": "varía los precios desde $5 hasta $500",
+    "pagos": [
+      "Efectivo",
+      "Transferencia"
+    ],
+    "servicios": "venta de alimentos de origen vegetal y animal",
+    "especial": "la calidad de productos y servicios los cuales ofrecemos",
+    "idiomas": "Totonaco",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "https://maps.app.goo.gl/iNg9KhvdNcyXCQYD6?g_st=ic",
+    "accesible": true,
+    "extras": [
+      "Baños públicos"
+    ],
+    "certificaciones": "punto limpio",
+    "photo": "",
+    "photos": [],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 44,
+    "nombre": "Estacionamiento 5 de mayo",
+    "giros": [
+      "estacionamiento"
+    ],
+    "descripcion": "Es un lugar amplio de estacionamiento en el el primer cuadro de Papantla, cerca de todos los atractivos turísticos con los que cuenta nuestro municipio.",
+    "descripcionLarga": "",
+    "direccion": "5 de mayo 304",
+    "referencia": "A unos pasos de el parque central enfrente del hotel Santo Domingo",
+    "telefono": "7821314352",
+    "phoneDigits": "7821314352",
+    "email": "Ikerbb20@gmail.com",
+    "redes": "",
+    "horario": "De 8 de la mañana a 9 de la noche, y los días que hay eventos en el parque central el horario se amplia al término de la finalización de el espectáculo.",
+    "precios": "15 -20 pesos hora",
+    "pagos": [
+      "Efectivo",
+      "Transferencia",
+      "Tumin"
+    ],
+    "servicios": "Estacionamiento de vehículos y resguardo de objetos , lavado y aspirado de autos",
+    "especial": "Contamos con una entrada muy amplia y espacio para maniobrar sin complicaciones",
+    "idiomas": "",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "https://maps.app.goo.gl/VLHxsL4TiX9bmE9K7",
+    "accesible": true,
+    "extras": [
+      "Estacionamiento",
+      "Área de espera",
+      "Baños públicos",
+      "Pet-friendly",
+      "Lavado",
+      "aspirado de vehículos"
+    ],
+    "certificaciones": "",
+    "photo": "/uploads/businesses/44/portada.png",
+    "photos": [
+      "/uploads/businesses/44/portada.png",
+      "/uploads/businesses/44/_DSC4542.jpg.jpeg",
+      "/uploads/businesses/44/_DSC4543.jpg.jpeg",
+      "/uploads/businesses/44/_DSC4547.jpg.jpeg",
+      "/uploads/businesses/44/_DSC4548.jpg.jpeg",
+      "/uploads/businesses/44/_DSC4550.jpg.jpeg"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 45,
+    "nombre": "Kachi Rollo",
+    "giros": [
+      "restaurante"
+    ],
+    "descripcion": "Kachi Rollo es una cafetería colorida e innovadora, con diversos espacios acogedores y cuenta con actividades recreativas para que pases un momento único y especial, mientras de gustas de nuestros exquisitos platillos con un sabor único y nuestras bebidas con ese toque que harán que no puedas dejar de probarlas. Podrás encontrar platillos para toda ocasión, desde desayunos en paquetes; enchiladas Suizas, enmoladas, chilaquiles, etc. También snacks como alitas o hamburguesas; y nuestras especialidades en crepas y waffles. Encontrarás la manera perfecta de refrescarte con nuestros Frappes, licuados, malteadas, boba tea, smoothies y bebidas frutales preparadas. Somos un concepto único en la región, no te puedes quedar con las ganas de visitar nuestra sucursal en corazón de la ciudad.",
+    "descripcionLarga": "",
+    "direccion": "Obispo de las casas #102, Colonia Centro",
+    "referencia": "A unos pasos de Chedraui",
+    "telefono": "7841239341",
+    "phoneDigits": "7841239341",
+    "email": "kachirollo16@hotmail.com",
+    "redes": "https://www.instagram.com/kachirollo?igsh=djgxazVianl4MWpj\n\nfacebook.com/kachirollo",
+    "horario": "7:30 A.M - 11:00 P.M.",
+    "precios": "$45.00/$160.00",
+    "pagos": [
+      "Efectivo",
+      "Transferencia",
+      "Tarjetas de crédito/débito"
+    ],
+    "servicios": "Comida, postres, bebidas frías y bebidas calientes.",
+    "especial": "Somos un concepto único en la zona y el sabor de nuestras recetas secretas, no lo podrás encontrar en otro lugar.",
+    "idiomas": "Inglés",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "https://maps.app.goo.gl/uX3L936N3uX4xV6r9",
+    "accesible": false,
+    "extras": [
+      "Wi-Fi",
+      "Área de espera",
+      "Baños públicos",
+      "Pet-friendly"
+    ],
+    "certificaciones": "",
+    "photo": "/uploads/businesses/45/portada.png",
+    "photos": [
+      "/uploads/businesses/45/portada.png"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 47,
+    "nombre": "Panificadora Lemus",
+    "giros": [
+      "restaurante"
+    ],
+    "descripcion": "Empresa familiar ubicada en Papantla, Ver. con tradición en la elaboración de panadería, pastelería y repostería. Nos especializamos en la producción diaria de productos frescos de alta calidad, combinando experiencia, procesos profesionales y un fuerte compromiso con nuestros clientes y nuestra comunidad.",
+    "descripcionLarga": "",
+    "direccion": "16 septiembre no. 211",
+    "referencia": "frente mercado Benito Juárez",
+    "telefono": "7841062716",
+    "phoneDigits": "7841062716",
+    "email": "panificadora_lemus@hotmail.com",
+    "redes": "panificadoralemus",
+    "horario": "7 am a 9 pm",
+    "precios": "$5 a $600",
+    "pagos": [
+      "Efectivo",
+      "Tarjetas de crédito/débito"
+    ],
+    "servicios": "pan dulce tradicional, pan salado de mesa, repostería, galletas artesanales, gelatinas, postres y pasteles elaborados diariamente con ingredientes de calidad y recetas tradicionales.",
+    "especial": "Nuestra combinación de tradición familiar, elaboración diaria de productos frescos, calidad constante y cercanía con nuestros clientes, lo que nos permite ofrecer pan y repostería con sabor auténtico y confianza.",
+    "idiomas": "",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Domingo",
+    "googleMaps": "https://www.google.com/maps/place/Panificadora+Lemus/@20.4456549,-97.3259473,17z/data=!4m7!3m6!1s0x85da443be7e6cab7:0x6553148e72e7ff51!4b1!8m2!3d20.4456499!4d-97.3233724!16s%2Fg%2F11cjk29zst?entry=ttu&g_ep=EgoyMDI2MDMwNS4wIKXMDSoASAFQAw%3D%3D",
+    "accesible": false,
+    "extras": [],
+    "certificaciones": "",
+    "photo": "/uploads/businesses/47/portada.png",
+    "photos": [
+      "/uploads/businesses/47/portada.png",
+      "/uploads/businesses/47/WhatsApp Image 2026-03-28 at 1.05.09 AM (1).jpeg",
+      "/uploads/businesses/47/WhatsApp Image 2026-03-28 at 1.05.09 AM (2).jpeg",
+      "/uploads/businesses/47/WhatsApp Image 2026-03-28 at 1.05.09 AM.jpeg",
+      "/uploads/businesses/47/WhatsApp Image 2026-03-28 at 1.05.10 AM (1).jpeg"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": null,
+    "menuDigital": []
+  },
+  {
+    "id": 48,
+    "nombre": "Elotes y Esquites La 16",
+    "giros": [
+      "restaurante",
+      "snacks"
+    ],
+    "descripcion": "Los mejores elotes preparados, esquites, gomi boings y banderillas de Papantla.",
+    "descripcionLarga": "Elotes y Esquites La 16 (Gomi Boings Papantla) es la parada obligatoria en Papantla para disfrutar de exquisitos antojitos y postres. Ofrecemos elotes preparados (como el Sabrielote y el Revolcado), esquites clásicos y fritos, banderillas coreanas, mini hot cakes, crepas, deliciosos nevados y las inigualables Gomi Boings preparadas. Con ingredientes de calidad y el sazón único que nos caracteriza.",
+    "direccion": "Calle 16 de Septiembre, Centro, 93400, Papantla, Ver.",
+    "referencia": "Esquina con calle principal, zona céntrica",
+    "telefono": "7841389888",
+    "phoneDigits": "7841389888",
+    "email": "",
+    "redes": "https://www.facebook.com/profile.php?id=100063546726207",
+    "horario": "05:00 p.m. a 11:00 p.m.",
+    "precios": "$30 - $130",
+    "pagos": [
+      "Efectivo",
+      "Transferencia"
+    ],
+    "servicios": "Elotes, esquites, banderillas coreanas, postres, nevados y refrescos preparados.",
+    "especial": "Nuestros Sabrielotes y las Gomi Boings preparadas.",
+    "idiomas": "Español",
+    "dias": "Lunes, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo",
+    "googleMaps": "https://maps.google.com/?q=Calle+16+de+Septiembre,+Centro,+Papantla,+Ver.",
+    "accesible": true,
+    "extras": [
+      "Área de espera"
+    ],
+    "certificaciones": "",
+    "photo": "/uploads/businesses/8/portada.jpeg",
+    "photos": [
+      "/uploads/businesses/8/portada.jpeg"
+    ],
+    "menuPhotos": [],
+    "menuPdfUrl": "/uploads/menus/48/WhatsApp Image 2026-04-15 at 7.37.06 PM.pdf",
+    "menuDigital": [
+      {
+        "id": "e16-1",
+        "nombre": "Sabrielote",
+        "precio": 70,
+        "categoria": "Especialidades",
+        "descripcion": "Elote entero preparado con aderezo y queso, acompañado de una bolsa de Sabritas a elegir a un costado."
+      },
+      {
+        "id": "e16-2",
+        "nombre": "El Revolcado",
+        "precio": 70,
+        "categoria": "Especialidades",
+        "descripcion": "Elote entero preparado y revolcado en trozos crujientes de tus Sabritas favoritas a elección."
+      },
+      {
+        "id": "e16-3",
+        "nombre": "Dori Esquite",
+        "precio": 70,
+        "categoria": "Especialidades",
+        "descripcion": "Base de Sabritas de tu preferencia coronada con esquite natural preparado."
+      },
+      {
+        "id": "e16-4",
+        "nombre": "Dori Esquite Doble",
+        "precio": 95,
+        "categoria": "Especialidades",
+        "descripcion": "Esquite clásico con doble porción de elote, preparado sobre tus Sabritas a elegir."
+      },
+      {
+        "id": "e16-5",
+        "nombre": "Frito Super",
+        "precio": 85,
+        "categoria": "Especialidades",
+        "descripcion": "Esquite frito preparado sobre tus Sabritas favoritas a elección."
+      },
+      {
+        "id": "e16-6",
+        "nombre": "Marucha con Esquite Sencilla",
+        "precio": 70,
+        "categoria": "Especialidades",
+        "descripcion": "Sopa instantánea Maruchan combinada con esquite natural preparado."
+      },
+      {
+        "id": "e16-7",
+        "nombre": "Marucha con Esquite y Sabrita",
+        "precio": 100,
+        "categoria": "Especialidades",
+        "descripcion": "Sopa Maruchan con esquite natural preparado y tus Sabritas preferidas a un costado."
+      },
+      {
+        "id": "e16-8",
+        "nombre": "Rosca de Nacho",
+        "precio": 100,
+        "categoria": "Especialidades",
+        "descripcion": "Esquite seco preparado en forma de rosca con crujientes nachos, bañado con queso amarillo caliente y chiles jalapeños."
+      },
+      {
+        "id": "e16-9",
+        "nombre": "Elote Clásico",
+        "precio": 35,
+        "categoria": "Los Clásicos",
+        "descripcion": "Elote entero cocido, preparado con mayonesa, queso y chile en polvo."
+      },
+      {
+        "id": "e16-10",
+        "nombre": "Esquites (Chico)",
+        "precio": 30,
+        "categoria": "Los Clásicos",
+        "descripcion": "Esquites en vaso chico con mayonesa, queso y chile."
+      },
+      {
+        "id": "e16-11",
+        "nombre": "Esquites (Mediano)",
+        "precio": 35,
+        "categoria": "Los Clásicos",
+        "descripcion": "Esquites en vaso mediano con mayonesa, queso y chile."
+      },
+      {
+        "id": "e16-12",
+        "nombre": "Esquites (Grande)",
+        "precio": 40,
+        "categoria": "Los Clásicos",
+        "descripcion": "Esquites en vaso grande con mayonesa, queso y chile."
+      },
+      {
+        "id": "e16-13",
+        "nombre": "Esquites (Tazón)",
+        "precio": 55,
+        "categoria": "Los Clásicos",
+        "descripcion": "Esquites servidos en tazón con mayonesa, queso y chile."
+      },
+      {
+        "id": "e16-14",
+        "nombre": "Esquites (1 Litro)",
+        "precio": 95,
+        "categoria": "Los Clásicos",
+        "descripcion": "Esquites servidos en vaso gigante de 1 litro con mayonesa, queso y chile."
+      },
+      {
+        "id": "e16-15",
+        "nombre": "Esquite Frito",
+        "precio": 60,
+        "categoria": "Los Clásicos",
+        "descripcion": "Granos de elote sazonados y fritos con mantequilla, epazote y condimentos."
+      },
+      {
+        "id": "e16-16",
+        "nombre": "Frappuccino",
+        "precio": 80,
+        "categoria": "Frappés",
+        "descripcion": "Bebida frappé sabor a clásico café frappuccino."
+      },
+      {
+        "id": "e16-17",
+        "nombre": "Frappé Moka",
+        "precio": 80,
+        "categoria": "Frappés",
+        "descripcion": "Bebida frappé sabor café moka."
+      },
+      {
+        "id": "e16-18",
+        "nombre": "Frappé Caramelo",
+        "precio": 80,
+        "categoria": "Frappés",
+        "descripcion": "Bebida frappé con jarabe dulce de caramelo."
+      },
+      {
+        "id": "e16-19",
+        "nombre": "Frappé Oreo",
+        "precio": 80,
+        "categoria": "Frappés",
+        "descripcion": "Bebida frappé con trozos de galleta Oreo."
+      },
+      {
+        "id": "e16-20",
+        "nombre": "Frappé Moka-Oreo",
+        "precio": 80,
+        "categoria": "Frappés",
+        "descripcion": "Fusión frappé sabor café moka y galleta Oreo."
+      },
+      {
+        "id": "e16-21",
+        "nombre": "Frappé Philadelphia y Zarzamora",
+        "precio": 80,
+        "categoria": "Frappés",
+        "descripcion": "Frappé especial con queso crema Philadelphia y jalea de zarzamora."
+      },
+      {
+        "id": "e16-22",
+        "nombre": "Frappé Kinder Delice",
+        "precio": 90,
+        "categoria": "Frappés",
+        "descripcion": "Frappé especial con un pastelito Kinder Delice licuado."
+      },
+      {
+        "id": "e16-23",
+        "nombre": "Smoothie Fresa",
+        "precio": 80,
+        "categoria": "Frappés",
+        "descripcion": "Batido helado y cremoso de fresa natural."
+      },
+      {
+        "id": "e16-24",
+        "nombre": "Smoothie Mango",
+        "precio": 80,
+        "categoria": "Frappés",
+        "descripcion": "Batido helado y cremoso de mango natural."
+      },
+      {
+        "id": "e16-25",
+        "nombre": "Frappé Ferrero Rocher",
+        "precio": 100,
+        "categoria": "Frappés",
+        "descripcion": "Frappé premium elaborado con chocolates Ferrero Rocher."
+      },
+      {
+        "id": "e16-26",
+        "nombre": "Paleta Loca",
+        "precio": 50,
+        "categoria": "Gomitas & Paletas",
+        "descripcion": "Paleta helada acompañada con surtido de gomitas, miguelito y chamoy líquido."
+      },
+      {
+        "id": "e16-27",
+        "nombre": "Mix Gomitas",
+        "precio": 50,
+        "categoria": "Gomitas & Paletas",
+        "descripcion": "Mezcla de diversos tipos de gomitas sazonadas con miguelito y chamoy líquido."
+      },
+      {
+        "id": "e16-28",
+        "nombre": "Manzana Clásica",
+        "precio": 50,
+        "categoria": "Manzanas Preparadas",
+        "descripcion": "Manzana cubierta preparada con miguelito, tajín y chile seco con ajonjolí."
+      },
+      {
+        "id": "e16-29",
+        "nombre": "Manzana Chiflada",
+        "precio": 90,
+        "categoria": "Manzanas Preparadas",
+        "descripcion": "Manzana con cobertura de tamarindo, miguelito, tajín, más de 5 tipos de gomitas y cacahuates."
+      },
+      {
+        "id": "e16-30",
+        "nombre": "Manzana Big Apple",
+        "precio": 120,
+        "categoria": "Manzanas Preparadas",
+        "descripcion": "Manzana grande con cobertura de tamarindo, gomitas, cacahuates, pulparindos y dulces variados."
+      },
+      {
+        "id": "e16-31",
+        "nombre": "Crepa/Waffle Original",
+        "precio": 70,
+        "categoria": "Crepas & Waffles",
+        "descripcion": "Deliciosa crepa o waffle con 1 base y 1 topping a elegir."
+      },
+      {
+        "id": "e16-32",
+        "nombre": "Crepa/Waffle Clásico",
+        "precio": 80,
+        "categoria": "Crepas & Waffles",
+        "descripcion": "Deliciosa crepa o waffle con 1 base, 1 topping y 1 fruta."
+      },
+      {
+        "id": "e16-33",
+        "nombre": "Crepa/Waffle Tradicional",
+        "precio": 90,
+        "categoria": "Crepas & Waffles",
+        "descripcion": "Deliciosa crepa o waffle con 2 bases, 2 toppings y 2 frutas."
+      },
+      {
+        "id": "e16-34",
+        "nombre": "Crepa/Waffle Especial",
+        "precio": 100,
+        "categoria": "Crepas & Waffles",
+        "descripcion": "Deliciosa crepa o waffle con 3 bases, 3 toppings y 3 frutas."
+      },
+      {
+        "id": "e16-35",
+        "nombre": "Mini Hot Cakes (16 piezas)",
+        "precio": 70,
+        "categoria": "Mini Hot Cakes",
+        "descripcion": "Porción de 16 deliciosos mini hot cakes con 1 base, 1 topping y 1 fruta."
+      },
+      {
+        "id": "e16-36",
+        "nombre": "Mini Hot Cakes (24 piezas)",
+        "precio": 100,
+        "categoria": "Mini Hot Cakes",
+        "descripcion": "Porción de 24 deliciosos mini hot cakes con 2 bases, 1 topping y 1 fruta."
+      },
+      {
+        "id": "e16-37",
+        "nombre": "Mini Hot Cakes (36 piezas)",
+        "precio": 130,
+        "categoria": "Mini Hot Cakes",
+        "descripcion": "Porción de 36 deliciosos mini hot cakes con 2 bases, 2 toppings y 2 frutas."
+      },
+      {
+        "id": "e16-38",
+        "nombre": "Gomi Boing (Kids - 250ml)",
+        "precio": 40,
+        "categoria": "Gomi Boings & Nevados",
+        "descripcion": "Jugo Boing congelado de sabor con chamoy líquido, miguelito, tajín y gomitas (250ml)."
+      },
+      {
+        "id": "e16-39",
+        "nombre": "Gomi Boing (Clásico - 500ml)",
+        "precio": 65,
+        "categoria": "Gomi Boings & Nevados",
+        "descripcion": "Jugo Boing congelado de sabor con chamoy líquido, miguelito, tajín y gomitas (500ml)."
+      },
+      {
+        "id": "e16-40",
+        "nombre": "Gomi Boing (Jumbo - 1 Litro)",
+        "precio": 120,
+        "categoria": "Gomi Boings & Nevados",
+        "descripcion": "Jugo Boing congelado de sabor con chamoy líquido, miguelito, tajín y gomitas (1 Litro)."
+      },
+      {
+        "id": "e16-41",
+        "nombre": "Nevado (Kids - 250ml)",
+        "precio": 50,
+        "categoria": "Gomi Boings & Nevados",
+        "descripcion": "Nieve con chamoy líquido, miguelito, tajín y deliciosas gomitas (250ml)."
+      },
+      {
+        "id": "e16-42",
+        "nombre": "Nevado (Clásico - 500ml)",
+        "precio": 70,
+        "categoria": "Gomi Boings & Nevados",
+        "descripcion": "Nieve con chamoy líquido, miguelito, tajín y deliciosas gomitas (500ml)."
+      },
+      {
+        "id": "e16-43",
+        "nombre": "Nevado (Jumbo - 1 Litro)",
+        "precio": 130,
+        "categoria": "Gomi Boings & Nevados",
+        "descripcion": "Nieve con chamoy líquido, miguelito, tajín y deliciosas gomitas (1 Litro)."
+      },
+      {
+        "id": "e16-44",
+        "nombre": "Papas Fritas Clásicas",
+        "precio": 60,
+        "categoria": "Papas & Snacks",
+        "descripcion": "Papas fritas crujientes con ketchup, aderezo, chimichurri y queso amarillo."
+      },
+      {
+        "id": "e16-45",
+        "nombre": "Salchipapas",
+        "precio": 70,
+        "categoria": "Papas & Snacks",
+        "descripcion": "Orden de papas con salchichas en forma de pulpo, ketchup, aderezo, chimichurri y queso amarillo."
+      },
+      {
+        "id": "e16-46",
+        "nombre": "Banderillas Sencillas",
+        "precio": 100,
+        "categoria": "Banderillas",
+        "descripcion": "Orden de 6 banderillas sencillas acompañadas con aderezos y salsas."
+      },
+      {
+        "id": "e16-47",
+        "nombre": "Banderillas Coreanas",
+        "precio": 110,
+        "categoria": "Banderillas",
+        "descripcion": "Orden de 6 banderillas coreanas empanizadas crujientes."
+      },
+      {
+        "id": "e16-48",
+        "nombre": "Fresas con Crema Clásicas",
+        "precio": 60,
+        "categoria": "Postres",
+        "descripcion": "Fresas frescas con crema dulce."
+      },
+      {
+        "id": "e16-49",
+        "nombre": "Fresas con Crema Premium",
+        "precio": 100,
+        "categoria": "Postres",
+        "descripcion": "Fresas con crema dulce, crema batida, helado y galletas."
+      },
+      {
+        "id": "e16-50",
+        "nombre": "Nachos Clásicos",
+        "precio": 60,
+        "categoria": "Papas & Snacks",
+        "descripcion": "Orden de crujientes nachos con queso caliente, aderezo y chiles jalapeños."
+      }
+    ]
+  }
+]

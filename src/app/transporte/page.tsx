@@ -34,7 +34,7 @@ export default async function Transporte() {
     .sort((a, b) => a.nombre.localeCompare(b.nombre, 'es', { sensitivity: 'base' }))
 
   return (
-    <div className="min-h-screen flex flex-col bg-gray-50">
+    <div className="min-h-screen flex flex-col bg-transparent">
       <Header />
 
       <main className="flex-grow container mx-auto px-4 py-6 pb-20">
@@ -52,7 +52,7 @@ export default async function Transporte() {
               <a
                 key={index}
                 href={`tel:${service.phone}`}
-                className="flex items-center justify-between bg-red-700 hover:bg-red-800 text-white text-lg font-semibold rounded-lg px-6 py-4 shadow-md transition-colors border-l-4 border-yellow-400"
+                className="flex items-center justify-between bg-[#bb904d] hover:bg-[#814739] text-white text-lg font-semibold rounded-lg px-6 py-4 shadow-md transition-colors border-l-4 border-[#2c363b]"
               >
                 <span>{service.name}</span>
                 <PhoneCall size={24} />

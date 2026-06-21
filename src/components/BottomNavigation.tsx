@@ -1,102 +1,105 @@
 'use client'
 
 import Link from 'next/link'
-import Image from 'next/image'
 import { usePathname } from 'next/navigation'
-import { useEffect, useRef, useState } from 'react'
 import { useLanguage } from '@/context/LanguageContext'
+import { motion } from 'framer-motion'
+import { 
+  MapTrifold, 
+  ShieldCheck, 
+  House, 
+  Bus, 
+  ChatCircleText 
+} from '@phosphor-icons/react'
 
 const navigationItems = [
-  {
-    id: 'turismo',
-    translationKey: 'nav.turismo',
-    href: '/',
-    icon: '/icons/turismo_icon.png'
-  },
-  {
-    id: 'seguridad',
-    translationKey: 'nav.seguridad', // Necesitamos agregar esto a i18n
-    href: '/seguridad',
-    icon: '/icons/seguridad_icon.png'
-  },
   {
     id: 'mapa',
     translationKey: 'nav.mapa',
     href: '/mapa',
-    icon: '/icons/mapa_icon.png'
+    Icon: MapTrifold
+  },
+  {
+    id: 'seguridad',
+    translationKey: 'nav.seguridad',
+    href: '/seguridad',
+    Icon: ShieldCheck
+  },
+  {
+    id: 'turismo',
+    translationKey: 'nav.turismo',
+    href: '/',
+    Icon: House
   },
   {
     id: 'transporte',
-    translationKey: 'nav.transporte', // Necesitamos agregar esto a i18n
+    translationKey: 'nav.transporte',
     href: '/transporte',
-    icon: '/icons/transporte_icon.png'
+    Icon: Bus
   },
   {
     id: 'contacto',
     translationKey: 'nav.contacto',
     href: '/contacto',
-    icon: '/icons/contacto_icon.png'
+    Icon: ChatCircleText
   }
 ]
 
 export default function BottomNavigation() {
   const pathname = usePathname()
-  const [indicatorStyle, setIndicatorStyle] = useState({ left: 0, width: 0 })
-  const itemRefs = useRef<(HTMLAnchorElement | null)[]>([])
   const { t } = useLanguage()
 
-  useEffect(() => {
-    const currentIndex = navigationItems.findIndex(item => item.href === pathname)
-    const currentRef = itemRefs.current[currentIndex]
-    if (currentRef) {
-      setIndicatorStyle({
-        left: currentRef.offsetLeft,
-        width: currentRef.offsetWidth
-      })
-    }
-  }, [pathname])
-
   return (
-    <nav className="fixed bottom-0 left-0 right-0 z-50 bg-gradient-to-t from-black via-[#000050] to-[#00008b] border-t border-[#d4af37] shadow-md">
-      <div className="max-w-7xl mx-auto px-4">
-        <div className="relative flex justify-around items-center py-2">
-          {/* Indicador animado dorado */}
-          <div
-            className="absolute top-1 bottom-1 rounded-lg bg-[#d4af37] transition-all duration-300 ease-in-out z-0"
-            style={{
-              left: indicatorStyle.left,
-              width: indicatorStyle.width
-            }}
-          />
+    <div className="fixed bottom-4 left-4 right-4 z-50 mx-auto max-w-lg">
+      {/* Outer shadow glow and premium layout */}
+      <nav className="relative bg-gradient-to-r from-[#02021e]/90 via-[#000050]/90 to-[#02021e]/90 backdrop-blur-xl border border-white/10 rounded-2xl shadow-[0_10px_30px_rgba(0,0,0,0.5)] px-2 py-1">
+        <div className="flex justify-around items-center h-14 relative">
+          {navigationItems.map((item) => {
+            // Match exact path, or root path
+            const isActive = item.href === '/' 
+              ? pathname === '/' 
+              : pathname.startsWith(item.href)
 
-          {/* Elementos de navegación */}
-          {navigationItems.map((item, index) => {
-            const isActive = pathname === item.href
+            const { Icon } = item
+
             return (
               <Link
                 key={item.id}
                 href={item.href}
-                ref={(el) => void (itemRefs.current[index] = el)}
-                className={`z-10 flex flex-col items-center py-2 px-1 sm:px-2 rounded-lg transition-all flex-1 min-w-0 ${isActive
-                  ? 'text-[#2c363b]'
-                  : 'text-white hover:text-[#d4af37]'
-                  }`}
+                className="relative flex flex-col items-center justify-center flex-1 h-full select-none"
               >
-                <Image
-                  src={item.icon}
-                  alt={t(item.translationKey)}
-                  width={24}
-                  height={24}
-                  className="mb-1 sm:w-[24px] sm:h-[24px] w-[20px] h-[20px]"
-                />
-                <span className="text-[9px] sm:text-xs font-semibold tracking-tight sm:tracking-wide text-center leading-tight break-words w-full">
-                  {t(item.translationKey)}
-                </span>
+                {isActive && (
+                  // Bubble Active Design with layoutId for sliding transition
+                  <motion.div
+                    layoutId="navbar-active-indicator"
+                    transition={{ type: 'spring', stiffness: 350, damping: 26 }}
+                    className="absolute -top-7 flex flex-col items-center z-20"
+                  >
+                    <div className="w-12 h-12 rounded-full bg-gradient-to-br from-[#bb904d] to-[#814739] flex items-center justify-center shadow-lg shadow-[#bb904d]/40 border-2 border-[#000045] transform scale-110 animate-bounceSubtle">
+                      <Icon size={24} weight="duotone" className="text-white" />
+                    </div>
+                    <span className="text-[10px] font-bold text-[#bb904d] mt-1 tracking-wider whitespace-nowrap">
+                      {t(item.translationKey)}
+                    </span>
+                  </motion.div>
+                )}
+
+                {/* Always render the content, but hide or mute it depending on active state */}
+                <div 
+                  className={`flex flex-col items-center justify-center transition-all duration-300 ${
+                    isActive ? 'opacity-0 scale-50 pointer-events-none' : 'text-slate-400 hover:text-white opacity-100 scale-100'
+                  }`}
+                >
+                  <Icon size={22} weight="regular" className="mb-0.5" />
+                  <span className="text-[9px] font-medium tracking-tight">
+                    {t(item.translationKey)}
+                  </span>
+                </div>
               </Link>
             )
           })}
         </div>
-      </div>
-    </nav>
+      </nav>
+    </div>
   )
 }

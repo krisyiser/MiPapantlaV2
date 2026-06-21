@@ -147,7 +147,7 @@ const attractions: Attraction[] = [
 
 export default function VisitamePapantla() {
   return (
-    <div className="min-h-screen bg-gray-50">
+    <div className="min-h-screen bg-transparent">
       <Header />
       <main className="container mx-auto px-4 py-6 pb-20">
         <SectionHero

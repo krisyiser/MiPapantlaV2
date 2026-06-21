@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import ClientBody from "./ClientBody";
 import { LanguageProvider } from "@/context/LanguageContext";
+import { CartProvider } from "@/context/CartContext";
 import { GoogleAnalytics } from "@next/third-parties/google";
 
 const geistSans = Geist({
@@ -88,7 +89,9 @@ export default function RootLayout({
         className="antialiased bg-[#0f172a] text-white"
       >
         <LanguageProvider>
-          <ClientBody>{children}</ClientBody>
+          <CartProvider>
+            <ClientBody>{children}</ClientBody>
+          </CartProvider>
         </LanguageProvider>
 
         <GoogleAnalytics gaId="G-29WL3L3T5K" />

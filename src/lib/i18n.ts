@@ -56,6 +56,8 @@ export const translations: Translations = {
         "hero.playas.subtitle": "Sol, arena y mar cerca de ti",
         "hero.vainilla.title": "Vainilla de Papantla",
         "hero.vainilla.subtitle": "El aroma que conquista al mundo",
+        "hero.vidaNocturna.title": "Vida Nocturna",
+        "hero.vidaNocturna.subtitle": "Disfruta de la noche, música y coctelería en Papantla",
 
         // Business Card Actions & Labels
         "btn.call": "Llamar",
@@ -126,6 +128,8 @@ export const translations: Translations = {
         "hero.playas.subtitle": "Sun, sand and sea near you",
         "hero.vainilla.title": "Papantla Vanilla",
         "hero.vainilla.subtitle": "The aroma that conquers the world",
+        "hero.vidaNocturna.title": "Nightlife",
+        "hero.vidaNocturna.subtitle": "Enjoy the night, live music, and cocktails in Papantla",
 
         // Business Card Actions & Labels
         "btn.call": "Call",

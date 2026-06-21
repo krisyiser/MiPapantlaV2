@@ -1,7 +1,22 @@
 import { NextResponse } from 'next/server'
+import fs from 'fs/promises'
+import path from 'path'
+
+const configPath = path.join(process.cwd(), 'src/data/config.json')
 
 export async function GET() {
   try {
+    // Check if custom carousel images exist in config.json
+    try {
+      const configContent = await fs.readFile(configPath, 'utf-8')
+      const config = JSON.parse(configContent)
+      if (config.carouselImages && config.carouselImages.length > 0) {
+        return NextResponse.json(config.carouselImages)
+      }
+    } catch (e) {
+      // Config doesn't exist or is invalid, proceed to Google Drive fallback
+    }
+
     const apiKey = process.env.GOOGLE_DRIVE_API_KEY
     if (!apiKey) {
       console.warn('Falta GOOGLE_DRIVE_API_KEY en las variables de entorno.')
