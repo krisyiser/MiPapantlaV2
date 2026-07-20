@@ -13,6 +13,7 @@ import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 
 import type { Business } from '@/lib/fetchBusinesses'
+import { isMartesAppActive } from '@/types/martesApp'
 
 interface Props {
   tituloTag?: string
@@ -91,8 +92,10 @@ export default function BusinessCard({
   useEffect(() => setShowCover(true), [photos])
 
   const [isMounted, setIsMounted] = useState(false)
+  const [showMartes, setShowMartes] = useState(false)
   useEffect(() => {
     setIsMounted(true)
+    setShowMartes(isMartesAppActive())
   }, [])
 
   // --------- EXPANDIBLE (DETALLE) ----------
@@ -153,6 +156,18 @@ export default function BusinessCard({
       <div>
         {/* Portada (si existe) */}
         <div className="relative h-48">
+          {showMartes && (
+            <div className="absolute top-3 left-3 z-10">
+              <Link
+                href="/martes-app"
+                onClick={(e) => e.stopPropagation()}
+                className="inline-flex items-center gap-1 bg-[#110f08]/90 backdrop-blur-md border border-[#bb904d]/50 text-[#d4af37] px-2.5 py-1 rounded-full text-[11px] font-extrabold shadow-md hover:scale-105 transition-transform"
+              >
+                <span>🔥</span>
+                <span>MartesApp</span>
+              </Link>
+            </div>
+          )}
           {showCover && coverCandidates.length > 0 ? (
             <motion.img
               layoutId={`image-${negocio.nombre}-${uid}`}

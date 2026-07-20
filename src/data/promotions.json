@@ -1,0 +1,58 @@
+[
+  {
+    "id": "promo-1",
+    "businessId": "taqueria-el-nakú",
+    "businessName": "Restaurante Nakú",
+    "category": "Restaurantes",
+    "title": "2x1 en Platillos Típicos Papantecos",
+    "description": "En la compra de cualquier platillo tradicional (Zacahuil o Enchiladas de Pipián), el segundo va gratis.",
+    "discountType": "2x1",
+    "discountValue": "2x1",
+    "promoCode": "MARTESNAKU",
+    "validUntil": "22:00",
+    "featured": true,
+    "whatsappNumber": "7841234567"
+  },
+  {
+    "id": "promo-2",
+    "businessId": "cafe-de-la-parroquia",
+    "businessName": "Café de la Parroquia",
+    "category": "Cafeterías",
+    "title": "30% OFF en Capuchinos & Vainilla de Papantla",
+    "description": "Descuento directo en todas las bebidas con extracto natural de Vainilla de Papantla.",
+    "discountType": "percentage",
+    "discountValue": "-30%",
+    "promoCode": "MARTESCAFE",
+    "validUntil": "21:00",
+    "featured": true,
+    "whatsappNumber": "7849876543"
+  },
+  {
+    "id": "promo-3",
+    "businessId": "artesanias-el-volador",
+    "businessName": "Artesanías El Volador",
+    "category": "Artesanías",
+    "title": "Envío Gratis a todo México + Regalo de Vainilla",
+    "description": "En compras mayores a $500 MXN en piezas artesanales de madera y vainilla.",
+    "discountType": "free_shipping",
+    "discountValue": "GRATIS",
+    "promoCode": "ENVIOARTESANAL",
+    "validUntil": "23:59",
+    "featured": false,
+    "whatsappNumber": "7845550192"
+  },
+  {
+    "id": "promo-4",
+    "businessId": "hotel-tazapan",
+    "businessName": "Hotel Tazapan",
+    "category": "Hoteles",
+    "title": "Combo Noche Martes: 20% Desc + Desayuno Gratis",
+    "description": "Reserva tu estancia los martes y obtén desayuno continental regional sin costo adicional.",
+    "discountType": "special_combo",
+    "discountValue": "-20%",
+    "promoCode": "MARTESNOCHE",
+    "validUntil": "23:59",
+    "featured": true,
+    "whatsappNumber": "7843334455"
+  }
+]

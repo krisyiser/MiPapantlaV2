@@ -1,11 +1,18 @@
 'use client'
 
+import { useState, useEffect } from 'react'
 import Image from 'next/image'
 import { Globe } from '@phosphor-icons/react'
 import { useLanguage } from '@/context/LanguageContext'
+import { isMartesAppActive } from '@/types/martesApp'
 
 export default function Header() {
   const { language, setLanguage, t } = useLanguage()
+  const [showMartes, setShowMartes] = useState(false)
+
+  useEffect(() => {
+    setShowMartes(isMartesAppActive())
+  }, [])
 
   const toggleLanguage = () => {
     setLanguage(language === 'es' ? 'en' : 'es')
@@ -35,8 +42,18 @@ export default function Header() {
           />
         </div>
 
-        {/* Botón de idioma */}
-        <div className="flex items-center">
+        {/* Acciones de la derecha: MartesApp + Idioma */}
+        <div className="flex items-center gap-2">
+          {showMartes && (
+            <a
+              href="/martes-app"
+              className="flex items-center gap-1.5 bg-gradient-to-r from-[#bb904d] via-[#d4af37] to-[#bb904d] hover:brightness-110 text-[#02021e] px-3 py-1.5 rounded-xl text-xs font-extrabold transition-all shadow-md animate-pulse"
+            >
+              <span>🔥</span>
+              <span>MartesApp</span>
+            </a>
+          )}
+
           <button
             className="flex items-center gap-1.5 bg-[#814739] hover:bg-[#bb904d] px-3 py-1.5 rounded-xl text-xs font-semibold transition-all shadow-[inset_0_1px_0_0_rgba(255,255,255,0.15)] border border-[#814739]/50"
             onClick={toggleLanguage}
